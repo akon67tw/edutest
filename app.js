@@ -13,6 +13,7 @@
     activeStep: "nutn_edutest_active_step_v1",
     doneMicroDays: "nutn_edutest_micro_done_v1",
     activeMicroDay: "nutn_edutest_micro_day_v1",
+    microViewMode: "nutn_edutest_micro_view_v1",
   };
 
   function loadJson(key, fallback) {
@@ -37,6 +38,9 @@
   let activeStepId = loadJson(STORAGE_KEYS.activeStep, LESSONS[0] ? LESSONS[0].id : "step1");
   let doneMicroDays = new Set(loadJson(STORAGE_KEYS.doneMicroDays, []));
   let activeMicroDay = Number(loadJson(STORAGE_KEYS.activeMicroDay, 1)) || 1;
+  let microViewMode = loadJson(STORAGE_KEYS.microViewMode, "list");
+  let microSlideIndex = 0;
+  let microSlideFullscreen = false;
   let blurMode = false;
   let flippedCards = new Set();
 
@@ -608,6 +612,277 @@
     saveJson(STORAGE_KEYS.doneMicroDays, Array.from(doneMicroDays));
   }
 
+  function parseBulletToSlide(bulletHtml, idx) {
+    const qMatches = Array.from(bulletHtml.matchAll(/<code>(11\d-[12]-\d{2})<\/code>/g)).map((m) => m[1]);
+    const uniqueQids = Array.from(new Set(qMatches));
+
+    // Extract leading <strong>Title</strong>：Body if present
+    let slideTitle = `核心考點 ${idx + 1}`;
+    let body = bulletHtml;
+    const leadMatch = bulletHtml.match(/^<strong>([^<]+)<\/strong>\s*[：:]\s*([\s\S]+)$/);
+    if (leadMatch) {
+      slideTitle = leadMatch[1].trim();
+      body = leadMatch[2].trim();
+    }
+
+    // Remove inline exam code parentheticals like （<code>114-1-11</code>） for ultra-clean slide reading
+    let cleanBody = body
+      .replace(/[（(][^）()]*<code>11\d-[12]-\d{2}<\/code>[^）()]*[）)]/g, (match) => {
+        // Keep meaningful trap/note text if present besides the codes
+        const stripped = match
+          .replace(/<code>11\d-[12]-\d{2}<\/code>/g, "")
+          .replace(/[（()）、，,\s]/g, "");
+        if (stripped.length >= 4) {
+          return match.replace(/[，,、\s]*<code>11\d-[12]-\d{2}<\/code>/g, "").replace(/[，,、]\s*([）)])/g, "$1");
+        }
+        return "";
+      })
+      .replace(/<code>11\d-[12]-\d{2}<\/code>/g, "")
+      .replace(/\s{2,}/g, " ")
+      .replace(/^[，、；\s]+|[，、；\s]+$/g, "");
+
+    // Split by Chinese semicolon into crisp bite-sized teacher sub-points (without splitting inside parentheses)
+    const points = [];
+    let buf = "";
+    let depth = 0;
+    for (let i = 0; i < cleanBody.length; i++) {
+      const ch = cleanBody[i];
+      if (ch === "（" || ch === "(") depth++;
+      else if (ch === "）" || ch === ")") depth = Math.max(0, depth - 1);
+      if (ch === "；" && depth === 0) {
+        if (buf.trim()) points.push(buf.trim());
+        buf = "";
+      } else {
+        buf += ch;
+      }
+    }
+    if (buf.trim()) points.push(buf.trim());
+
+    // Extract parenthetical trap/caution notes cleanly without displacing the core definition
+    const mainPoints = [];
+    const tips = [];
+    for (const pt of points) {
+      let cleanedPt = pt.replace(/[（(]\s*(?:陷阱選項|陷阱|注意|切勿|常考陷阱)\s*[：:]?([^）()]+)[）)]/g, (_, inner) => {
+        if (inner && inner.trim()) tips.push(inner.trim());
+        return "";
+      }).trim();
+      cleanedPt = cleanedPt.replace(/^[，、；\s]+|[，、；\s]+$/g, "");
+      if (cleanedPt) mainPoints.push(cleanedPt);
+    }
+    if (!mainPoints.length && tips.length) {
+      mainPoints.push(tips.shift());
+    }
+
+    return {
+      kind: "concept",
+      indexLabel: `考點 ${idx + 1}`,
+      title: slideTitle,
+      points: mainPoints,
+      tip: tips.join("；"),
+      qids: uniqueQids,
+    };
+  }
+
+  function buildMicroSlides(dayObj) {
+    const slides = [];
+    if (dayObj.type === "lesson") {
+      const conceptSlides = (dayObj.bullets || []).map((b, i) => parseBulletToSlide(b, i));
+      slides.push({
+        kind: "cover",
+        badge: `Day ${dayObj.day} · 對應系統教材 ${dayObj.sectionRef}`,
+        title: dayObj.title,
+        subtitle: `本單元整理自南大 111–115 歷屆 ${dayObj.allIds.length} 題考古題，共拆成 ${conceptSlides.length} 張小投影片，一頁只要看懂 1 個重點！`,
+        toc: conceptSlides.map((c, i) => `${i + 1}. ${c.title}`),
+      });
+      conceptSlides.forEach((c) => slides.push(c));
+      slides.push({
+        kind: "feynman",
+        badge: "課堂口頭檢核",
+        title: "先停 10 秒，試著用自己的話講給學生聽！",
+        prompt: dayObj.feynman,
+      });
+      slides.push({
+        kind: "action",
+        badge: "隨堂小驗收",
+        title: `太棒了！你已看完 Day ${dayObj.day} 全部重點`,
+        subtitle: "趁記憶最鮮明，挑一個最適合現在精神的驗收按鈕：",
+      });
+    } else if (dayObj.type === "review" || dayObj.type === "mock") {
+      slides.push({
+        kind: "cover",
+        badge: `Day ${dayObj.day} · ${dayObj.subject}`,
+        title: dayObj.title,
+        subtitle: dayObj.summary,
+        toc: (dayObj.tips || []).map((_, i) => `步驟 ${i + 1}`),
+      });
+      (dayObj.tips || []).forEach((t, i) => {
+        slides.push({
+          kind: "concept",
+          indexLabel: `步驟 ${i + 1}`,
+          title: `${dayObj.type === "review" ? "複習重點" : "模考提醒"} ${i + 1}`,
+          points: [esc(t)],
+          tip: "",
+          qids: [],
+        });
+      });
+      slides.push({
+        kind: "action",
+        badge: dayObj.type === "review" ? "開始本週複習" : "開始全真模擬考",
+        title: dayObj.type === "review" ? "選擇今天的複習入口" : `開始 ${dayObj.year} 學年度模擬考`,
+        subtitle: "點下方按鈕立刻開練，完成別忘了右上角打卡！",
+      });
+    }
+    return slides;
+  }
+
+  function renderActionButtonsHtml(current) {
+    if (current.type === "lesson") {
+      return `
+        <div class="micro-quiz-actions">
+          <button type="button" class="micro-quiz-btn minimal" data-micro-action="min">
+            <strong>🟢 極累 2 分鐘保底（${current.minimalIds.length} 題）</strong>
+            <span>沒電也算打卡！只練最關鍵 2 題</span>
+          </button>
+          <button type="button" class="micro-quiz-btn primary" data-micro-action="core">
+            <strong>⭐ 今日核心必做（${current.coreIds.length} 題）</strong>
+            <span>15 分鐘標準版，附完整白話詳解</span>
+          </button>
+          <button type="button" class="micro-quiz-btn" data-micro-action="all">
+            <strong>📚 本段全部真題（${current.allIds.length} 題）</strong>
+            <span>含延伸加練，一次刷完本小節全部考題</span>
+          </button>
+        </div>
+      `;
+    }
+    if (current.type === "review") {
+      return `
+        <div class="micro-quiz-actions">
+          <button type="button" class="micro-quiz-btn primary" data-micro-action="wrong">
+            <strong>🔁 重練目前錯題本（${wrongIds.size} 題）</strong>
+            <span>把答錯過的題目直接消滅</span>
+          </button>
+          <button type="button" class="micro-quiz-btn minimal" data-micro-action="step-cards">
+            <strong>🃏 前往本週系統教材與翻卡</strong>
+            <span>快速刷過主動回憶翻卡</span>
+          </button>
+          <button type="button" class="micro-quiz-btn" data-micro-action="bookmarks">
+            <strong>★ 複習個人收藏題（${bookmarkIds.size} 題）</strong>
+            <span>專攻星號標記的易忘考點</span>
+          </button>
+        </div>
+      `;
+    }
+    return `
+      <div class="micro-quiz-actions">
+        <button type="button" class="micro-quiz-btn primary" data-micro-action="mock-all">
+          <strong>🎯 全套合考 50 題（100 分）</strong>
+          <span>第 1 卷＋第 2 卷完整模擬</span>
+        </button>
+        <button type="button" class="micro-quiz-btn minimal" data-micro-action="mock-v1">
+          <strong>分段先考第 1 卷（35 題 · 70 分）</strong>
+          <span>教育理念與實務＋國語文</span>
+        </button>
+        <button type="button" class="micro-quiz-btn" data-micro-action="mock-v2">
+          <strong>分段先考第 2 卷（15 題 · 30 分）</strong>
+          <span>國小教程數學（含原卷圖題）</span>
+        </button>
+      </div>
+    `;
+  }
+
+  function renderSlideDeckHtml(current, slides) {
+    const safeIdx = Math.max(0, Math.min(microSlideIndex, slides.length - 1));
+    microSlideIndex = safeIdx;
+    const slide = slides[safeIdx];
+    const progressPct = Math.round(((safeIdx + 1) / slides.length) * 100);
+
+    let slideInner = "";
+    if (slide.kind === "cover") {
+      slideInner = `
+        <div class="slide-body slide-cover">
+          <span class="slide-kicker">${esc(slide.badge)}</span>
+          <h3 class="slide-hero-title">${esc(slide.title)}</h3>
+          <p class="slide-hero-sub">${esc(slide.subtitle)}</p>
+          <div class="slide-toc-pills">
+            ${slide.toc.map((t) => `<span class="slide-toc-pill">${esc(t)}</span>`).join("")}
+          </div>
+          <p class="slide-hint">提示：點擊右下方「下一頁 →」或按鍵盤方向鍵 <code>←</code> <code>→</code> 開始逐頁上課</p>
+        </div>
+      `;
+    } else if (slide.kind === "concept") {
+      slideInner = `
+        <div class="slide-body slide-concept ${blurMode ? "blur-active" : ""}">
+          <div class="slide-concept-head">
+            <span class="slide-kicker">${esc(slide.indexLabel)}</span>
+            ${blurMode ? `<span class="slide-blur-hint">遮罩已開：點灰塊翻開關鍵字</span>` : ""}
+          </div>
+          <h3 class="slide-title">${esc(slide.title)}</h3>
+          <ul class="slide-points">
+            ${slide.points.map((pt) => `<li>${pt}</li>`).join("")}
+          </ul>
+          ${slide.tip ? `<div class="slide-tip-box"><strong>💡 老師提點／常考陷阱：</strong><span>${slide.tip}</span></div>` : ""}
+          ${
+            slide.qids.length
+              ? `<div class="slide-qids-bar"><span>📌 對應考古題：</span>${slide.qids
+                  .map((id) => `<span class="slide-qid-chip">${esc(id)}</span>`)
+                  .join("")}</div>`
+              : ""
+          }
+        </div>
+      `;
+    } else if (slide.kind === "feynman") {
+      slideInner = `
+        <div class="slide-body slide-feynman">
+          <span class="slide-kicker amber">🗣️ ${esc(slide.badge)}</span>
+          <h3 class="slide-title">${esc(slide.title)}</h3>
+          <div class="slide-question-callout">${esc(slide.prompt)}</div>
+          <p class="slide-hint">能用白話說出來，代表這段已經真正進入長期記憶！想複習可以按 <code>← 上一頁</code> 回看。</p>
+        </div>
+      `;
+    } else {
+      slideInner = `
+        <div class="slide-body slide-action">
+          <span class="slide-kicker">${esc(slide.badge)}</span>
+          <h3 class="slide-title">${esc(slide.title)}</h3>
+          <p class="slide-hero-sub" style="margin-bottom:16px;">${esc(slide.subtitle)}</p>
+          ${renderActionButtonsHtml(current)}
+        </div>
+      `;
+    }
+
+    const dotsHtml = slides
+      .map(
+        (_, i) =>
+          `<button type="button" class="slide-dot ${i === safeIdx ? "active" : ""}" data-slide-jump="${i}" aria-label="切換至第 ${i + 1} 頁" title="第 ${i + 1} 頁"></button>`
+      )
+      .join("");
+
+    return `
+      <div class="slide-stage ${microSlideFullscreen ? "is-fullscreen" : ""}" id="micro-slide-stage">
+        <div class="slide-topbar">
+          <div class="slide-topbar-left">
+            <span class="slide-counter">📽️ 教學簡報 · 第 <strong>${safeIdx + 1} / ${slides.length}</strong> 頁</span>
+            <div class="slide-progress-mini"><div class="slide-progress-fill" style="width:${progressPct}%"></div></div>
+          </div>
+          <div class="slide-topbar-right">
+            <button type="button" class="btn btn-ghost btn-xs" id="btn-slide-blur">${blurMode ? "遮罩：開" : "遮罩：關"}</button>
+            <button type="button" class="btn btn-ghost btn-xs" id="btn-slide-fullscreen">${microSlideFullscreen ? "✕ 結束全螢幕 (ESC)" : "⛶ 全螢幕簡報"}</button>
+          </div>
+        </div>
+
+        <div class="slide-canvas">${slideInner}</div>
+
+        <div class="slide-controls">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-slide-prev" ${safeIdx === 0 ? "disabled" : ""}>← 上一頁</button>
+          <div class="slide-dots">${dotsHtml}</div>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-slide-next" ${safeIdx === slides.length - 1 ? "disabled" : ""}>${
+            safeIdx === slides.length - 1 ? "已是最後一頁" : "下一頁 →"
+          }</button>
+        </div>
+      </div>
+    `;
+  }
+
   function renderMicroStudio() {
     const container = $("#micro-studio-container");
     if (!container || !MICRO_DAYS.length) return;
@@ -622,6 +897,7 @@
     const isDone = doneMicroDays.has(current.day);
 
     const nextUndone = MICRO_DAYS.find((d) => !doneMicroDays.has(d.day));
+    const slides = buildMicroSlides(current);
 
     const dayButtonsHtml = MICRO_DAYS.map((d) => {
       const cls = [
@@ -647,7 +923,9 @@
     }).join("");
 
     let bodyHtml = "";
-    if (current.type === "lesson") {
+    if (microViewMode === "slides") {
+      bodyHtml = renderSlideDeckHtml(current, slides);
+    } else if (current.type === "lesson") {
       bodyHtml = `
         <div class="micro-section-box">
           <h3>一、3 分鐘白話微講義（純考古題考點＋直接配對延伸）</h3>
@@ -663,20 +941,7 @@
 
         <div>
           <h3 style="font-size:15.5px; margin:0 0 10px; color:var(--primary);">三、立刻小驗收（即時顯示答案＋白話詳解）</h3>
-          <div class="micro-quiz-actions">
-            <button type="button" class="micro-quiz-btn minimal" id="btn-micro-min">
-              <strong>🟢 極累 2 分鐘保底（${current.minimalIds.length} 題）</strong>
-              <span>沒電也算打卡！只練最關鍵 2 題</span>
-            </button>
-            <button type="button" class="micro-quiz-btn primary" id="btn-micro-core">
-              <strong>⭐ 今日核心必做（${current.coreIds.length} 題）</strong>
-              <span>15 分鐘標準版，附完整白話詳解</span>
-            </button>
-            <button type="button" class="micro-quiz-btn" id="btn-micro-all">
-              <strong>📚 本段全部真題（${current.allIds.length} 題）</strong>
-              <span>含延伸加練，一次刷完本小節全部考題</span>
-            </button>
-          </div>
+          ${renderActionButtonsHtml(current)}
         </div>
       `;
     } else if (current.type === "review") {
@@ -688,20 +953,7 @@
             ${current.tips.map((t) => `<li>${esc(t)}</li>`).join("")}
           </ul>
         </div>
-        <div class="micro-quiz-actions">
-          <button type="button" class="micro-quiz-btn primary" id="btn-micro-wrong">
-            <strong>🔁 重練目前錯題本（${wrongIds.size} 題）</strong>
-            <span>把答錯過的題目直接消滅</span>
-          </button>
-          <button type="button" class="micro-quiz-btn minimal" id="btn-micro-step-cards">
-            <strong>🃏 前往本週系統教材與翻卡</strong>
-            <span>快速刷過主動回憶翻卡</span>
-          </button>
-          <button type="button" class="micro-quiz-btn" id="btn-micro-bookmarks">
-            <strong>★ 複習個人收藏題（${bookmarkIds.size} 題）</strong>
-            <span>專攻星號標記的易忘考點</span>
-          </button>
-        </div>
+        ${renderActionButtonsHtml(current)}
       `;
     } else if (current.type === "mock") {
       bodyHtml = `
@@ -712,20 +964,7 @@
             ${current.tips.map((t) => `<li>${esc(t)}</li>`).join("")}
           </ul>
         </div>
-        <div class="micro-quiz-actions">
-          <button type="button" class="micro-quiz-btn primary" id="btn-micro-mock-all">
-            <strong>🎯 全套合考 50 題（100 分）</strong>
-            <span>第 1 卷＋第 2 卷完整模擬</span>
-          </button>
-          <button type="button" class="micro-quiz-btn minimal" id="btn-micro-mock-v1">
-            <strong>分段先考第 1 卷（35 題 · 70 分）</strong>
-            <span>教育理念與實務＋國語文</span>
-          </button>
-          <button type="button" class="micro-quiz-btn" id="btn-micro-mock-v2">
-            <strong>分段先考第 2 卷（15 題 · 30 分）</strong>
-            <span>國小教程數學（含原卷圖題）</span>
-          </button>
-        </div>
+        ${renderActionButtonsHtml(current)}
       `;
     }
 
@@ -740,9 +979,9 @@
           <div class="micro-top-head">
             <div>
               <h2>30 天無痛微嚼學習（直接依系統教材 1.1 → 4.3 切分）</h2>
-              <p class="micro-top-sub">完全對齊「2. 系統教材」章節順序，只整理 111–115 考古題真考考點＋直接延伸配對；每天 15 分鐘，太累就用「2 分鐘保底」打卡。</p>
+              <p class="micro-top-sub">完全對齊「2. 系統教材」章節順序，只整理 111–115 考古題真考考點＋直接延伸配對；可切換「教學簡報模式」一頁看懂一個概念。</p>
             </div>
-            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
               <button type="button" class="tool-pill ${blurMode ? "active" : ""}" id="btn-micro-blur">
                 主動回憶遮罩：<strong>${blurMode ? "開啟" : "關閉"}</strong>
               </button>
@@ -773,9 +1012,15 @@
               <h2 class="micro-card-title">${esc(current.title)}</h2>
               ${current.sources ? `<p class="micro-source-note">${esc(current.sources)}</p>` : ""}
             </div>
-            <button type="button" class="btn ${isDone ? "btn-ghost" : "btn-primary"} btn-sm" id="btn-micro-toggle-done">
-              ${isDone ? "✓ 已打卡（點此取消）" : "✓ 標記 Day " + current.day + " 完成"}
-            </button>
+            <div class="micro-head-controls">
+              <div class="mode-switch" role="group" aria-label="顯示模式切換">
+                <button type="button" class="mode-switch-btn ${microViewMode === "list" ? "active" : ""}" data-micro-mode="list">📄 條列總覽</button>
+                <button type="button" class="mode-switch-btn ${microViewMode === "slides" ? "active" : ""}" data-micro-mode="slides">📽️ 教學簡報（${slides.length} 頁）</button>
+              </div>
+              <button type="button" class="btn ${isDone ? "btn-ghost" : "btn-primary"} btn-sm" id="btn-micro-toggle-done">
+                ${isDone ? "✓ 已打卡（點此取消）" : "✓ 標記 Day " + current.day + " 完成"}
+              </button>
+            </div>
           </div>
 
           ${bodyHtml}
@@ -792,11 +1037,26 @@
     $$("[data-micro-day]").forEach((btn) => {
       btn.addEventListener("click", () => {
         activeMicroDay = Number(btn.dataset.microDay);
+        microSlideIndex = 0;
+        microSlideFullscreen = false;
         renderMicroStudio();
       });
     });
 
-    $("#btn-micro-blur").addEventListener("click", () => {
+    $$("[data-micro-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextMode = btn.dataset.microMode;
+        if (nextMode !== microViewMode) {
+          microViewMode = nextMode;
+          microSlideIndex = 0;
+          microSlideFullscreen = false;
+          saveJson(STORAGE_KEYS.microViewMode, microViewMode);
+          renderMicroStudio();
+        }
+      });
+    });
+
+    const toggleBlurShared = () => {
       blurMode = !blurMode;
       const learnBlurBtn = $("#btn-toggle-blur");
       if (learnBlurBtn) {
@@ -804,7 +1064,9 @@
         $("#blur-state-label").textContent = blurMode ? "開啟（點擊遮罩看答案）" : "關閉";
       }
       renderMicroStudio();
-    });
+    };
+
+    $("#btn-micro-blur").addEventListener("click", toggleBlurShared);
 
     $$("#micro-studio-container .blur-active strong").forEach((el) => {
       el.addEventListener("click", () => el.classList.toggle("revealed"));
@@ -814,6 +1076,8 @@
     if (nextUndoneBtn && nextUndone) {
       nextUndoneBtn.addEventListener("click", () => {
         activeMicroDay = nextUndone.day;
+        microSlideIndex = 0;
+        microSlideFullscreen = false;
         renderMicroStudio();
       });
     }
@@ -823,13 +1087,17 @@
       toggleMicroDayDone(current.day);
       if (!wasDone && current.day < totalDays) {
         activeMicroDay = current.day + 1;
+        microSlideIndex = 0;
       }
+      microSlideFullscreen = false;
       renderMicroStudio();
     });
 
     $("#btn-micro-prev").addEventListener("click", () => {
       if (current.day > 1) {
         activeMicroDay = current.day - 1;
+        microSlideIndex = 0;
+        microSlideFullscreen = false;
         renderMicroStudio();
       }
     });
@@ -837,11 +1105,14 @@
     $("#btn-micro-next").addEventListener("click", () => {
       if (current.day < totalDays) {
         activeMicroDay = current.day + 1;
+        microSlideIndex = 0;
+        microSlideFullscreen = false;
         renderMicroStudio();
       }
     });
 
     $("#btn-micro-to-learn").addEventListener("click", () => {
+      microSlideFullscreen = false;
       if (current.stepId) activeStepId = current.stepId;
       switchTab("learn");
       if (typeof current.sectionIndex === "number") {
@@ -852,61 +1123,98 @@
       }
     });
 
-    if (current.type === "lesson") {
-      $("#btn-micro-min").addEventListener("click", () => {
-        startQuiz({
-          title: `Day ${current.day} 極累保底（${current.minimalIds.length} 題）`,
-          mode: "custom",
-          questions: getQuestionsByIds(current.minimalIds),
-          instant: true,
+    // Slide controls bindings
+    if (microViewMode === "slides") {
+      const prevBtn = $("#btn-slide-prev");
+      const nextBtn = $("#btn-slide-next");
+      const fsBtn = $("#btn-slide-fullscreen");
+      const slideBlurBtn = $("#btn-slide-blur");
+
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => {
+          if (microSlideIndex > 0) {
+            microSlideIndex -= 1;
+            renderMicroStudio();
+          }
         });
-      });
-      $("#btn-micro-core").addEventListener("click", () => {
-        startQuiz({
-          title: `Day ${current.day} 核心必做：${current.title}`,
-          mode: "custom",
-          questions: getQuestionsByIds(current.coreIds),
-          instant: true,
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+          if (microSlideIndex < slides.length - 1) {
+            microSlideIndex += 1;
+            renderMicroStudio();
+          }
         });
-      });
-      $("#btn-micro-all").addEventListener("click", () => {
-        startQuiz({
-          title: `Day ${current.day} 完整特訓（${current.allIds.length} 題）`,
-          mode: "custom",
-          questions: getQuestionsByIds(current.allIds),
-          instant: true,
+      }
+      if (fsBtn) {
+        fsBtn.addEventListener("click", () => {
+          microSlideFullscreen = !microSlideFullscreen;
+          renderMicroStudio();
         });
-      });
-    } else if (current.type === "review") {
-      $("#btn-micro-wrong").addEventListener("click", () => {
-        const qs = shuffle(QUESTIONS.filter((q) => wrongIds.has(q.id)));
-        if (!qs.length) return alert("目前錯題本是空的，表現很棒！");
-        startQuiz({ title: `Day ${current.day} 錯題複習`, mode: "custom", questions: qs, instant: true });
-      });
-      $("#btn-micro-step-cards").addEventListener("click", () => {
-        activeStepId = current.stepId || "step1";
-        switchTab("learn");
-      });
-      $("#btn-micro-bookmarks").addEventListener("click", () => {
-        const qs = shuffle(QUESTIONS.filter((q) => bookmarkIds.has(q.id)));
-        if (!qs.length) return alert("目前沒有收藏題目，刷題時可點右上角 ☆ 收藏易錯題！");
-        startQuiz({ title: `Day ${current.day} 收藏題複習`, mode: "custom", questions: qs, instant: true });
-      });
-    } else if (current.type === "mock") {
-      const yr = current.year;
-      $("#btn-micro-mock-all").addEventListener("click", () => {
-        const qs = QUESTIONS.filter((q) => q.year === yr).sort((a, b) => a.volume - b.volume || a.num - b.num);
-        startQuiz({ title: `${yr} 學年度 國小教程全套合考（50 題）`, mode: "mock", questions: qs, instant: false });
-      });
-      $("#btn-micro-mock-v1").addEventListener("click", () => {
-        const qs = QUESTIONS.filter((q) => q.year === yr && q.volume === 1).sort((a, b) => a.num - b.num);
-        startQuiz({ title: `${yr} 學年度 第 1 卷模擬考（35 題）`, mode: "mock", questions: qs, instant: false });
-      });
-      $("#btn-micro-mock-v2").addEventListener("click", () => {
-        const qs = QUESTIONS.filter((q) => q.year === yr && q.volume === 2).sort((a, b) => a.num - b.num);
-        startQuiz({ title: `${yr} 學年度 第 2 卷數學模擬考（15 題）`, mode: "mock", questions: qs, instant: false });
+      }
+      if (slideBlurBtn) {
+        slideBlurBtn.addEventListener("click", toggleBlurShared);
+      }
+      $$("[data-slide-jump]").forEach((dot) => {
+        dot.addEventListener("click", () => {
+          microSlideIndex = Number(dot.dataset.slideJump);
+          renderMicroStudio();
+        });
       });
     }
+
+    // Bind quiz / review / mock action buttons (works identically in both List and Slide views!)
+    $$("[data-micro-action]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const act = btn.dataset.microAction;
+        microSlideFullscreen = false;
+        if (act === "min") {
+          startQuiz({
+            title: `Day ${current.day} 極累保底（${current.minimalIds.length} 題）`,
+            mode: "custom",
+            questions: getQuestionsByIds(current.minimalIds),
+            instant: true,
+          });
+        } else if (act === "core") {
+          startQuiz({
+            title: `Day ${current.day} 核心必做：${current.title}`,
+            mode: "custom",
+            questions: getQuestionsByIds(current.coreIds),
+            instant: true,
+          });
+        } else if (act === "all") {
+          startQuiz({
+            title: `Day ${current.day} 完整特訓（${current.allIds.length} 題）`,
+            mode: "custom",
+            questions: getQuestionsByIds(current.allIds),
+            instant: true,
+          });
+        } else if (act === "wrong") {
+          const qs = shuffle(QUESTIONS.filter((q) => wrongIds.has(q.id)));
+          if (!qs.length) return alert("目前錯題本是空的，表現很棒！");
+          startQuiz({ title: `Day ${current.day} 錯題複習`, mode: "custom", questions: qs, instant: true });
+        } else if (act === "step-cards") {
+          activeStepId = current.stepId || "step1";
+          switchTab("learn");
+        } else if (act === "bookmarks") {
+          const qs = shuffle(QUESTIONS.filter((q) => bookmarkIds.has(q.id)));
+          if (!qs.length) return alert("目前沒有收藏題目，刷題時可點右上角 ☆ 收藏易錯題！");
+          startQuiz({ title: `Day ${current.day} 收藏題複習`, mode: "custom", questions: qs, instant: true });
+        } else if (act === "mock-all") {
+          const yr = current.year;
+          const qs = QUESTIONS.filter((q) => q.year === yr).sort((a, b) => a.volume - b.volume || a.num - b.num);
+          startQuiz({ title: `${yr} 學年度 國小教程全套合考（50 題）`, mode: "mock", questions: qs, instant: false });
+        } else if (act === "mock-v1") {
+          const yr = current.year;
+          const qs = QUESTIONS.filter((q) => q.year === yr && q.volume === 1).sort((a, b) => a.num - b.num);
+          startQuiz({ title: `${yr} 學年度 第 1 卷模擬考（35 題）`, mode: "mock", questions: qs, instant: false });
+        } else if (act === "mock-v2") {
+          const yr = current.year;
+          const qs = QUESTIONS.filter((q) => q.year === yr && q.volume === 2).sort((a, b) => a.num - b.num);
+          startQuiz({ title: `${yr} 學年度 第 2 卷數學模擬考（15 題）`, mode: "mock", questions: qs, instant: false });
+        }
+      });
+    });
   }
 
   // =========================================================
@@ -1548,8 +1856,35 @@
     });
 
     document.addEventListener("keydown", (e) => {
-      if (!quizState || quizState.submitted || $("#quiz-runner").classList.contains("hidden")) return;
       if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") return;
+
+      // Teaching slide navigation in Tab 1 (30-day micro-learning)
+      const microTabActive = $("#tab-micro") && $("#tab-micro").classList.contains("active");
+      if (microTabActive && microViewMode === "slides") {
+        if (e.key === "Escape" && microSlideFullscreen) {
+          microSlideFullscreen = false;
+          renderMicroStudio();
+          return;
+        }
+        if (e.key === "ArrowLeft") {
+          const prevSlideBtn = $("#btn-slide-prev");
+          if (prevSlideBtn && !prevSlideBtn.disabled) {
+            e.preventDefault();
+            prevSlideBtn.click();
+          }
+          return;
+        }
+        if (e.key === "ArrowRight") {
+          const nextSlideBtn = $("#btn-slide-next");
+          if (nextSlideBtn && !nextSlideBtn.disabled) {
+            e.preventDefault();
+            nextSlideBtn.click();
+          }
+          return;
+        }
+      }
+
+      if (!quizState || quizState.submitted || $("#quiz-runner").classList.contains("hidden")) return;
       const keyMap = { a: "A", b: "B", c: "C", d: "D", 1: "A", 2: "B", 3: "C", 4: "D" };
       const k = keyMap[e.key.toLowerCase()];
       if (k) {
