@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>國立臺南大學教育學程甄試｜歷屆考古題學習與線上測驗系統（111–115學年度）</title>
-  <meta name="description" content="彙整國立臺南大學師資培育中心 111 至 115 學年度教育學程甄試（教育綜合測驗第 1–3 卷）共 370 題歷屆試題、試題疑義校正、系統化學習筆記與線上模擬測驗。" />
+  <title>臺南大學教育學程甄試｜從零開始學習路線與線上測驗</title>
+  <meta name="description" content="為零基礎考生設計的國立臺南大學教育學程甄試（111–115 學年度）一步步學習網頁，從認識考試、必背法規、教心理論到馬上小測驗。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
@@ -16,35 +16,69 @@
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">南</div>
         <div>
-          <h1 class="brand-title">臺南大學教育學程甄試備試系統</h1>
-          <p class="brand-sub">111–115 學年度教育綜合測驗（第 1–3 卷 · 370 題官方題庫與學習指南）</p>
+          <h1 class="brand-title">臺南大學教育學程甄試｜從零開始備試</h1>
+          <p class="brand-sub">先看懂重點、再做 5 題驗收，一步步準備 111–115 學年度考古題</p>
         </div>
       </div>
       <nav class="main-nav" aria-label="主要功能導覽">
-        <button type="button" class="nav-tab active" data-tab="quiz" id="tab-btn-quiz">線上測驗</button>
-        <button type="button" class="nav-tab" data-tab="bank" id="tab-btn-bank">歷屆題庫</button>
-        <button type="button" class="nav-tab" data-tab="study" id="tab-btn-study">學習資料</button>
-        <button type="button" class="nav-tab" data-tab="review" id="tab-btn-review">
-          錯題與收藏 <span class="badge-count" id="nav-review-count">0</span>
+        <button type="button" class="nav-tab active" data-tab="learn" id="tab-btn-learn">1. 從零開始學</button>
+        <button type="button" class="nav-tab" data-tab="quiz" id="tab-btn-quiz">2. 線上測驗</button>
+        <button type="button" class="nav-tab" data-tab="bank" id="tab-btn-bank">
+          3. 題庫與錯題 <span class="badge-count" id="nav-review-count">0</span>
         </button>
       </nav>
     </div>
   </header>
 
   <main class="container main-content">
-    <!-- TAB 1: ONLINE QUIZ -->
-    <section id="tab-quiz" class="tab-panel active">
+    <!-- TAB 1: STEP-BY-STEP BEGINNER LEARNING PATH (DEFAULT) -->
+    <section id="tab-learn" class="tab-panel active">
+      <!-- Welcome & Program Selector -->
+      <div class="learn-hero">
+        <div class="learn-hero-top">
+          <div>
+            <span class="step-pill">新手導覽</span>
+            <h2>不知道從哪裡開始？跟著下面 5 步走就對了</h2>
+            <p class="learn-hero-desc">所有要背、要理解的重點都已經直接整理在這個頁面上。請先選擇你要報考的學程，系統會告訴你哪幾步必讀，每讀完一步就能直接做 5 題小測驗驗收！</p>
+          </div>
+          <div class="learn-progress-box">
+            <div class="learn-progress-head">
+              <span>目前學習進度</span>
+              <strong id="learn-progress-label">0 / 5 步</strong>
+            </div>
+            <div class="progress-track" style="margin-bottom:0;">
+              <div class="progress-fill" id="learn-progress-bar"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-picker" role="group" aria-label="選擇報考學程">
+          <span class="picker-label">第一步，先選你要報考的教育學程：</span>
+          <div class="picker-buttons">
+            <button type="button" class="prog-btn active" data-prog="elem">國小教育學程（考第 1 卷＋第 2 卷數學）</button>
+            <button type="button" class="prog-btn" data-prog="sec">中等 / 幼教教育學程（考第 1 卷）</button>
+            <button type="button" class="prog-btn" data-prog="sped">特殊教育學程（考第 3 卷特教導論）</button>
+          </div>
+        </div>
+        <div class="program-summary" id="program-summary"></div>
+      </div>
+
+      <!-- Step-by-step Curriculum rendered directly on the page -->
+      <div id="learning-steps-container" class="learning-steps"></div>
+    </section>
+
+    <!-- TAB 2: ONLINE QUIZ -->
+    <section id="tab-quiz" class="tab-panel">
       <div id="quiz-setup" class="quiz-setup">
         <div class="hero-strip">
           <div>
-            <h2>選擇測驗模式</h2>
-            <p>支援歷屆整卷真實計分模擬、依科目或高頻主題特訓，以及錯題本複習。所有題目均已套用南大師培中心歷年試題疑義釋疑更正。</p>
+            <h2>線上測驗中心</h2>
+            <p>可選擇「歷屆整卷真實計分模擬」，或針對單一主題抽題練習（支援即時看答案與交卷後診斷）。</p>
           </div>
           <div class="quick-stats" id="quick-stats"></div>
         </div>
 
         <div class="setup-grid">
-          <!-- Mode A: Full Exam Simulation -->
           <div class="panel-card">
             <div class="card-head">
               <h3>歷屆整卷模擬考</h3>
@@ -82,7 +116,6 @@
             <button type="button" class="btn btn-primary btn-full" id="btn-start-mock">開始整卷模擬測驗</button>
           </div>
 
-          <!-- Mode B: Custom Topic Practice -->
           <div class="panel-card">
             <div class="card-head">
               <h3>主題與科目專項練習</h3>
@@ -112,6 +145,7 @@
               <div class="form-row">
                 <label for="custom-count">題數</label>
                 <select id="custom-count">
+                  <option value="5">5 題（快速驗收）</option>
                   <option value="10">10 題</option>
                   <option value="20" selected>20 題</option>
                   <option value="35">35 題</option>
@@ -187,9 +221,30 @@
       <div id="quiz-result" class="quiz-result hidden"></div>
     </section>
 
-    <!-- TAB 2: QUESTION BANK EXPLORER -->
+    <!-- TAB 3: QUESTION BANK + WRONG BOOK + BOOKMARKS + HISTORY -->
     <section id="tab-bank" class="tab-panel">
-      <div class="toolbar-card">
+      <div class="review-header-card">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+          <div>
+            <h2>歷屆題庫查詢、錯題本與個人收藏</h2>
+            <p style="margin-bottom:0;">可搜尋 370 題完整考古題，或集中複習做錯與收藏的題目。</p>
+          </div>
+          <div class="review-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-quiz-wrong">錯題集中重練</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-quiz-bookmarks">練習收藏試題</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-clear-wrong">清空錯題本</button>
+          </div>
+        </div>
+        <div class="review-tabs" style="margin-top:14px; margin-bottom:0;">
+          <button type="button" class="pill-btn active" data-bview="all">全部題庫 (370)</button>
+          <button type="button" class="pill-btn" data-bview="wrong">錯題本 (<span id="wrong-count-pill">0</span>)</button>
+          <button type="button" class="pill-btn" data-bview="bookmarks">已收藏 (<span id="bookmark-count-pill">0</span>)</button>
+          <button type="button" class="pill-btn" data-bview="history">測驗紀錄 (<span id="history-count-pill">0</span>)</button>
+          <button type="button" class="pill-btn" data-bview="errata">試題疑義更正表</button>
+        </div>
+      </div>
+
+      <div id="bank-filters-bar" class="toolbar-card">
         <div class="search-wrap">
           <input type="search" id="bank-search" placeholder="搜尋關鍵字（例：教育基本法、皮亞傑、頂真、心智理論、115-1-15）..." />
         </div>
@@ -219,55 +274,14 @@
         </div>
         <div class="bank-summary" id="bank-summary"></div>
       </div>
+
       <div id="bank-list" class="bank-list"></div>
-    </section>
-
-    <!-- TAB 3: STUDY GUIDE HUB -->
-    <section id="tab-study" class="tab-panel">
-      <div class="study-header-card">
-        <div>
-          <h2>國立臺南大學教育學程甄試（111–115 學年度）學習資料總覽</h2>
-          <p>依據近 5 年 370 題考古題命題分布與南大師培中心公布之《參考書目》系統整理。點擊各模組「針對此主題練習」可直接進入線上測驗。</p>
-        </div>
-        <div class="study-subtabs" id="study-subtabs">
-          <button type="button" class="pill-btn active" data-module="overview">考情與書目</button>
-          <button type="button" class="pill-btn" data-module="edu">教育理念與實務</button>
-          <button type="button" class="pill-btn" data-module="chi">國語文</button>
-          <button type="button" class="pill-btn" data-module="math">數學（國小）</button>
-          <button type="button" class="pill-btn" data-module="sped">特殊教育導論</button>
-          <button type="button" class="pill-btn" data-module="errata">試題疑義校正表</button>
-        </div>
-      </div>
-      <div id="study-content" class="study-content"></div>
-    </section>
-
-    <!-- TAB 4: WRONG BOOK & BOOKMARKS -->
-    <section id="tab-review" class="tab-panel">
-      <div class="review-header-card">
-        <div>
-          <h2>錯題本與個人收藏</h2>
-          <p>系統會自動把線上測驗答錯的題目收入錯題本，您也可於各題點擊星號收藏重點試題（資料儲存於瀏覽器本機）。</p>
-        </div>
-        <div class="review-actions">
-          <button type="button" class="btn btn-primary" id="btn-quiz-wrong">錯題集中重練</button>
-          <button type="button" class="btn btn-secondary" id="btn-quiz-bookmarks">練習收藏試題</button>
-          <button type="button" class="btn btn-ghost" id="btn-clear-wrong">清空錯題本</button>
-        </div>
-      </div>
-
-      <div class="review-tabs">
-        <button type="button" class="pill-btn active" data-rview="wrong">錯題本 (<span id="wrong-count-pill">0</span>)</button>
-        <button type="button" class="pill-btn" data-rview="bookmarks">已收藏試題 (<span id="bookmark-count-pill">0</span>)</button>
-        <button type="button" class="pill-btn" data-rview="history">測驗紀錄 (<span id="history-count-pill">0</span>)</button>
-      </div>
-
-      <div id="review-list" class="bank-list"></div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>題庫資料來源：<a href="https://phpweb4.nutn.edu.tw/cte/teaching13.html" target="_blank" rel="noopener">國立臺南大學師資培育中心－學程甄試試題</a>（111–115 學年度）。僅供個人學習與備試練習使用。</p>
+      <p>題庫與參考書目來源：<a href="https://phpweb4.nutn.edu.tw/cte/teaching13.html" target="_blank" rel="noopener">國立臺南大學師資培育中心－學程甄試試題</a>（111–115 學年度）。</p>
     </div>
   </footer>
 
