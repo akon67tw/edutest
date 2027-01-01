@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>臺南大學教育學程甄試｜從零開始學習路線與線上測驗</title>
-  <meta name="description" content="為零基礎考生設計的國立臺南大學教育學程甄試（111–115 學年度）一步步學習網頁，從認識考試、必背法規、教心理論到馬上小測驗。" />
+  <title>臺南大學國小教育學程甄試｜從零開始學習與線上測驗（111–115學年度）</title>
+  <meta name="description" content="專為報考國立臺南大學國小教育學程（國小教程）設計的一步步學習網頁，收錄 111–115 學年度第 1 卷與第 2 卷共 250 題考古題與線上測驗。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
@@ -16,8 +16,8 @@
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">南</div>
         <div>
-          <h1 class="brand-title">臺南大學教育學程甄試｜從零開始備試</h1>
-          <p class="brand-sub">先看懂重點、再做 5 題驗收，一步步準備 111–115 學年度考古題</p>
+          <h1 class="brand-title">臺南大學國小教程甄試｜從零開始備試</h1>
+          <p class="brand-sub">專攻國小教育學程：第 1 卷（教育＋國語文 70 分）＋第 2 卷（數學 30 分）· 111–115 學年度共 250 題</p>
         </div>
       </div>
       <nav class="main-nav" aria-label="主要功能導覽">
@@ -31,19 +31,18 @@
   </header>
 
   <main class="container main-content">
-    <!-- TAB 1: STEP-BY-STEP BEGINNER LEARNING PATH (DEFAULT) -->
+    <!-- TAB 1: STEP-BY-STEP ELEMENTARY ROADMAP -->
     <section id="tab-learn" class="tab-panel active">
-      <!-- Welcome & Program Selector -->
       <div class="learn-hero">
         <div class="learn-hero-top">
           <div>
-            <span class="step-pill">新手導覽</span>
-            <h2>不知道從哪裡開始？跟著下面 5 步走就對了</h2>
-            <p class="learn-hero-desc">所有要背、要理解的重點都已經直接整理在這個頁面上。請先選擇你要報考的學程，系統會告訴你哪幾步必讀，每讀完一步就能直接做 5 題小測驗驗收！</p>
+            <span class="step-pill">國小教育學程專用路線</span>
+            <h2>零基礎怎麼準備國小教程？照著這 5 步讀就對了</h2>
+            <p class="learn-hero-desc">國小教程只考 <strong>第 1 卷（教育 20 題 40 分＋國語文 15 題 30 分）</strong> 與 <strong>第 2 卷（國中會考範圍數學 15 題 30 分）</strong>，合計 50 題滿分 100 分。所有要讀的重點都已經整理在下方步驟中，每讀完一步就能按按鈕「做 5 題驗收」！</p>
           </div>
           <div class="learn-progress-box">
             <div class="learn-progress-head">
-              <span>目前學習進度</span>
+              <span>國小教程學習進度</span>
               <strong id="learn-progress-label">0 / 5 步</strong>
             </div>
             <div class="progress-track" style="margin-bottom:0;">
@@ -51,19 +50,11 @@
             </div>
           </div>
         </div>
-
-        <div class="program-picker" role="group" aria-label="選擇報考學程">
-          <span class="picker-label">第一步，先選你要報考的教育學程：</span>
-          <div class="picker-buttons">
-            <button type="button" class="prog-btn active" data-prog="elem">國小教育學程（考第 1 卷＋第 2 卷數學）</button>
-            <button type="button" class="prog-btn" data-prog="sec">中等 / 幼教教育學程（考第 1 卷）</button>
-            <button type="button" class="prog-btn" data-prog="sped">特殊教育學程（考第 3 卷特教導論）</button>
-          </div>
+        <div class="program-summary" style="margin-top:0;">
+          <strong>配分重點提醒：</strong>第 1 卷教育理念（40 分）裡<strong>教育法規佔近一半</strong>，先讀步驟 1 CP 值最高；數學第 2 卷（30 分）皆為國中程度選擇題，系統已附上原卷圖形方便練習！
         </div>
-        <div class="program-summary" id="program-summary"></div>
       </div>
 
-      <!-- Step-by-step Curriculum rendered directly on the page -->
       <div id="learning-steps-container" class="learning-steps"></div>
     </section>
 
@@ -72,8 +63,8 @@
       <div id="quiz-setup" class="quiz-setup">
         <div class="hero-strip">
           <div>
-            <h2>線上測驗中心</h2>
-            <p>可選擇「歷屆整卷真實計分模擬」，或針對單一主題抽題練習（支援即時看答案與交卷後診斷）。</p>
+            <h2>國小教程線上測驗中心</h2>
+            <p>支援「全套合考（第 1 卷＋第 2 卷共 50 題 · 100 分）」、單卷練習或跨年度主題特訓。</p>
           </div>
           <div class="quick-stats" id="quick-stats"></div>
         </div>
@@ -84,7 +75,7 @@
               <h3>歷屆整卷模擬考</h3>
               <span class="tag tag-teal">真實配分與計時</span>
             </div>
-            <p class="card-desc">完整重現指定學年度與考卷，交卷後自動依官方配分計算總分並產出主題診斷報告。</p>
+            <p class="card-desc">完整重現指定學年度的國小教程筆試，交卷後自動計算分數並分析弱點主題。</p>
 
             <div class="form-row">
               <label for="mock-year">學年度</label>
@@ -98,11 +89,11 @@
             </div>
 
             <div class="form-row">
-              <label for="mock-volume">考卷別</label>
+              <label for="mock-volume">測驗卷別</label>
               <select id="mock-volume">
-                <option value="1">第 1 卷：教育理念與實務＋國語文（35 題 · 70 分）</option>
-                <option value="2">第 2 卷：數學－國小學程加考（15 題 · 30 分）</option>
-                <option value="3">第 3 卷：特殊教育導論－特教學程（40 題 · 100 分，113–115 年）</option>
+                <option value="ALL">國小教程全套合考：第 1 卷＋第 2 卷（50 題 · 100 分）</option>
+                <option value="1">只考第 1 卷：教育理念與實務＋國語文（35 題 · 70 分）</option>
+                <option value="2">只考第 2 卷：數學（15 題 · 30 分）</option>
               </select>
             </div>
 
@@ -121,16 +112,15 @@
               <h3>主題與科目專項練習</h3>
               <span class="tag tag-amber">跨年度集中特訓</span>
             </div>
-            <p class="card-desc">針對弱點單元（如教育法規、教育心理學、幾何圖形或特殊教育法）抽題強化。</p>
+            <p class="card-desc">針對弱點單元（如教育法規、教育心理學、國學常識或幾何圖形）抽題強化。</p>
 
             <div class="form-row">
               <label for="custom-subject">科目</label>
               <select id="custom-subject">
-                <option value="ALL">全部科目（370 題）</option>
+                <option value="ALL">全部科目（250 題）</option>
                 <option value="教育理念與實務">教育理念與實務（100 題）</option>
                 <option value="國語文">國語文（75 題）</option>
                 <option value="數學">數學（75 題）</option>
-                <option value="特殊教育導論">特殊教育導論（120 題）</option>
               </select>
             </div>
 
@@ -178,7 +168,7 @@
         <div class="runner-topbar">
           <div class="runner-meta">
             <span class="runner-title" id="runner-title">測驗進行中</span>
-            <span class="runner-progress-text" id="runner-progress-text">1 / 35</span>
+            <span class="runner-progress-text" id="runner-progress-text">1 / 50</span>
           </div>
           <div class="runner-actions">
             <span class="timer-pill" id="runner-timer">00:00</span>
@@ -226,8 +216,8 @@
       <div class="review-header-card">
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
           <div>
-            <h2>歷屆題庫查詢、錯題本與個人收藏</h2>
-            <p style="margin-bottom:0;">可搜尋 370 題完整考古題，或集中複習做錯與收藏的題目。</p>
+            <h2>國小教程歷屆題庫與錯題本（250 題）</h2>
+            <p style="margin-bottom:0;">可搜尋 111–115 學年度第 1 卷與第 2 卷考古題，或集中複習做錯與收藏的題目。</p>
           </div>
           <div class="review-actions">
             <button type="button" class="btn btn-primary btn-sm" id="btn-quiz-wrong">錯題集中重練</button>
@@ -236,7 +226,7 @@
           </div>
         </div>
         <div class="review-tabs" style="margin-top:14px; margin-bottom:0;">
-          <button type="button" class="pill-btn active" data-bview="all">全部題庫 (370)</button>
+          <button type="button" class="pill-btn active" data-bview="all">全部題庫 (250)</button>
           <button type="button" class="pill-btn" data-bview="wrong">錯題本 (<span id="wrong-count-pill">0</span>)</button>
           <button type="button" class="pill-btn" data-bview="bookmarks">已收藏 (<span id="bookmark-count-pill">0</span>)</button>
           <button type="button" class="pill-btn" data-bview="history">測驗紀錄 (<span id="history-count-pill">0</span>)</button>
@@ -246,7 +236,7 @@
 
       <div id="bank-filters-bar" class="toolbar-card">
         <div class="search-wrap">
-          <input type="search" id="bank-search" placeholder="搜尋關鍵字（例：教育基本法、皮亞傑、頂真、心智理論、115-1-15）..." />
+          <input type="search" id="bank-search" placeholder="搜尋關鍵字（例：教育基本法、皮亞傑、頂真、相似三角形、115-1-15）..." />
         </div>
         <div class="filter-row">
           <select id="bank-year">
@@ -262,7 +252,6 @@
             <option value="教育理念與實務">教育理念與實務</option>
             <option value="國語文">國語文</option>
             <option value="數學">數學</option>
-            <option value="特殊教育導論">特殊教育導論</option>
           </select>
           <select id="bank-topic">
             <option value="ALL">全部主題</option>
@@ -281,7 +270,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>題庫與參考書目來源：<a href="https://phpweb4.nutn.edu.tw/cte/teaching13.html" target="_blank" rel="noopener">國立臺南大學師資培育中心－學程甄試試題</a>（111–115 學年度）。</p>
+      <p>題庫與參考書目來源：<a href="https://phpweb4.nutn.edu.tw/cte/teaching13.html" target="_blank" rel="noopener">國立臺南大學師資培育中心－學程甄試試題</a>（111–115 學年度第 1 卷、第 2 卷）。</p>
     </div>
   </footer>
 

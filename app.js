@@ -6,8 +6,7 @@
     wrong: "nutn_edutest_wrong_v1",
     bookmarks: "nutn_edutest_bookmarks_v1",
     history: "nutn_edutest_history_v1",
-    prog: "nutn_edutest_program_v1",
-    doneSteps: "nutn_edutest_done_steps_v1",
+    doneSteps: "nutn_edutest_elem_done_v1",
   };
 
   function loadJson(key, fallback) {
@@ -28,7 +27,6 @@
   let wrongIds = new Set(loadJson(STORAGE_KEYS.wrong, []));
   let bookmarkIds = new Set(loadJson(STORAGE_KEYS.bookmarks, []));
   let historyList = loadJson(STORAGE_KEYS.history, []);
-  let selectedProgram = loadJson(STORAGE_KEYS.prog, "elem");
   let doneSteps = new Set(loadJson(STORAGE_KEYS.doneSteps, []));
   let openSteps = new Set(["step1"]);
 
@@ -96,89 +94,57 @@
       ? Math.round(historyList.reduce((acc, h) => acc + h.pct, 0) / historyList.length)
       : "—";
     $("#quick-stats").innerHTML = `
-      <div class="stat-chip"><strong>${QUESTIONS.length}</strong><span>收錄總題數</span></div>
+      <div class="stat-chip"><strong>${QUESTIONS.length}</strong><span>國小教程總題數</span></div>
       <div class="stat-chip"><strong>5 年</strong><span>111–115 學年度</span></div>
       <div class="stat-chip"><strong>${historyList.length}</strong><span>已完成測驗</span></div>
       <div class="stat-chip"><strong>${avgPct === "—" ? "—" : avgPct + "%"}</strong><span>平均正確率</span></div>
     `;
   }
 
-  function syncMockVolumeOptions() {
-    const year = Number($("#mock-year").value);
-    const volSel = $("#mock-volume");
-    const opt3 = volSel.querySelector('option[value="3"]');
-    const hasVol3 = year >= 113;
-    opt3.disabled = !hasVol3;
-    opt3.textContent = hasVol3
-      ? "第 3 卷：特殊教育導論－特教學程（40 題 · 100 分）"
-      : "第 3 卷：特殊教育導論（113 學年度起開設）";
-    if (!hasVol3 && volSel.value === "3") {
-      volSel.value = "1";
-    }
-  }
-
   // =========================================================
-  // STEP-BY-STEP BEGINNER LEARNING CURRICULUM
+  // ELEMENTARY PROGRAM 5-STEP LEARNING ROADMAP
   // =========================================================
-  const PROGRAMS = {
-    elem: {
-      name: "國小教育學程",
-      summary: "你要考 <strong>第 1 卷</strong>（教育理念與實務 20 題＋國語文 15 題，共 70 分）和 <strong>第 2 卷</strong>（國中程度數學 15 題，共 30 分），兩卷合計 100 分。建議依序讀完 <strong>步驟 1 → 2 → 3 → 4A → 5</strong>。",
-      required: ["step1", "step2", "step3", "step4a", "step5"],
-    },
-    sec: {
-      name: "中等 / 幼教教育學程",
-      summary: "你只需要考 <strong>第 1 卷</strong>（教育理念與實務 20 題＋國語文 15 題，滿分 70 分），<strong>不用考數學和特教導論</strong>！建議集中火力讀完 <strong>步驟 1 → 2 → 3 → 5</strong>。",
-      required: ["step1", "step2", "step3", "step5"],
-    },
-    sped: {
-      name: "特殊教育學程（國小階段）",
-      summary: "你要考 <strong>第 3 卷：特殊教育導論</strong>（40 題選擇題，每題 2.5 分，滿分 100 分）。如果你完全零基礎，最推薦直接從 <strong>步驟 4B（特教導論）</strong> 開始，最後做 <strong>步驟 5</strong>！",
-      required: ["step4b", "step5"],
-    },
-  };
-
   const LEARNING_STEPS = [
     {
       id: "step1",
       num: "1",
       title: "教育法規入門（第 1 卷 CP 值最高！）",
-      subtitle: "第 1 卷教育題有近一半都考法規，背熟以下 4 張小卡就能先拿 20 分以上",
+      subtitle: "教育理念 20 題（40 分）裡有近一半考法規，先讀熟這 4 張小卡最快拿分",
       quizLabel: "做 5 題驗收：教育法規",
       quizFilter: { subject: "教育理念與實務", topic: "教育法規與政策" },
-      mnemonic: "核心口訣：「<strong>自溝社</strong>」＝十二年國教核心素養三大面向（<strong>自</strong>主行動、<strong>溝</strong>通互動、<strong>社</strong>會參與）；「<strong>學受身人</strong>」＝《教育基本法》保障學生 4 大權利（學習權、受教育權、身體自主權、人格發展權）。",
+      mnemonic: "必背口訣：「<strong>自溝社</strong>」＝十二年國教核心素養三大面向（<strong>自</strong>主行動、<strong>溝</strong>通互動、<strong>社</strong>會參與）；「<strong>學受身人</strong>」＝《教育基本法》保障學生 4 大權利（學習權、受教育權、身體自主權、人格發展權）。",
       cards: [
         {
           title: "1. 《教育基本法》考什麼？",
           items: [
             "<strong>積極性差別待遇</strong>：政府給偏鄉或經濟文化弱勢學生更多資源補助，這叫做「垂直公平」（115-1-01）。",
-            "<strong>學生 4 大權利</strong>：學習權、受教育權、身體自主權、人格發展權。（陷阱題常混入「專業成長權」，那是老師的，不是學生的！115-1-15）",
-            "<strong>禁止體罰與霸凌</strong>：明文規定國家要保護學生不受任何體罰及霸凌行為侵害（114-1-18、115-1-06）。",
-            "<strong>老師的權利</strong>：尊重教師「專業自主」（115-1-12）。",
+            "<strong>學生 4 大權利</strong>：學習權、受教育權、身體自主權、人格發展權。（陷阱選項常混入「專業成長權」，那是老師的，不是學生的！115-1-15）",
+            "<strong>禁止體罰與霸凌</strong>：明文規定國家應使學生不受任何體罰及霸凌行為侵害（114-1-18、115-1-06）。",
+            "<strong>老師的權利</strong>：明定對教師「專業自主」應予以尊重（115-1-12）。",
           ],
         },
         {
           title: "2. 《十二年國教課綱總綱》考什麼？",
           items: [
             "<strong>核心素養三大面向</strong>：自主行動、溝通互動、社會參與（沒有「倫理道德」！114-1-20、115-1-17）。",
-            "<strong>部定課程 vs. 校訂課程</strong>：<strong>部定課程</strong>由教育部統一規劃（培養基本學力，國小共 8 大領域）；<strong>校訂課程（彈性學習課程）</strong>由學校自己設計（如社團、跨領域主題、特殊需求課程，但不包含本土語文，112-1-20、115-1-11）。",
+            "<strong>部定課程 vs. 校訂課程</strong>：<strong>部定課程</strong>由中央統一規劃（國小共 8 大領域）；<strong>校訂課程（彈性學習課程）</strong>由學校規劃（社團、跨領域主題等，不含本土語文，112-1-20、115-1-11）。",
           ],
         },
         {
-          title: "3. 法規必考數字（記這 5 個就好）",
+          title: "3. 國小法規必考數字（記這 5 個）",
           items: [
             "<strong>4 小時</strong>：國中小每學期至少實施「性別平等教育」課程或活動 4 小時（113-1-11）。",
             "<strong>29 人</strong>：國小每班學生人數以 29 人為原則（113-1-20）。",
-            "<strong>2 次</strong>：國小每學期定期紙筆評量（期中、期末）至多 2 次（113-1-13）。",
-            "<strong>24 小時</strong>：發現疑似校園霸凌，向主管機關通報最遲不能超過 24 小時（113-1-16）。",
-            "<strong>6 年</strong>：偏遠地區公費生分發後，至少實際服務滿 6 年才能申請介聘（113-1-18）。",
+            "<strong>2 次</strong>：國小每學期定期紙筆測驗（期中、期末）至多 2 次（113-1-13）。",
+            "<strong>24 小時</strong>：發現疑似校園霸凌，向主管機關通報最遲不得超過 24 小時（113-1-16）。",
+            "<strong>6 年</strong>：偏遠地區公費生分發後，至少實際服務滿 6 年始得申請介聘（113-1-18）。",
           ],
         },
         {
-          title: "4. 老師輔導責任與身分區別",
+          title: "4. 國小導師責任與教師身分",
           items: [
-            "<strong>三級輔導（學生輔導法）</strong>：國小導師至少一定要做一級「<strong>發展性輔導</strong>」（照顧全班一般身心發展）；二級介入性、三級處遇性由專輔或心理師接手（115-1-10）。",
-            "<strong>代課 vs. 代理教師</strong>：用「<strong>部分時間</strong>」代別人課務＝<strong>代課教師</strong>；用「<strong>全部時間</strong>」代課務＝<strong>代理教師</strong>（115-1-19）。",
+            "<strong>三級輔導（學生輔導法）</strong>：國小導師依法至少應執行一級「<strong>發展性輔導</strong>」（115-1-10）。",
+            "<strong>代課 vs. 代理教師</strong>：以「<strong>部分時間</strong>」擔任遺留課務＝<strong>代課教師</strong>；以「<strong>全部時間</strong>」擔任＝<strong>代理教師</strong>（115-1-19）。",
             "<strong>校事會議</strong>：老師涉嫌體罰或霸凌，校長應召開「校園事件處理會議」，成員含校長、外聘專家、教師會代表、家長會代表，<strong>不需學生代表</strong>（112-1-19、115-1-09）。",
           ],
         },
@@ -188,45 +154,43 @@
       id: "step2",
       num: "2",
       title: "教育心理學、班級經營與社會學",
-      subtitle: "這部分不用死背法條，只要搞懂 4 位心理學家和幾個生活化例子就能輕鬆拿分",
+      subtitle: "理解概念與生活化案例就能得分，掌握 4 位心理學家與班級常見效應",
       quizLabel: "做 5 題驗收：教心與教育社會學",
       quizFilter: { subject: "教育理念與實務", topic: "教育心理學與發展" },
-      mnemonic: "分辨獎懲超簡單：只要讓學生「<strong>少做一件討厭的事</strong>」（例如表現好少掃一次地、少當一次值日生），使好行為變多，這叫<strong>負增強</strong>！不要跟懲罰搞混囉（112-1-17）。",
+      mnemonic: "分辨獎懲超簡單：讓學生「<strong>少做一件討厭的事</strong>」（例如表現好少輪值一次值日生），使好行為變多，這叫<strong>負增強</strong>！剝奪喜歡的東西（如不准下課）才叫懲罰。",
       cards: [
         {
           title: "1. 四位必考心理學大師",
           items: [
-            "<strong>皮亞傑 (Piaget)</strong>：小孩用舊想法硬套新事物叫「<strong>同化</strong>」（如手裡只有鐵鎚，眼裡一切都是釘子，112-1-13）；嬰兒知道東西被遮住還在，叫「<strong>物體恆存性</strong>」（感覺動作期，111-1-11）。",
-            "<strong>維高斯基 (Vygotsky)</strong>：小孩「自己能做」跟「大人幫一點就能做」的差距叫「<strong>近側發展區 ZPD</strong>」，大人的幫忙叫「<strong>鷹架作用</strong>」；小孩自言自語的「私語」能幫助思考（111-1-13）。",
-            "<strong>艾力克遜 (Erikson)</strong>：國小階段（6–12 歲）最重要的課題是「<strong>勤奮進取 vs. 自貶自卑</strong>」（考試常考挫敗導致自卑，111-1-10、113-1-04）。",
-            "<strong>郭爾堡 (Kohlberg)</strong>：班會上大家一起討論訂定班規並遵守，屬於最高的「後習俗道德期－<strong>社會契約取向</strong>」（111-1-20）。",
+            "<strong>皮亞傑 (Piaget)</strong>：用舊基模解釋新事物叫「<strong>同化</strong>」（如手裡只有鐵鎚，眼裡一切都是釘子，112-1-13）；嬰兒知道東西遮住還在叫「<strong>物體恆存性</strong>」（感覺動作期，111-1-11）。",
+            "<strong>維高斯基 (Vygotsky)</strong>：自己能做與大人協助間的差距叫「<strong>近側發展區 ZPD</strong>」，協助叫「<strong>鷹架作用</strong>」；兒童自言自語的「私語」是思考工具（111-1-13）。",
+            "<strong>艾力克遜 (Erikson)</strong>：國小階段（6–12 歲）發展任務為「<strong>勤奮進取 vs. 自貶自卑</strong>」（111-1-10、113-1-04）。",
+            "<strong>郭爾堡 (Kohlberg)</strong>：班會大家一起討論訂定班規並遵守，屬於後習俗道德期「<strong>社會契約取向</strong>」（111-1-20）。",
           ],
         },
         {
-          title: "2. 班級經營與增強技巧",
+          title: "2. 班級經營與記憶效應",
           items: [
-            "<strong>普利馬克原則 (Premack)</strong>：先做不喜歡的事，才能做喜歡的事。例：「寫完作業訂正後，才可以看班級圖書／去操場玩」（113-1-06、115-1-05）。",
-            "<strong>漣漪效應 (Ripple Effect)</strong>：老師放任某位同學搗蛋不處理，結果其他同學也跟著學壞（115-1-14）。",
-            "<strong>閃光燈效應</strong>：宣導防災時剛好廚房冒煙警鈴大作，震撼情緒讓學生記憶超深刻（115-1-03）。",
+            "<strong>普利馬克原則 (Premack)</strong>：先完成低頻任務（寫完作業訂正），才可做高頻喜歡的事（借閱班級圖書／去操場玩，113-1-06、115-1-05）。",
+            "<strong>漣漪效應 (Ripple Effect)</strong>：老師忽略某位學生偏差行為不管，導致其他學生偏差行為也跟著增加（115-1-14）。",
+            "<strong>閃光燈效應</strong>：強烈情緒震撼事件（宣導火災時廚房剛好冒煙警鈴大作）使記憶特別鮮明（115-1-03）。",
             "<strong>布魯姆 (Bloom) 教學目標</strong>：分成「<strong>認知、情意、技能</strong>」三大領域（114-1-19）。",
           ],
         },
         {
-          title: "3. 教育社會學與資本",
+          title: "3. 教育社會學三大觀點",
           items: [
-            "<strong>文化資本 (Bourdieu)</strong>：爸媽從小培養的談吐氣質、閱讀習慣、藝術品味，讓孩子在學校佔有優勢（115-1-02）。",
-            "<strong>結構功能論</strong>：把學校看成和諧合作的社會縮影，負責培養與篩選人才（112-1-05）。",
-            "<strong>符號互動論</strong>：老師先放下學生的家庭背景成見，只從每天師生互動去理解學生（112-1-08）。",
+            "<strong>文化資本 (Bourdieu)</strong>：家庭給予的談吐氣質、生活習慣與學習優勢（115-1-02）。",
+            "<strong>結構功能論</strong>：重視社會和諧共識與人才篩選機制（112-1-05）。",
+            "<strong>符號互動論</strong>：先擱置學生的家庭社經背景，純粹從師生日常互動去理解學生（112-1-08）。",
           ],
         },
         {
-          title: "4. 課程的 4 種樣子與 STEAM",
+          title: "4. 課程 4 型態與 STEAM",
           items: [
-            "<strong>正式課程</strong>：課表上的國語、數學等科目。",
-            "<strong>非正式課程</strong>：學校行事曆常態辦的<strong>運動會、校慶、國語文競賽</strong>（115-1-20）。",
-            "<strong>潛在課程</strong>：沒寫在課表上，但學生從環境或故事裡默默學到的觀念（112-1-16）。",
-            "<strong>懸缺課程</strong>：學校「應該教卻沒教」的內容（112-1-15）。",
-            "<strong>STEAM</strong>：科學(S)、科技(T)、工程(E)、藝術(A)、數學(M)，<strong>不包含語文或管理</strong>（115-1-04）。",
+            "<strong>非正式課程</strong>：國小行事曆常態安排的<strong>運動會、國語文競賽</strong>（115-1-20）。",
+            "<strong>潛在課程</strong>：非預期學到的態度與價值觀（112-1-16）；<strong>懸缺課程</strong>：學校應教卻未教的內容（112-1-15）。",
+            "<strong>STEAM</strong>：科學(S)、科技(T)、工程(E)、藝術(A)、數學(M)，<strong>不含語文</strong>（115-1-04）。",
           ],
         },
       ],
@@ -234,126 +198,83 @@
     {
       id: "step3",
       num: "3",
-      title: "國語文高頻考點（第 1 卷 21–35 題）",
-      subtitle: "共 15 題佔 30 分！重點不在背整本國學，而是掌握近五年常重複出現的題型",
+      title: "國語文高頻考點（第 1 卷 21–35 題 · 佔 30 分）",
+      subtitle: "把握國音特點、修辭辨析、壽誕題辭、歲次干支與經典名篇",
       quizLabel: "做 5 題驗收：國語文",
       quizFilter: { subject: "國語文", topic: "ALL" },
-      mnemonic: "南大國語文超愛考<strong>「應用文題辭」、「修辭辨析」、「國音常識」</strong>與<strong>「經典名篇」</strong>，這四塊掌握好就穩拿基本盤！",
+      mnemonic: "南大國語文常考「<strong>應用文題辭</strong>」、「<strong>修辭辨析</strong>」、「<strong>國音常識</strong>」與「<strong>經典名篇</strong>」，每類都有固定考法！",
       cards: [
         {
           title: "1. 國音與聲韻必考題",
           items: [
-            "<strong>國音三大特點</strong>：<strong>入聲消失</strong>、<strong>鼻音韻尾合併</strong>（-m 併入 -n）、<strong>部分濁聲母清化</strong>；注意「舌尖前音 ㄗㄘㄙ」與「舌尖後音 ㄓㄔㄕㄖ」<strong>並沒有混合</strong>（114-1-35）。",
-            "<strong>「ㄕ」和「ㄖ」的差別</strong>：都在舌尖後發音，唯一主要差別在「<strong>清濁音</strong>」（念 ㄖ 時聲帶會振動，114-1-25）。",
+            "<strong>國音特點</strong>：入聲消失、鼻音韻尾合併（-m 併入 -n）、部分濁聲母清化；「舌尖前音 ㄗㄘㄙ」與「舌尖後音 ㄓㄔㄕㄖ」並未混合（114-1-35）。",
+            "<strong>「ㄕ」與「ㄖ」差別</strong>：主要差別在於「<strong>清濁音</strong>」（念 ㄖ 時聲帶振動，114-1-25）。",
           ],
         },
         {
           title: "2. 詞彙與修辭快速分辨",
           items: [
-            "<strong>偏義複詞</strong>：兩個相反意思的字湊在一起，只取其中一個字的意思，例如「存亡」（偏亡）、「恩仇」（偏仇）；但「間隔」兩字意思相同，不是偏義複詞（114-1-22）。",
-            "<strong>雙重否定＝肯定</strong>：例如「無遠弗屆」、「攻無不克」都表示完全肯定的意思（115-1-29）。",
-            "<strong>頂真＋層遞</strong>：「天時不如地利，地利不如人和」（上一句尾接下一句頭＝頂真；意義步步升高＝層遞，115-1-33）。",
-            "<strong>回文</strong>：「弟子不必不如師，師不必賢於弟子」（詞語往復調換，114-1-29）。",
+            "<strong>偏義複詞</strong>：由相反詞組合但只取其一義，如「存亡」、「恩仇」；「間隔」為同義複詞，非偏義（114-1-22）。",
+            "<strong>雙重否定＝肯定</strong>：「無遠弗屆／攻無不克」皆表肯定（115-1-29）。",
+            "<strong>頂真＋層遞</strong>：「天時不如地利，地利不如人和」（115-1-33）；<strong>回文</strong>：「弟子不必不如師，師不必賢於弟子」（114-1-29）。",
+            "<strong>數量詞實虛指</strong>：「一片風帆」實指船帆；「一片春愁」為虛指（115-1-25）。",
           ],
         },
         {
-          title: "3. 壽誕題辭、歲次與對聯",
+          title: "3. 壽誕題辭、對聯與歲次",
           items: [
-            "<strong>男生祝壽</strong>：用「<strong>椿庭日永</strong>」（椿＝父親）；<strong>女生祝壽</strong>：用「慶衍萱疇」、「懿德長昭」（萱＝母親，114-1-34）。",
-            "<strong>文章賀辭 vs. 賢才</strong>：「含英咀華、揚葩振藻、繡虎雕龍」是誇文章好；「<strong>鳳振高岡</strong>」是誇賢才出仕（115-1-34）。",
-            "<strong>干支歲次推算</strong>：12 年後生肖相同，天干會往後跳 <strong>2 位</strong>！例如「丙午」的下一個馬年＝丙→丁→<strong>戊午</strong>（115-1-28）。",
+            "<strong>男生祝壽</strong>：「<strong>椿庭日永</strong>」（椿＝父）；<strong>女生祝壽</strong>：「慶衍萱疇」、「懿德長昭」（114-1-34）。",
+            "<strong>文章賀辭 vs. 賢才</strong>：「含英咀華、揚葩振藻、繡虎雕龍」誇文章，「<strong>鳳振高岡</strong>」喻賢才出仕（115-1-34）。",
             "<strong>行業對聯</strong>：「大塊能相假，名山不獨藏」＝<strong>出版業／書店</strong>（115-1-32）。",
+            "<strong>干支歲次</strong>：12 年後同生肖，天干進 <strong>2 位</strong>！例：丙午的下個馬年為「<strong>戊午</strong>」（115-1-28）。",
           ],
         },
         {
-          title: "4. 經典作品與俗諺常客",
+          title: "4. 經典作品與俗諺",
           items: [
-            "<strong>《禮記‧學記》</strong>：「嚴師為難」的「嚴」＝<strong>尊敬</strong>；「又從而庸之」的「庸」＝<strong>歸功</strong>（114-1-24、26）。",
-            "<strong>作家典故</strong>：唐代草堂＝<strong>杜甫</strong>（115-1-31）；「詠絮之才」讚女子才華＝謝道韞（114-1-28）；〈赤壁賦〉寫客吹洞簫＝在描寫<strong>洞簫聲音</strong>的感染力（115-1-35）。",
+            "<strong>《禮記‧學記》</strong>：「嚴師為難」的嚴＝<strong>尊敬</strong>；「又從而庸之」的庸＝<strong>歸功</strong>（114-1-24、26）。",
+            "<strong>作家典故</strong>：唐代草堂＝<strong>杜甫</strong>（115-1-31）；「詠絮之才」指謝道韞（114-1-28）；〈赤壁賦〉寫客吹洞簫＝描寫<strong>洞簫的聲音</strong>（115-1-35）。",
             "<strong>閩南語俗諺</strong>：「膨風水蛙刣無肉」＝虛有其表；「<strong>六月芥菜</strong>（假有心）」＝<strong>虛情假意</strong>（114-1-33）。",
           ],
         },
       ],
     },
     {
-      id: "step4a",
-      num: "4A",
-      title: "數學核心公式與題型（國小學程必看）",
-      subtitle: "第 2 卷共 15 題（30 分），難度相當於「國中教育會考」，這裡幫你濃縮最常考的 4 類解題法",
-      quizLabel: "做 5 題驗收：國小學程數學",
+      id: "step4",
+      num: "4",
+      title: "國小教程必考數學（第 2 卷 15 題 · 佔 30 分）",
+      subtitle: "範圍為國中教育會考數學，幾何與因倍數出現比例最高，測驗中會附上原卷清晰圖形",
+      quizLabel: "做 5 題驗收：國小教程數學",
       quizFilter: { subject: "數學", topic: "ALL" },
-      mnemonic: "數學第 2 卷每題都已附上「官方原卷高畫質圖形」，作答時可以直接看圖形與公式！",
+      mnemonic: "數學第 2 卷每題都附上「<strong>官方原卷高畫質圖形</strong>」，不用擔心符號或幾何圖看不清楚！",
       cards: [
         {
           title: "1. 質因數與最大公因數",
           items: [
-            "<strong>平方整除原則</strong>：如果知道兩數乘積 a × b = 2⁵ × 3² × 5，因為最大公因數 d 會同時整除 a 和 b，所以 <strong>d² 一定要能整除 a × b</strong>！因此 d 最多只能有 2² × 3¹，絕對不可能是 8（2³）（115-2-13）。",
-            "<strong>折扣與買二送一</strong>：先算總共買幾件才需付錢（例如買 2 送 1、帶 4 件只要付 3 件的錢），加上其他商品後，再檢查有沒有滿 1000 元打 9 折（115-2-11）。",
+            "<strong>平方整除原則</strong>：若 a × b = 2⁵ × 3² × 5，因為最大公因數 d 同時整除 a 和 b，所以 <strong>d² 必整除 a × b</strong>，因此 d 最多只能有 2² × 3¹，不可能為 8（2³）（115-2-13）。",
+            "<strong>買二送一與折扣</strong>：先算實際付錢件數（如買 2 送 1 帶 4 件付 3 件），加其他商品後再算滿千打 9 折（115-2-11）。",
           ],
         },
         {
-          title: "2. 幾何與圖形（出題比例最高！）",
+          title: "2. 幾何與圖形（最高頻！）",
           items: [
-            "<strong>竹竿測高（相似三角形）</strong>：記得先把每根高度減掉「眼睛離地高度」（例如眼睛高 1.6m），再用水平距離比＝垂直高度比去算（115-2-07）。",
-            "<strong>角平分線＋平行線＝等腰三角形</strong>：看到平行線裡又有角平分線，內錯角相等會立刻生出等腰三角形（兩腰等長），再用相似三角形邊長成比例求解（115-2-14）。",
-            "<strong>角柱與角錐公式</strong>：n 角柱有 3n 條邊、n+2 個面；n 角錐有 2n 條邊、n+1 個面（114-2-08）。",
+            "<strong>竹竿測高（相似三角形）</strong>：先把竿高與杆高扣掉「眼睛離地高度」（例 1.6m），再用水平距離比＝垂直高度比求解（115-2-07）。",
+            "<strong>角平分線＋平行線＝等腰三角形</strong>：內錯角相等會得出等腰三角形（兩腰等長），再搭配相似三角形比例求解（115-2-14）。",
+            "<strong>角柱與角錐</strong>：n 角柱有 3n 邊、n+2 面；n 角錐有 2n 邊、n+1 面（114-2-08）。",
           ],
         },
         {
           title: "3. 一次與二次函數",
           items: [
-            "<strong>一次函數 y = ax + b</strong>：a ＞ 0 直線往右上斜（a 越大越陡），b 是跟 y 軸的交點高度（112-2-05）。",
-            "<strong>二次函數對稱軸</strong>：若寫成 y = b(x − x₁)(x − x₂)，兩個 x 軸交點就是 x₁ 和 x₂，對稱軸就在正中間 <strong>x = (x₁ + x₂) / 2</strong>！平移只看兩條對稱軸距離（115-2-12）。",
+            "<strong>一次函數 y = ax + b</strong>：a ＞ 0 往右上斜、b 為與 y 軸交點高度（112-2-05）。",
+            "<strong>二次函數對稱軸</strong>：若 y = b(x − x₁)(x − x₂)，對稱軸就在兩根正中間 <strong>x = (x₁ + x₂) / 2</strong>！圖形平移只要算兩對稱軸差距（115-2-12）。",
           ],
         },
         {
           title: "4. 盒狀圖與機率",
           items: [
-            "<strong>盒狀圖四分位數</strong>：Q₁（第 25%）、Q₂ 中位數（第 50%）、Q₃（第 75%）把全班人數切成 4 等份。例如 36 人中，第 18–19 名在中位數附近，第 27 名在 Q₃ 附近，看分數落點就能推算名次區間（115-2-05）。",
-          ],
-        },
-      ],
-    },
-    {
-      id: "step4b",
-      num: "4B",
-      title: "特殊教育導論核心（特教學程必看）",
-      subtitle: "第 3 卷共 40 題（100 分），聚焦 112 年新修《特殊教育法》、鑑定安置與各類障礙實務",
-      quizLabel: "做 5 題驗收：特殊教育導論",
-      quizFilter: { subject: "特殊教育導論", topic: "ALL" },
-      mnemonic: "最新特教法三大必記數字：身心障礙分 <strong>13 類</strong>（人數最多＝<strong>學習障礙</strong>）、資賦優異分 <strong>6 類</strong>、特教支持網絡須於 <strong>2 星期內</strong> 提供服務！",
-      cards: [
-        {
-          title: "1. 112 年修訂《特殊教育法》核心",
-          items: [
-            "<strong>身障 13 類 vs. 資優 6 類</strong>：身心障礙共 13 類（115-3-01），其中人數最多為<strong>學習障礙</strong>（115-3-03）；資賦優異共 6 類（一般智能、學術性向、藝術、創造、領導、其他特殊才能，115-3-17）。",
-            "<strong>四種個別化計畫別搞混</strong>：身心障礙學生訂 <strong>IEP（個別化教育計畫）</strong>；資賦優異學生訂 <strong>IGP（個別輔導計畫）</strong>（115-3-27）；發展遲緩嬰幼兒家庭訂 <strong>IFSP</strong>。",
-            "<strong>支持網絡與鑑輔會</strong>：主管機關設「特殊教育學生鑑定及就學輔導會（鑑輔會）」；學校申請特教支持網絡服務後，須於 <strong>2 星期內</strong>回應提供（115-3-20、21）。",
-          ],
-        },
-        {
-          title: "2. 融合教育與課程調整",
-          items: [
-            "<strong>最少限制環境 (LRE)</strong>：優先安置在普通班＋支持服務；「在家教育／床邊教學」限制最大；讓普通生去特教班一起活動叫「<strong>逆向回歸</strong>」（115-3-10、11、14）。",
-            "<strong>通用設計 (UDL)</strong>：一開始設計就讓所有人都能用；「無障礙設計」常是蓋完後再針對身障者補救加裝（115-3-12）。",
-            "<strong>特教課程調整 5 向度</strong>：學習內容、學習歷程、學習環境、學習評量、學習節數／學分數（115-3-37）。",
-          ],
-        },
-        {
-          title: "3. 評量與行為介入 (FBA / PBS)",
-          items: [
-            "<strong>轉介前介入 (RTI)</strong>：先在普通班調整教法，減少不必要的特教轉介（115-3-05）。",
-            "<strong>動態評量</strong>：用「標準化提示流程」看學生接受提示後的潛能與思考過程（115-3-39）。",
-            "<strong>行為功能評量 (FBA)</strong>：找行為的「前事(A) → 行為(B) → 後果/功能(C)」。若學生寫不出來就尖叫，被叫去後面冷靜不用寫功課，功能就是「<strong>逃避任務</strong>」！要配合「正向行為支持 (PBS)」教他舉手說請幫我（115-3-18）。",
-          ],
-        },
-        {
-          title: "4. 各類障礙關鍵特質與專業團隊",
-          items: [
-            "<strong>自閉症 (ASD)</strong>：<strong>心智理論</strong>缺損（不懂換位思考，如當眾說校長講太久，115-3-35）；行程異動需<strong>事前預告＋視覺提示卡</strong>（114-3-29、30）。",
-            "<strong>智能障礙</strong>：須同時看「智力」與「適應行為」，教學常採「工作分析法」（步驟依程度調整，非一律硬拆 20 步）與培養「自我決策」（115-3-29、30、31）。",
-            "<strong>視障／聽障</strong>：大腦皮質受損有看沒有到叫「視覺皮質盲」（115-3-32）；聽損達 <strong>90 分貝以上</strong>稱「聾」（115-3-24），上課應多用視覺媒體、講義與黑板關鍵字（115-3-40）。",
-            "<strong>誰該找哪位治療師？</strong>：手部精細動作與自己吃飯找<strong>職能治療師 (OT)</strong>（115-3-26）；抱持擺位找物理治療師 (PT)；溝通圖卡找語言治療師 (SLP)。翻頁防滑墊是「低科技輔具」（115-3-16）。",
+            "<strong>盒狀圖四分位數</strong>：Q₁(25%)、Q₂ 中位數(50%)、Q₃(75%) 將全班人數四等分，例如 36 人中第 18–19 名為中位數、第 27 名在 Q₃ 附近（115-2-05）。",
+            "<strong>合箱抽球機率</strong>：先算各箱紅球數再相加除以總球數（115-2-04）。",
           ],
         },
       ],
@@ -361,26 +282,27 @@
     {
       id: "step5",
       num: "5",
-      title: "實戰整卷模擬與錯題複習",
-      subtitle: "讀完前面重點並通過 5 題小驗收後，就可以挑戰完整的一份歷屆考卷了！",
-      quizLabel: "立即前往 115 學年度整卷模擬",
+      title: "國小教程全真模擬考（第 1 卷＋第 2 卷合考 50 題 · 100 分）",
+      subtitle: "讀完前面 4 步並通過 5 題小驗收後，就能來挑戰完整一套國小教程考古題了！",
+      quizLabel: "立即挑戰 115 學年度國小教程全套（50 題 · 100 分）",
       quizFilter: null,
-      mnemonic: "建議模擬順序：先做 <strong>115 學年度（最新）</strong> 測試目前實力，錯題系統會自動幫你收進「題庫與錯題」分頁，再回頭做 114、113 學年度！",
+      mnemonic: "建議模擬順序：先做 <strong>115 學年度（最新）</strong> 測試目前實力，錯題會自動收進「3. 題庫與錯題」，再依序刷 114、113 學年度！",
       cards: [
         {
-          title: "考試小叮嚀",
+          title: "國小教程考卷配分結構",
           items: [
-            "第 1 卷共 35 題（教育 20 題＋國語文 15 題，70 分）；第 2 卷數學 15 題（30 分）；第 3 卷特教導論 40 題（100 分）。",
-            "本系統已自動套用南大師培中心歷年公告之「試題疑義更正」與「送分題」，模擬分數會直接反映官方最終給分標準。",
+            "<strong>第 1 卷（70 分）</strong>：第 1–20 題教育理念與實務（40 分）＋第 21–35 題國語文（30 分）。",
+            "<strong>第 2 卷（30 分）</strong>：第 1–15 題數學（國中教育會考範圍）。",
+            "本系統已自動套用南大師培中心歷年公告之「試題疑義更正」與「送分題」。",
           ],
         },
         {
-          title: "官方參考書目（想深入研讀時再買）",
+          title: "官方參考書目（想深入補充再買）",
           items: [
-            "教育概論：吳清山（2023）。五南圖書。",
-            "教育法規：吳明隆、陳國泰（2023）。《教育法規重點精要》。五南圖書。",
-            "教育心理學：Robert E. Slavin（2021）張文哲譯；吳俊憲、吳錦惠（2023）。",
-            "特殊教育導論：孟瑛如等（2024）。《特殊教育概現況與趨勢》。心理出版社。",
+            "吳清山（2023）。《教育概論》。五南圖書。",
+            "吳明隆、陳國泰（2023）。《教育法規重點精要》。五南圖書。",
+            "Robert E. Slavin（2021）。《教育心理學：理論與實際》（4 版，張文哲譯）。學富文化。",
+            "吳俊憲、吳錦惠（2023）。《圖解教育心理學》（2 版）。五南圖書。",
           ],
         },
       ],
@@ -388,24 +310,16 @@
   ];
 
   function renderLearningRoadmap() {
-    const prog = PROGRAMS[selectedProgram];
-    $$(".prog-btn").forEach((b) => b.classList.toggle("active", b.dataset.prog === selectedProgram));
-    $("#program-summary").innerHTML = prog.summary;
-
-    const reqSteps = LEARNING_STEPS.filter((s) => prog.required.includes(s.id));
-    const completedCount = reqSteps.filter((s) => doneSteps.has(s.id)).length;
-    $("#learn-progress-label").textContent = `${completedCount} / ${reqSteps.length} 步`;
-    $("#learn-progress-bar").style.width = `${Math.round((completedCount / reqSteps.length) * 100)}%`;
+    const completedCount = LEARNING_STEPS.filter((s) => doneSteps.has(s.id)).length;
+    $("#learn-progress-label").textContent = `${completedCount} / ${LEARNING_STEPS.length} 步`;
+    $("#learn-progress-bar").style.width = `${Math.round((completedCount / LEARNING_STEPS.length) * 100)}%`;
 
     $("#learning-steps-container").innerHTML = LEARNING_STEPS.map((st) => {
-      const isRequired = prog.required.includes(st.id);
       const isDone = doneSteps.has(st.id);
       const isOpen = openSteps.has(st.id);
       const badgeHtml = isDone
         ? `<span class="tag tag-teal">已完成</span>`
-        : isRequired
-        ? `<span class="tag tag-amber">必讀單元</span>`
-        : `<span class="tag tag-muted">此學程免考（可略過）</span>`;
+        : `<span class="tag tag-amber">必讀步驟</span>`;
 
       const cardsHtml = st.cards
         .map(
@@ -419,7 +333,7 @@
         .join("");
 
       return `
-        <article class="step-card ${isOpen ? "is-open" : ""} ${isDone ? "is-done" : ""} ${!isRequired ? "is-optional" : ""}" data-step-id="${st.id}">
+        <article class="step-card ${isOpen ? "is-open" : ""} ${isDone ? "is-done" : ""}" data-step-id="${st.id}">
           <div class="step-header" data-toggle-step="${st.id}">
             <div class="step-title-group">
               <div class="step-num">${isDone ? "✓" : st.num}</div>
@@ -450,7 +364,6 @@
       `;
     }).join("");
 
-    // Bind events
     $$("[data-toggle-step]").forEach((hdr) => {
       hdr.addEventListener("click", () => {
         const id = hdr.dataset.toggleStep;
@@ -466,11 +379,9 @@
         if (doneSteps.has(id)) doneSteps.delete(id);
         else {
           doneSteps.add(id);
-          // Auto open next required step
-          const req = PROGRAMS[selectedProgram].required;
-          const idx = req.indexOf(id);
-          if (idx >= 0 && idx + 1 < req.length) {
-            openSteps.add(req[idx + 1]);
+          const idx = LEARNING_STEPS.findIndex((x) => x.id === id);
+          if (idx >= 0 && idx + 1 < LEARNING_STEPS.length) {
+            openSteps.add(LEARNING_STEPS[idx + 1].id);
           }
         }
         saveJson(STORAGE_KEYS.doneSteps, Array.from(doneSteps));
@@ -483,15 +394,12 @@
         const st = LEARNING_STEPS.find((x) => x.id === btn.dataset.stepQuiz);
         if (!st) return;
         if (!st.quizFilter) {
-          const targetVol = selectedProgram === "sped" ? 3 : 1;
-          const qs = QUESTIONS.filter((q) => q.year === 115 && q.volume === targetVol).sort((a, b) => a.num - b.num);
-          const volName = targetVol === 3 ? "第 3 卷（特殊教育導論）" : "第 1 卷（教育＋國語文）";
-          startQuiz({ title: `115 學年度 ${volName}`, mode: "mock", volume: targetVol, questions: qs, instant: false });
+          const qs = QUESTIONS.filter((q) => q.year === 115).sort((a, b) => a.volume - b.volume || a.num - b.num);
+          startQuiz({ title: "115 學年度 國小教程全套（第 1 卷＋第 2 卷）", mode: "mock", questions: qs, instant: false });
           return;
         }
         const { subject, topic } = st.quizFilter;
-        let pool = QUESTIONS.filter((q) => q.subject === subject && (topic === "ALL" || q.topic === topic));
-        // Prefer recent 114-115 questions first for clarity
+        const pool = QUESTIONS.filter((q) => q.subject === subject && (topic === "ALL" || q.topic === topic));
         const recent = shuffle(pool.filter((q) => q.year >= 114));
         const older = shuffle(pool.filter((q) => q.year < 114));
         const picked = recent.concat(older).slice(0, 5);
@@ -513,7 +421,7 @@
   // =========================================================
   // QUIZ ENGINE
   // =========================================================
-  function startQuiz({ title, mode, volume = null, questions, instant = false }) {
+  function startQuiz({ title, mode, questions, instant = false }) {
     if (!questions.length) {
       alert("沒有符合條件的試題！");
       return;
@@ -523,7 +431,6 @@
     quizState = {
       title,
       mode,
-      volume,
       questions,
       answers: {},
       currentIndex: 0,
@@ -580,10 +487,6 @@
       ? `<span class="tag tag-errata">官方釋疑：${esc(q.ans)} 皆可</span>`
       : "";
 
-    const passageHtml = q.passage
-      ? `<div class="passage-box"><strong>題組情境：</strong>${esc(q.passage)}</div>`
-      : "";
-
     const imageHtml = q.image
       ? `<div class="math-figure-wrap">
            <img src="${esc(q.image)}" alt="${esc(q.year)}學年度數學第${q.num}題原卷圖形" loading="lazy" />
@@ -624,7 +527,7 @@
       } else if (isCorrectAnswer(q, chosen)) {
         feedbackHtml = `<div class="feedback-banner ok">答對了！官方參考答案：<strong>${esc(q.ans)}</strong></div>`;
       } else {
-        feedbackHtml = `<div class="feedback-banner bad">答錯了（您選 ${esc(chosen)}）。官方正確答案為：<strong>${esc(q.ans)}</strong>，已自動收錄至「題庫與錯題」。</div>`;
+        feedbackHtml = `<div class="feedback-banner bad">答錯了（您選 ${esc(chosen)}）。官方正確答案為：<strong>${esc(q.ans)}</strong>，已自動收錄至「3. 題庫與錯題」。</div>`;
       }
     }
 
@@ -640,7 +543,6 @@
           ${isStarred ? "★ 已收藏" : "☆ 收藏"}
         </button>
       </div>
-      ${passageHtml}
       <div class="q-stem">${esc(q.stem)}</div>
       ${imageHtml}
       <div class="options-list">${optionsHtml}</div>
@@ -730,11 +632,10 @@
 
     const total = quizState.questions.length;
     const pct = Math.round((correctCount / total) * 100);
-    let scoreText = `${correctCount} / ${total} 題`;
-    if (quizState.mode === "mock") {
-      const perQ = quizState.volume === 3 ? 2.5 : 2;
-      scoreText = `${correctCount * perQ} / ${total * perQ} 分`;
-    }
+    // In Elementary exam, every question in Vol 1 & Vol 2 is worth 2 points
+    const scoreText = quizState.mode === "mock"
+      ? `${correctCount * 2} / ${total * 2} 分`
+      : `${correctCount} / ${total} 題`;
 
     historyList.unshift({
       date: new Date().toLocaleString("zh-TW", { hour12: false }),
@@ -779,7 +680,6 @@
                 </div>
                 <span class="tag tag-amber">您的作答：${chosen ? esc(chosen) : "未作答"} ｜ 正解：${esc(q.ans)}</span>
               </div>
-              ${q.passage ? `<div class="passage-box">${esc(q.passage)}</div>` : ""}
               <div class="q-stem">${esc(q.stem)}</div>
               ${q.image ? `<div class="math-figure-wrap"><img src="${esc(q.image)}" alt="題圖" /></div>` : ""}
               <div class="bank-opts">
@@ -887,7 +787,7 @@
       listEl.innerHTML = `
         <div class="study-section table-scroll">
           <div class="study-section-head">
-            <h3>國立臺南大學官方試題疑義與更正紀錄總表（111–115 學年度）</h3>
+            <h3>國小教程官方試題疑義與更正紀錄表（111–115 學年度第 1、2 卷）</h3>
           </div>
           <table class="study-table">
             <thead><tr><th>學年度</th><th>卷別與題號</th><th>官方釋疑公告結果</th><th>系統計分方式</th></tr></thead>
@@ -898,11 +798,8 @@
               <tr><td>112 學年度</td><td>第 1 卷第 20 題</td><td>題幹缺乏彈性，本題「送分」</td><td>送分（選任一選項均計分）</td></tr>
               <tr><td>113 學年度</td><td>第 1 卷第 34 題</td><td>答案更改為「B」、「C」皆可</td><td>選 B 或 C 皆計為答對</td></tr>
               <tr><td>113 學年度</td><td>第 2 卷第 1 題</td><td>本題「送分」</td><td>送分</td></tr>
-              <tr><td>113 學年度</td><td>第 3 卷第 18 題</td><td>答案更改為「B」</td><td>正解為 B</td></tr>
-              <tr><td>113 學年度</td><td>第 3 卷第 27 題</td><td>無適合選項，本題「送分」</td><td>送分</td></tr>
               <tr><td>114 學年度</td><td>第 2 卷第 8 題</td><td>答案更改為「A」</td><td>正解為 A</td></tr>
               <tr><td>114 學年度</td><td>第 2 卷第 11 題</td><td>超出國中會考範圍，本題「送分」</td><td>送分</td></tr>
-              <tr><td>114 學年度</td><td>第 3 卷第 25 題</td><td>題幹有誤，答案「B」、「C」、「D」皆可</td><td>選 B、C 或 D 皆計為答對</td></tr>
             </tbody>
           </table>
         </div>
@@ -933,7 +830,6 @@
       return;
     }
 
-    // activeBankView === "all"
     const qStr = ($("#bank-search").value || "").trim().toLowerCase();
     const yearVal = $("#bank-year").value;
     const subjVal = $("#bank-subject").value;
@@ -945,7 +841,7 @@
       if (subjVal !== "ALL" && q.subject !== subjVal) return false;
       if (topicVal !== "ALL" && q.topic !== topicVal) return false;
       if (qStr) {
-        const hay = `${q.id} ${q.stem} ${q.options.join(" ")} ${q.passage || ""} ${q.topic}`.toLowerCase();
+        const hay = `${q.id} ${q.stem} ${q.options.join(" ")} ${q.topic}`.toLowerCase();
         if (!hay.includes(qStr)) return false;
       }
       return true;
@@ -989,7 +885,6 @@
             </button>
           </div>
         </div>
-        ${q.passage ? `<div class="passage-box"><strong>題組情境：</strong>${esc(q.passage)}</div>` : ""}
         <div class="q-stem" style="font-size:15.5px; margin-bottom:10px;">${esc(q.stem)}</div>
         ${q.image ? `<div class="math-figure-wrap"><img src="${esc(q.image)}" alt="${esc(q.id)}" loading="lazy" /></div>` : ""}
         <div class="bank-opts">
@@ -1026,30 +921,15 @@
   function init() {
     updateReviewCounts();
     updateQuickStats();
-    syncMockVolumeOptions();
     syncTopicDropdown("#custom-subject", "#custom-topic");
     syncTopicDropdown("#bank-subject", "#bank-topic");
 
-    // Set initial open step based on selected program
-    const req = PROGRAMS[selectedProgram].required;
-    const firstUndone = req.find((id) => !doneSteps.has(id)) || req[0];
-    openSteps = new Set([firstUndone]);
+    const firstUndone = LEARNING_STEPS.find((s) => !doneSteps.has(s.id)) || LEARNING_STEPS[0];
+    openSteps = new Set([firstUndone.id]);
     renderLearningRoadmap();
 
     $$(".nav-tab").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
 
-    $$(".prog-btn").forEach((b) => {
-      b.addEventListener("click", () => {
-        selectedProgram = b.dataset.prog;
-        saveJson(STORAGE_KEYS.prog, selectedProgram);
-        const nextReq = PROGRAMS[selectedProgram].required;
-        const target = nextReq.find((id) => !doneSteps.has(id)) || nextReq[0];
-        openSteps = new Set([target]);
-        renderLearningRoadmap();
-      });
-    });
-
-    $("#mock-year").addEventListener("change", syncMockVolumeOptions);
     $("#custom-subject").addEventListener("change", () => syncTopicDropdown("#custom-subject", "#custom-topic"));
     $("#bank-subject").addEventListener("change", () => {
       syncTopicDropdown("#bank-subject", "#bank-topic");
@@ -1058,11 +938,19 @@
 
     $("#btn-start-mock").addEventListener("click", () => {
       const year = Number($("#mock-year").value);
-      const vol = Number($("#mock-volume").value);
+      const volVal = $("#mock-volume").value;
       const instant = $("#mock-instant").checked;
-      const qs = QUESTIONS.filter((q) => q.year === year && q.volume === vol).sort((a, b) => a.num - b.num);
-      const volNames = { 1: "第 1 卷（教育＋國語文）", 2: "第 2 卷（數學）", 3: "第 3 卷（特殊教育導論）" };
-      startQuiz({ title: `${year} 學年度 ${volNames[vol]}`, mode: "mock", volume: vol, questions: qs, instant });
+      let qs;
+      let title;
+      if (volVal === "ALL") {
+        qs = QUESTIONS.filter((q) => q.year === year).sort((a, b) => a.volume - b.volume || a.num - b.num);
+        title = `${year} 學年度 國小教程全套合考（第 1＋2 卷）`;
+      } else {
+        const vol = Number(volVal);
+        qs = QUESTIONS.filter((q) => q.year === year && q.volume === vol).sort((a, b) => a.num - b.num);
+        title = `${year} 學年度 ${vol === 1 ? "第 1 卷（教育＋國語文）" : "第 2 卷（數學）"}`;
+      }
+      startQuiz({ title, mode: "mock", questions: qs, instant });
     });
 
     $("#btn-start-custom").addEventListener("click", () => {
