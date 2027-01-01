@@ -637,11 +637,7 @@
           ? "複習"
           : d.type === "mock"
           ? `模考${d.year}`
-          : d.subject === "教育理念與實務"
-          ? "教育"
-          : d.subject === "國語文"
-          ? "國文"
-          : "數學";
+          : String(d.code || "").replace(/\s*\(上\)/, "上").replace(/\s*\(下\)/, "下");
       return `
         <button type="button" class="${cls}" data-micro-day="${d.day}" title="Day ${d.day}：${esc(d.title)}">
           <strong>${doneMicroDays.has(d.day) ? "✓" : "D" + d.day}</strong>
@@ -654,7 +650,7 @@
     if (current.type === "lesson") {
       bodyHtml = `
         <div class="micro-section-box">
-          <h3>一、3 分鐘白話微講義（一次只啃這 5 條）</h3>
+          <h3>一、3 分鐘白話微講義（純考古題考點＋直接配對延伸）</h3>
           <ul class="micro-bullets ${blurMode ? "blur-active" : ""}">
             ${current.bullets.map((b) => `<li>${b}</li>`).join("")}
           </ul>
@@ -678,7 +674,7 @@
             </button>
             <button type="button" class="micro-quiz-btn" id="btn-micro-all">
               <strong>📚 本段全部真題（${current.allIds.length} 題）</strong>
-              <span>含延伸加練，一次刷完此主題全部考題</span>
+              <span>含延伸加練，一次刷完本小節全部考題</span>
             </button>
           </div>
         </div>
@@ -733,13 +729,18 @@
       `;
     }
 
+    const learnBtnLabel =
+      current.type === "lesson"
+        ? `📖 對照系統教材 ${current.sectionRef} 完整表格與圖解 →`
+        : "📖 查看完整系統教材與 52 張翻卡 →";
+
     container.innerHTML = `
       <div class="micro-shell">
         <div class="micro-top-card">
           <div class="micro-top-head">
             <div>
-              <h2>30 天無痛微嚼學習（每天只要 15 分鐘）</h2>
-              <p class="micro-top-sub">把全部 250 題與必考知識拆成 24 個小段落＋4 天複習＋2 回模考，沒時間也能用「2 分鐘保底」打卡不斷鏈。</p>
+              <h2>30 天無痛微嚼學習（直接依系統教材 1.1 → 4.3 切分）</h2>
+              <p class="micro-top-sub">完全對齊「2. 系統教材」章節順序，只整理 111–115 考古題真考考點＋直接延伸配對；每天 15 分鐘，太累就用「2 分鐘保底」打卡。</p>
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
               <button type="button" class="tool-pill ${blurMode ? "active" : ""}" id="btn-micro-blur">
@@ -754,7 +755,7 @@
             <div class="micro-progress-track">
               <div class="progress-fill" style="width:${pct}%"></div>
             </div>
-            <span style="font-size:12.5px; color:var(--ink-muted);">已收錄 250 題全詳解 · 52 張翻卡</span>
+            <span style="font-size:12.5px; color:var(--ink-muted);">系統教材 1.1–4.3 完全對齊 · 250 題全詳解</span>
           </div>
 
           <div class="micro-day-grid">${dayButtonsHtml}</div>
@@ -765,12 +766,12 @@
             <div>
               <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
                 <span class="q-id-badge">Day ${current.day} / 30</span>
-                <span class="tag tag-teal">${esc(current.week)}</span>
+                <span class="tag tag-teal">${esc(current.week)} · 對應 ${esc(current.sectionRef || current.code)}</span>
                 <span class="tag tag-amber">${esc(current.subject)}</span>
                 ${isDone ? `<span class="tag" style="background:#dcfce7; color:#166534;">✓ 已完成打卡</span>` : ""}
               </div>
               <h2 class="micro-card-title">${esc(current.title)}</h2>
-              ${current.sources ? `<p class="micro-source-note">對應範圍：${esc(current.sources)}</p>` : ""}
+              ${current.sources ? `<p class="micro-source-note">${esc(current.sources)}</p>` : ""}
             </div>
             <button type="button" class="btn ${isDone ? "btn-ghost" : "btn-primary"} btn-sm" id="btn-micro-toggle-done">
               ${isDone ? "✓ 已打卡（點此取消）" : "✓ 標記 Day " + current.day + " 完成"}
@@ -781,7 +782,7 @@
 
           <div class="micro-footer-bar">
             <button type="button" class="btn btn-ghost btn-sm" id="btn-micro-prev" ${current.day <= 1 ? "disabled" : ""}>← Day ${Math.max(1, current.day - 1)}</button>
-            <button type="button" class="btn btn-ghost btn-sm" id="btn-micro-to-learn">查看完整系統教材與 52 張翻卡 →</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-micro-to-learn">${esc(learnBtnLabel)}</button>
             <button type="button" class="btn btn-primary btn-sm" id="btn-micro-next" ${current.day >= totalDays ? "disabled" : ""}>Day ${Math.min(totalDays, current.day + 1)} →</button>
           </div>
         </article>
@@ -840,7 +841,16 @@
       }
     });
 
-    $("#btn-micro-to-learn").addEventListener("click", () => switchTab("learn"));
+    $("#btn-micro-to-learn").addEventListener("click", () => {
+      if (current.stepId) activeStepId = current.stepId;
+      switchTab("learn");
+      if (typeof current.sectionIndex === "number") {
+        const targetSec = $$("#active-lesson-container .chapter-section")[current.sectionIndex];
+        if (targetSec) {
+          setTimeout(() => targetSec.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+        }
+      }
+    });
 
     if (current.type === "lesson") {
       $("#btn-micro-min").addEventListener("click", () => {
