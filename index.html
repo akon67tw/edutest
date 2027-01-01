@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>臺南大學國小教育學程甄試｜從零開始學習與線上測驗（111–115學年度）</title>
-  <meta name="description" content="專為報考國立臺南大學國小教育學程（國小教程）設計的一步步學習網頁，收錄 111–115 學年度第 1 卷與第 2 卷共 250 題考古題與線上測驗。" />
+  <title>臺南大學國小教育學程甄試｜詳細研讀教材與線上測驗（111–115學年度）</title>
+  <meta name="description" content="專為零基礎報考國立臺南大學國小教育學程（國小教程）打造的系統化研讀教材與線上測驗，內含插圖圖解、主動回憶翻卡、費曼學習法與 250 題官方歷屆試題。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
@@ -16,12 +16,12 @@
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">南</div>
         <div>
-          <h1 class="brand-title">臺南大學國小教程甄試｜從零開始備試</h1>
-          <p class="brand-sub">專攻國小教育學程：第 1 卷（教育＋國語文 70 分）＋第 2 卷（數學 30 分）· 111–115 學年度共 250 題</p>
+          <h1 class="brand-title">臺南大學國小教程甄試｜從零開始研讀系統</h1>
+          <p class="brand-sub">第 1 卷（教育＋國語文 70 分）＋第 2 卷（數學 30 分）· 詳細教材、圖解與 250 題官方題庫</p>
         </div>
       </div>
       <nav class="main-nav" aria-label="主要功能導覽">
-        <button type="button" class="nav-tab active" data-tab="learn" id="tab-btn-learn">1. 從零開始學</button>
+        <button type="button" class="nav-tab active" data-tab="learn" id="tab-btn-learn">1. 步驟研讀教材</button>
         <button type="button" class="nav-tab" data-tab="quiz" id="tab-btn-quiz">2. 線上測驗</button>
         <button type="button" class="nav-tab" data-tab="bank" id="tab-btn-bank">
           3. 題庫與錯題 <span class="badge-count" id="nav-review-count">0</span>
@@ -31,31 +31,34 @@
   </header>
 
   <main class="container main-content">
-    <!-- TAB 1: STEP-BY-STEP ELEMENTARY ROADMAP -->
+    <!-- TAB 1: DETAILED STEP-BY-STEP STUDY STUDIO -->
     <section id="tab-learn" class="tab-panel active">
-      <div class="learn-hero">
-        <div class="learn-hero-top">
-          <div>
-            <span class="step-pill">國小教育學程專用路線</span>
-            <h2>零基礎怎麼準備國小教程？照著這 5 步讀就對了</h2>
-            <p class="learn-hero-desc">國小教程只考 <strong>第 1 卷（教育 20 題 40 分＋國語文 15 題 30 分）</strong> 與 <strong>第 2 卷（國中會考範圍數學 15 題 30 分）</strong>，合計 50 題滿分 100 分。所有要讀的重點都已經整理在下方步驟中，每讀完一步就能按按鈕「做 5 題驗收」！</p>
-          </div>
-          <div class="learn-progress-box">
-            <div class="learn-progress-head">
-              <span>國小教程學習進度</span>
-              <strong id="learn-progress-label">0 / 5 步</strong>
-            </div>
-            <div class="progress-track" style="margin-bottom:0;">
+      <div class="learn-control-bar">
+        <div class="learn-control-top">
+          <div class="learn-progress-inline">
+            <span class="progress-badge">學習進度 <strong id="learn-progress-label">0 / 5 步</strong></span>
+            <div class="progress-track-inline">
               <div class="progress-fill" id="learn-progress-bar"></div>
             </div>
           </div>
+
+          <div class="study-tools">
+            <button type="button" class="tool-pill" id="btn-toggle-blur" title="把重點粗體遮住，強迫大腦回想！">
+              主動回憶遮罩：<strong id="blur-state-label">關閉</strong>
+            </button>
+            <div class="pomo-widget" title="25 分鐘番茄鐘專注計時器">
+              <span class="pomo-label">專注計時</span>
+              <span class="pomo-time" id="pomo-display">25:00</span>
+              <button type="button" class="btn btn-ghost btn-xs" id="btn-pomo-toggle">開始</button>
+              <button type="button" class="btn btn-ghost btn-xs" id="btn-pomo-reset">重設</button>
+            </div>
+          </div>
         </div>
-        <div class="program-summary" style="margin-top:0;">
-          <strong>配分重點提醒：</strong>第 1 卷教育理念（40 分）裡<strong>教育法規佔近一半</strong>，先讀步驟 1 CP 值最高；數學第 2 卷（30 分）皆為國中程度選擇題，系統已附上原卷圖形方便練習！
-        </div>
+
+        <nav class="stepper-nav" id="stepper-nav" aria-label="學習步驟切換"></nav>
       </div>
 
-      <div id="learning-steps-container" class="learning-steps"></div>
+      <div id="active-lesson-container" class="chapter-shell"></div>
     </section>
 
     <!-- TAB 2: ONLINE QUIZ -->
@@ -275,6 +278,7 @@
   </footer>
 
   <script src="data/questions.js"></script>
+  <script src="lessons.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
