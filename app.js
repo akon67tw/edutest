@@ -41,6 +41,7 @@
 
   let quizState = null;
   let activeBankView = "all";
+  let activePdfId = "115_1";
 
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -369,6 +370,226 @@
   }
 
   // =========================================================
+  // ORIGINAL PDF VIEWER & SOURCE DIRECTORY
+  // =========================================================
+  const OFFICIAL_PDFS = [
+    {
+      id: "115_1",
+      year: "115 學年度",
+      category: "歷屆試題",
+      officialName: "115學年度(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20260326125033.pdf",
+      localPath: "assets/pdfs/115_1.pdf",
+      fileName: "115_1.pdf",
+    },
+    {
+      id: "115_2",
+      year: "115 學年度",
+      category: "歷屆試題",
+      officialName: "115學年度(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20260325181359.pdf",
+      localPath: "assets/pdfs/115_2.pdf",
+      fileName: "115_2.pdf",
+    },
+    {
+      id: "114_1",
+      year: "114 學年度",
+      category: "歷屆試題",
+      officialName: "114學年度(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20250312180514.pdf",
+      localPath: "assets/pdfs/114_1.pdf",
+      fileName: "114_1.pdf",
+    },
+    {
+      id: "114_2",
+      year: "114 學年度",
+      category: "歷屆試題",
+      officialName: "114學年度(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20250317165422.pdf",
+      localPath: "assets/pdfs/114_2.pdf",
+      fileName: "114_2.pdf",
+    },
+    {
+      id: "113_1",
+      year: "113 學年度",
+      category: "歷屆試題",
+      officialName: "113學年度(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20240319180618.pdf",
+      localPath: "assets/pdfs/113_1.pdf",
+      fileName: "113_1.pdf",
+    },
+    {
+      id: "113_2",
+      year: "113 學年度",
+      category: "歷屆試題",
+      officialName: "113學年度(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20240319180642.pdf",
+      localPath: "assets/pdfs/113_2.pdf",
+      fileName: "113_2.pdf",
+    },
+    {
+      id: "112_1",
+      year: "112 學年度",
+      category: "歷屆試題",
+      officialName: "112學年度(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20230316091144.pdf",
+      localPath: "assets/pdfs/112_1.pdf",
+      fileName: "112_1.pdf",
+    },
+    {
+      id: "112_2",
+      year: "112 學年度",
+      category: "歷屆試題",
+      officialName: "112學年度(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20230316091209.pdf",
+      localPath: "assets/pdfs/112_2.pdf",
+      fileName: "112_2.pdf",
+    },
+    {
+      id: "111_1",
+      year: "111 學年度",
+      category: "歷屆試題",
+      officialName: "111學年度(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20220323101033.pdf",
+      localPath: "assets/pdfs/111_1.pdf",
+      fileName: "111_1.pdf",
+    },
+    {
+      id: "111_2",
+      year: "111 學年度",
+      category: "歷屆試題",
+      officialName: "111學年度(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20220323101058.pdf",
+      localPath: "assets/pdfs/111_2.pdf",
+      fileName: "111_2.pdf",
+    },
+    {
+      id: "books_115",
+      year: "115 學年度",
+      category: "官方參考書目",
+      officialName: "115學年（學程甄試歷年參考書目）",
+      desc: "國立臺南大學師培中心公告之 115 學年度指定參考用書",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching12.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20260205112440.pdf",
+      localPath: "assets/pdfs/books_115.pdf",
+      fileName: "books_115.pdf",
+    },
+    {
+      id: "books_114",
+      year: "114 學年度",
+      category: "官方參考書目",
+      officialName: "114學年（學程甄試歷年參考書目）",
+      desc: "國立臺南大學師培中心公告之 114 學年度指定參考用書",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching12.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20250124102320.pdf",
+      localPath: "assets/pdfs/books_114.pdf",
+      fileName: "books_114.pdf",
+    },
+  ];
+
+  function renderPdfLibrary() {
+    const container = $("#pdf-library-container");
+    if (!container) return;
+    const current = OFFICIAL_PDFS.find((p) => p.id === activePdfId) || OFFICIAL_PDFS[0];
+
+    const rowsHtml = OFFICIAL_PDFS.map((item) => {
+      const isActive = item.id === current.id;
+      return `
+        <tr class="${isActive ? "pdf-row-active" : ""}">
+          <td>
+            <span class="tag ${item.category === "歷屆試題" ? "tag-teal" : "tag-amber"}">${esc(item.category)}</span>
+            <div style="font-weight:700; margin-top:4px;">${esc(item.officialName)}</div>
+            <div style="font-size:12.5px; color:var(--ink-muted);">${esc(item.desc)}</div>
+          </td>
+          <td>
+            <div style="font-size:12px; color:var(--ink-muted); margin-bottom:3px;">官方原始檔名：<code>${esc(item.sourceUrl.split("/").pop())}</code></div>
+            <a class="pdf-source-url" href="${esc(item.sourceUrl)}" target="_blank" rel="noopener">${esc(item.sourceUrl)}</a>
+          </td>
+          <td style="white-space:nowrap;">
+            <button type="button" class="btn ${isActive ? "btn-primary" : "btn-ghost"} btn-xs" data-view-pdf="${esc(item.id)}">${isActive ? "檢視中" : "線上預覽"}</button>
+            <a class="btn btn-ghost btn-xs" href="${esc(item.localPath)}" download="${esc(item.fileName)}">下載</a>
+          </td>
+        </tr>
+      `;
+    }).join("");
+
+    container.innerHTML = `
+      <div class="review-header-card">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:12px;">
+          <div>
+            <h2>國小教程原始 PDF 試卷與抓取來源一覽（111–115 學年度）</h2>
+            <p style="margin-bottom:6px;">所有試卷與書單皆已備份於本網站 <code>assets/pdfs/</code>，可直接於下方預覽原卷，或點擊「原始抓取網址」開啟國立臺南大學官網原檔。</p>
+            <p style="margin-bottom:0; font-size:13.5px; color:var(--ink-muted);">
+              來源頁面一：<a href="https://phpweb4.nutn.edu.tw/cte/teaching13.html" target="_blank" rel="noopener">國立臺南大學師資培育中心－學程甄試試題（teaching13.html）</a> ｜ 
+              來源頁面二：<a href="https://phpweb4.nutn.edu.tw/cte/teaching12.html" target="_blank" rel="noopener">學程甄試歷年參考書目（teaching12.html）</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pdf-studio-grid">
+        <div class="pdf-list-card">
+          <h3 style="margin-top:0; margin-bottom:10px; font-family:var(--font-serif);">原始抓取清單（共 ${OFFICIAL_PDFS.length} 份 PDF）</h3>
+          <div class="table-scroll">
+            <table class="study-table">
+              <thead>
+                <tr>
+                  <th>官方連結名稱與內容</th>
+                  <th>抓取來源連結與官方檔名</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody>${rowsHtml}</tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="pdf-viewer-card">
+          <div class="pdf-viewer-toolbar">
+            <div>
+              <div style="font-size:12px; color:var(--ink-muted);">目前預覽（站內備份：<code>${esc(current.localPath)}</code>）</div>
+              <strong style="font-size:16px;">${esc(current.officialName)}</strong>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <a class="btn btn-secondary btn-xs" href="${esc(current.localPath)}" target="_blank" rel="noopener">新分頁開啟 PDF</a>
+              <a class="btn btn-ghost btn-xs" href="${esc(current.sourceUrl)}" target="_blank" rel="noopener">南大官網原檔</a>
+            </div>
+          </div>
+          <iframe class="pdf-viewer-frame" src="${esc(current.localPath)}" title="${esc(current.officialName)} PDF 預覽"></iframe>
+          <p style="font-size:12.5px; color:var(--ink-muted); margin:10px 0 0;">若使用手機瀏覽器無法直接內嵌顯示 PDF，請點擊上方「新分頁開啟 PDF」或左側「下載」即可查看。</p>
+        </div>
+      </div>
+    `;
+
+    $$("[data-view-pdf]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activePdfId = btn.dataset.viewPdf;
+        renderPdfLibrary();
+      });
+    });
+  }
+
+  // =========================================================
   // NAVIGATION
   // =========================================================
   function switchTab(tabName) {
@@ -376,6 +597,7 @@
     $$(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `tab-${tabName}`));
     if (tabName === "learn") renderStudyStudio();
     if (tabName === "bank") renderBankSection();
+    if (tabName === "pdfs") renderPdfLibrary();
   }
 
   // =========================================================

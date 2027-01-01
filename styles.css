@@ -1488,8 +1488,55 @@ select:focus, input[type="search"]:focus {
   color: #14532d;
 }
 
+/* Original PDF Viewer & Source Directory (Tab 4) */
+.pdf-studio-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.pdf-list-card,
+.pdf-viewer-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+}
+
+.pdf-row-active td {
+  background: var(--primary-soft);
+}
+
+.pdf-source-url {
+  font-size: 12px;
+  word-break: break-all;
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.pdf-viewer-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.pdf-viewer-frame {
+  width: 100%;
+  height: 760px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #f3f1ec;
+}
+
 @media (max-width: 900px) {
-  .setup-grid, .runner-layout, .study-notes-grid, .result-summary-grid, .lesson-grid, .chapter-hero, .flashcards-grid {
+  .setup-grid, .runner-layout, .study-notes-grid, .result-summary-grid, .lesson-grid, .chapter-hero, .flashcards-grid, .pdf-studio-grid {
     grid-template-columns: 1fr;
   }
   .stepper-nav {
@@ -1503,6 +1550,9 @@ select:focus, input[type="search"]:focus {
   }
   .topic-bar-row {
     grid-template-columns: 130px 1fr 56px;
+  }
+  .pdf-viewer-frame {
+    height: 520px;
   }
 }
 
