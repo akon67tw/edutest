@@ -1,0 +1,8531 @@
+[
+  {
+    "id": "111-1-01",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 1,
+    "topic": "教育心理學與發展",
+    "stem": "奧蘇貝爾(Ausubel)提出的意義學習論中，認為所學事物必須對學生有意義，方能產生學習。下列何者為產生意義學習的最重要因素？",
+    "options": [
+      "先備知識",
+      "閱讀理解",
+      "動機形式",
+      "智力水準"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-02",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 2,
+    "topic": "教育心理學與發展",
+    "stem": "根據皮亞傑(J. Piaget)的認知發展理論，兒童在哪一個發展階段具備「遞移推理」(transitive inference)的概念？",
+    "options": [
+      "前運思期",
+      "感覺動作期",
+      "具體運思期",
+      "形式運思期"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-03",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 3,
+    "topic": "教育法規與政策",
+    "stem": "下列何種教學法非屬行為學派的教學方法觀點？",
+    "options": [
+      "編序教學法",
+      "精熟學習教學法",
+      "電腦輔助教學法",
+      "建構式教學法"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-04",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 4,
+    "topic": "教育心理學與發展",
+    "stem": "R. S. Peters 曾提出教育的三個基本規準，下列何者不屬之？",
+    "options": [
+      "合自願性",
+      "合價值性",
+      "合社會性",
+      "合認知性"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-05",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 5,
+    "topic": "課程、教學與評量",
+    "stem": "下列何者並非我國現行之國民小學八大學習領域課程內涵？",
+    "options": [
+      "語文學習領域",
+      "科技學習領域",
+      "健康與體育學習領域",
+      "綜合活動學習領域"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-06",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 6,
+    "topic": "教育心理學與發展",
+    "stem": "十二年國民基本教育課程依據全人教育之理念，配合知識結構與屬性、社會變遷與知識創新及學習心理之連續發展原則，將學習範疇劃分為八大領域，下列何者非屬之？",
+    "options": [
+      "藝術領域",
+      "綜合活動領域",
+      "科技領域",
+      "人文領域"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-07",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 7,
+    "topic": "教育心理學與發展",
+    "stem": "教師經常使用行為改變技術以塑造學生的行為，下列關於增強與懲罰的敘述何者正確？",
+    "options": [
+      "增強和懲罰使用頻率需盡量相當",
+      "懲罰可以強化學生的正向行為",
+      "正增強和負增強意在強化學生的正向行為",
+      "負增強意在停止學生的負向行為"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-08",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 8,
+    "topic": "教育社會學與教育行政",
+    "stem": "下列有關教育社會學的結構功能論學派之主張，何者有誤？",
+    "options": [
+      "優勢的階級會利用教育的手段宰制其他階級",
+      "社會變遷具有漸進適應的現象",
+      "教育的作用在於整合社會上的不同族群",
+      "強調社會的穩定和諧才能帶來社會的改革與進步"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-09",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 9,
+    "topic": "教育心理學與發展",
+    "stem": "小仁上課總是心不在焉，老師不准他下課，請問運用到下列何種行為改變技術？",
+    "options": [
+      "負增強(negative reinforcement)",
+      "正增強(positive reinforcement)",
+      "懲罰(punishment)",
+      "消弱(extinction)"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-10",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 10,
+    "topic": "教育心理學與發展",
+    "stem": "艾瑞克森(E. Erikson)將人一生的發展進程，描述為一系列「心理社會發展」的各個階段，每個階段都有其獨特的發展任務，試問下何者是屬於國小階段(6-12 歲)的發展任務？",
+    "options": [
+      "信任-不信任",
+      "活動自動-羞愧懷疑",
+      "自動自發-退縮內疚",
+      "勤奮努力-自貶自卑"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-11",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 11,
+    "topic": "教育心理學與發展",
+    "stem": "根據皮亞傑(J. Piaget)之觀點，幼兒在感覺動作期最重要的認知發展是下列何者？",
+    "options": [
+      "符號概念",
+      "質量保留概念",
+      "數量形成概念",
+      "物體恆存概念"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-12",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 12,
+    "topic": "教育社會學與教育行政",
+    "stem": "教師儀容與言行的示範作用，係透過何種學習歷程對學生產生影響？",
+    "options": [
+      "制約學習",
+      "反省學習",
+      "觀察學習",
+      "角色學習"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-13",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 13,
+    "topic": "教育法規與政策",
+    "stem": "下列有關心理學家維高斯基(L.S.Vygotsky)的理論觀點，下列何者為非？",
+    "options": [
+      "自我語言會妨害逆向思考，教師應盡量適時導正學生這種行為。",
+      "教師重視學生自我調節及後設認知能力的養成。",
+      "老師的教學(包含知識的傳授，還有身教、境教等等)，或家庭的支持，這些都是可以作為幫助學生學習的鷹架。",
+      "讓學生能經由他人協助，從而完成自己獨自無法學習的部分，就是他們最有效率的學習區域，也就是「可能發展區」"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-14",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 14,
+    "topic": "教育社會學與教育行政",
+    "stem": "主張「教育本身便是目的」乃下列何種學說？",
+    "options": [
+      "生活預備說",
+      "教育無目的說",
+      "形式訓練說",
+      "滿足需要說"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-15",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 15,
+    "topic": "教育法規與政策",
+    "stem": "下列關於十二年國教課程中「彈性學習課程」的說法何者為非？",
+    "options": [
+      "為了落實領域教學，不得跨領域上課",
+      "學校可用來發展學校本位及特色課程",
+      "可規劃辦理全校性、全年級或班群學習活動",
+      "原住民重點學校應用以規劃原住民族知識課程及文化學習活動"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-16",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 16,
+    "topic": "教育心理學與發展",
+    "stem": "小陳學科成績不佳，可是他努力在美術上取得老師與同學的肯定。此為何種心理防衛機轉的作用？",
+    "options": [
+      "投射作用",
+      "否認作用",
+      "合理化作用",
+      "補償作用"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-17",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 17,
+    "topic": "教育心理學與發展",
+    "stem": "為平衡城鄉教育發展差距，給予弱勢不利地區較多經費補助，符合何種公平？",
+    "options": [
+      "水平公平",
+      "齊頭式公平",
+      "垂直公平",
+      "假公平"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-18",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 18,
+    "topic": "課程、教學與評量",
+    "stem": "學校課程中如重視新移民的原生文化，以展現多元文化的精神，主要在落實何種層面的教育政策？",
+    "options": [
+      "教育機會均等",
+      "社會化",
+      "社會階層化",
+      "選擇與分配"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-19",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 19,
+    "topic": "教育法規與政策",
+    "stem": "「組織中有清楚的命令層級與工作順序，每個成員的角色定義明確，領導者權力來自地位的法定職權」，此種學校文化屬於下列何者？",
+    "options": [
+      "專制文化",
+      "科層體制文化",
+      "有機文化",
+      "無政府文化"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-20",
+    "year": 111,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 20,
+    "topic": "教育法規與政策",
+    "stem": "阿華老師在班會上讓學生透過共同討論各種行為的合理性，以制定出生活常規並且共同遵守。請問當學生遵守這些規定時，偏向於郭爾堡(L. Kohlberg)主張的三期六段論的哪個道德發展階段應有的表現？",
+    "options": [
+      "遵守法規取向",
+      "尋求認可取向",
+      "相對功利取向",
+      "社會法制取向"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-21",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 21,
+    "topic": "國學常識與韻文",
+    "stem": "「七月在野，八月在宇 ，九月在戶，十月蟋蟀入我床下。」請選出本句當中的主詞為何﹖",
+    "options": [
+      "詩人本身",
+      "蟋蟀",
+      "時間",
+      "空間"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-22",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 22,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "下列何者屬於下降複元音﹖",
+    "options": [
+      "ㄥ",
+      "ㄞ",
+      "ㄤ",
+      "ㄧㄚ"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-23",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 23,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "下列四副春聯，何者上下聯順序顛倒？",
+    "options": [
+      "上聯：天增歲月人增壽 下聯：春滿乾坤福滿門",
+      "上聯：事事如意長祥瑞 下聯：人人順心永安康",
+      "上聯：一堂和煦便成春 下聯：四季平安原是福",
+      "上聯：松竹梅歲寒三友 下聯：桃李杏春風一家"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-24",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 24,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "為了引起對方注意，行文時會使用反詰語氣，這類文句通常是無疑而問，答案往往在 問題的反面。下列選項何者屬於「反詰語氣」的文句：",
+    "options": [
+      "鮒魚來！子何為者邪。",
+      "子非我，安知我不知魚之樂。",
+      "我將得邑金，將貸子三百金，可乎。",
+      "子固非魚，子之不知魚之樂全矣"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-25",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 25,
+    "topic": "國學常識與韻文",
+    "stem": "「筵席上比鄰而坐，常見到他們神情愉快地談笑。」句中的「比」字，其字義與下列何者相同：",
+    "options": [
+      "「比」及三年，可使有勇",
+      "「比」手畫腳",
+      "賦「比」興",
+      "「比」肩而行"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-26",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 26,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "下列句子中的「風流」涵義，何者與其它三者不同？",
+    "options": [
+      "數風流人物，還看今朝",
+      "未窮觀而極覽，忽雲散而風流",
+      "大江東去，浪淘盡千古風流人物",
+      "古今風流，宋有子瞻，唐有太白"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-27",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 27,
+    "topic": "國學常識與韻文",
+    "stem": "向明五Ｏ年代有四行短詩云：「星的眼永不疲憊，因為她有白晝的溫床/流水的歌最甜，她正趕赴大海母親的召喚/ /風這流浪漢是最悲哀的了/爬山越水的亂跑，故居卻拋在相反的方向」此首詩應以下列何者為題最為恰當？",
+    "options": [
+      "愛",
+      "家",
+      "心",
+      "盼"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-28",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 28,
+    "topic": "國學常識與韻文",
+    "stem": "下列題詞，何者使用正確？",
+    "options": [
+      "福壽全歸：祝壽",
+      "文定之喜：賀新婚",
+      "喬木鶯聲：賀遷居",
+      "彤管流芳：祝音樂會"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-29",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 29,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "「牙□、□齬、□咬、□牙咧嘴、齷□骯髒」，以上缺空中的字依序應填入何字？",
+    "options": [
+      "齦、齔、齟、齧、齜",
+      "齦、齟、齧、齜、齪",
+      "齜、齧、齟、齜、齪",
+      "齦、齕、齧、齜、齟"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-30",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 30,
+    "topic": "國學常識與韻文",
+    "stem": "《莊子．養生主》：「提刀而立，為之四顧，為之躊躇滿志，善刀而藏之。」其中「躊躇滿志」一詞的涵義為何？",
+    "options": [
+      "憂鬱滿腹",
+      "猶豫不決",
+      "流連忘返",
+      "從容自得"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-31",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 31,
+    "topic": "國學常識與韻文",
+    "stem": "余光中詩〈等你，在雨中〉「等你，在雨中，在造虹的雨中/蟬聲沉落，蛙聲升起/ 一池的紅蓮如紅焰，在雨中/你來不來都一樣，竟感覺/每朵蓮都像你」，詩中的時間 應是在：",
+    "options": [
+      "春天晚上",
+      "秋天早晨",
+      "冬天拂曉",
+      "夏天黃昏"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-32",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 32,
+    "topic": "字音與聲韻",
+    "stem": "下列各組「」內的字，何者讀音相同？",
+    "options": [
+      "「髀」肉復生／「稗」官野史",
+      "「瞅」了一眼／房舍「湫」隘",
+      "大鬧「緋」聞／「誹」謗上司",
+      "追本「溯」源／「塑」造形象"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-33",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 33,
+    "topic": "國學常識與韻文",
+    "stem": "下列哪一個選項中的「」屬於偏義複詞﹖",
+    "options": [
+      "「悅懌」美女",
+      "宜其「家室」",
+      "「緩急」無所施",
+      "用舍「行藏」"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-34",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 34,
+    "topic": "國學常識與韻文",
+    "stem": "孟子說：「賊仁者謂之賊，賊義者謂之殘，殘賊之人謂之一夫。」句中「賊」字，具動詞功能的有：",
+    "options": [
+      "一個",
+      "二個",
+      "三個",
+      "四個"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-1-35",
+    "year": 111,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 35,
+    "topic": "字形、詞語與成語",
+    "stem": "下列各組詞語，何者沒有錯別字？",
+    "options": [
+      "恭逢其盛／喧然大波",
+      "黃糧一夢／駢肩雜踏",
+      "驅炎附勢／為人垢病",
+      "枵腹從公／分道揚鑣"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "111-2-01",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 1,
+    "topic": "數與量、因倍數與應用",
+    "stem": "k、m、n 為三整數，已知 135 =k 15 ， 450 =15 m ， 180 =6 n ，有關k、m、n 的大小關係，下列何者正確？",
+    "options": [
+      "k＜m＝n",
+      "m＝n＜k",
+      "m＜n＜k",
+      "m＜k＜n"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q01.png"
+  },
+  {
+    "id": "111-2-02",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 2,
+    "topic": "幾何與圖形",
+    "stem": "如圖，矩形ABCD、∆BDE 中，A 點在BE 上。若矩形ABCD 的面積為20，∆BDE 的面積為24，則∆ADE 的面積為何？",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q02.png"
+  },
+  {
+    "id": "111-2-03",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 3,
+    "topic": "幾何與圖形",
+    "stem": "如圖，坐標平面上，∆ABC 與∆DEF 全等，其中A、B、C 的對應頂點分別為D、E、F，且AB = BC =5。若A 點的坐標為(−3, 1)，B、C 兩點在方程式y = −3 的圖形上，D、E 兩點在y 軸上，則F 點到y 軸的距離為何？",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q03.png"
+  },
+  {
+    "id": "111-2-04",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 4,
+    "topic": "數與量、因倍數與應用",
+    "stem": "若A 為一數，且A=25 × 76 × 114，則下列選項中所表示的數，何者是A 的因數？",
+    "options": [
+      "24 × 5",
+      "77 × 113",
+      "24 × 74 × 114",
+      "26 × 76 × 116"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q04.png"
+  },
+  {
+    "id": "111-2-05",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 5,
+    "topic": "代數與函數",
+    "stem": "7x－3y＝8若二元一次聯立方程式 的解為 x = a ， y = b， 則 a + b 之值為何？3x－y＝80",
+    "options": [
+      "24",
+      "0",
+      "−4",
+      "−8"
+    ],
+    "ans": "送分",
+    "validAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "isBonus": true,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q05.png"
+  },
+  {
+    "id": "111-2-06",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 6,
+    "topic": "代數與函數",
+    "stem": "已知小威住家的西方 100 公尺處為車站，住家的北方 200 公尺處為學校，且從學校往東方走 100 公尺，再往南方走400 公尺可到達公園。若小威將住家、車站、學校分別標示在坐標平面上的 ( 2 , 0 )、 ( 0 , 0 )、 ( 2 , 4 ) 三點，則公園應標示在此坐標平面上的哪一點？",
+    "options": [
+      "( 4 , −4 )",
+      "( 4 , 12 )",
+      "( 0 , −4 )",
+      "( 0 , 12 )"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q06.png"
+  },
+  {
+    "id": "111-2-07",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 7,
+    "topic": "數與量、因倍數與應用",
+    "stem": "小威到小吃店買水餃，他身上帶的錢恰好等於15 粒蝦仁水餃或20 粒韭菜水餃的價錢。若小威先買了9 粒蝦仁水餃，則他身上剩下的錢恰好可買多少粒韭菜水餃？",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "12"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q07.png"
+  },
+  {
+    "id": "111-2-08",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 8,
+    "topic": "幾何與圖形",
+    "stem": "坐標平面上，二次函數 y = −x2 + 6x − 9 的圖形的頂點為 A，且此函數圖形與 y 軸交於 B 點。若在此函數圖形上取一點 C，在 x 軸上取一點 D ，使得四邊形 ABCD 為平行四邊形，則 D 點坐標為何？",
+    "options": [
+      "( 6 , 0 )",
+      "( 9 , 0 )",
+      "( −6 , 0 )",
+      "( −9 , 0 )"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q08.png"
+  },
+  {
+    "id": "111-2-09",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 9,
+    "topic": "幾何與圖形",
+    "stem": "的中垂線與︵ 點。若∠B=74°，∠C=46°，則︵如圖，有一圓通過∆ABC 的三個頂點，且BC AC相交於D AD的度數為何？",
+    "options": [
+      "23",
+      "28",
+      "30",
+      "37"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q09.png"
+  },
+  {
+    "id": "111-2-10",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 10,
+    "topic": "統計與機率",
+    "stem": "下列四個盒狀圖分別呈現出四組資料的分布情形。根據四分位距判斷，哪一組資料的中間百分之五十的資料最分散？",
+    "options": [
+      "盒狀圖 (A)（詳見上方題圖）",
+      "盒狀圖 (B)（詳見上方題圖）",
+      "盒狀圖 (C)（詳見上方題圖）",
+      "盒狀圖 (D)（詳見上方題圖）"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q10.png"
+  },
+  {
+    "id": "111-2-11",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 11,
+    "topic": "幾何與圖形",
+    "stem": "如圖，△ABC、△FGH 中，D、E 兩點分別在AB 、AC 上，F 點在DE 上，G、H 兩點在BC 上，且DE // BC ，FG // AB ，FH // AC 。 若 BG ：GH ：HC = 4：6：5，則 △ADE 與 △FGH 的面積比為何？",
+    "options": [
+      "2：1",
+      "3：2",
+      "5：2",
+      "9：4"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q11.png"
+  },
+  {
+    "id": "111-2-12",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 12,
+    "topic": "數與量、因倍數與應用",
+    "stem": "若正整數a 和420 的最大公因數為35，則下列敘述何者正確？",
+    "options": [
+      "20 可能是a 的因數，25 可能是a 的因數",
+      "20 可能是a 的因數，25 不可能是a 的因數",
+      "20 不可能是a 的因數，25 可能是a 的因數",
+      "20 不可能是a 的因數，25 不可能是a 的因數"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q12.png"
+  },
+  {
+    "id": "111-2-13",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 13,
+    "topic": "數與量、因倍數與應用",
+    "stem": "已知甲校原有1016 人，乙校原有1028 人，寒假期間甲、乙兩校人數變動的原因只有轉出與轉入兩種，且轉出的人數比為1:3，轉入的人數比也為1:3。若寒假結束開學時甲、乙兩校人數相同，則乙校開學時的人數與原有的人數相差多少？",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "18"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q13.png"
+  },
+  {
+    "id": "111-2-14",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 14,
+    "topic": "數與量、因倍數與應用",
+    "stem": "甲、乙兩班學生一起上體育課時分成籃球與排球兩組，每位學生須選擇其中一組參加。若籃球組總人數為甲班學生人數3 1的 倍再多2 人，排球組總人數為乙班學生人數的 倍再多3 人，則下列關於甲班、乙班學生人數的敘述，何者正確？2 4 3",
+    "options": [
+      "甲班學生人數是乙班學生人數的 倍再多10 人2 3",
+      "甲班學生人數是乙班學生人數的 倍再少10 人2 2",
+      "甲班學生人數是乙班學生人數的 倍再多10 人3 2",
+      "甲班學生人數是乙班學生人數的 倍再少10 人3"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q14.png"
+  },
+  {
+    "id": "111-2-15",
+    "year": 111,
+    "volume": 2,
+    "subject": "數學",
+    "num": 15,
+    "topic": "幾何與圖形",
+    "stem": "右圖為三角形紙片ABC，其中D 點和E 點將AB 分成三等分，F 點為DE 中點。若小威從AB 上的一點P，1沿著與直線BC 平行的方向將紙片剪開後，剪下的小三角形紙片面積為∆ABC 的 ，則下列關於P 點位置的敘述，3何者正確？",
+    "options": [
+      "與D 點重合",
+      "與E 點重合",
+      "在DF 上，但不與D 點也不與F 點重合",
+      "在FE 上，但不與F 點也不與E 點重合"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/111_q15.png"
+  },
+  {
+    "id": "112-1-01",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 1,
+    "topic": "教育社會學與教育行政",
+    "stem": "孔德(Comte)曾指出人類思想演進的三個進程，其順序為下列何者？",
+    "options": [
+      "玄學、神學、科學",
+      "神學、玄學、科學",
+      "科學、神學、玄學",
+      "神學、科學、玄學"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-02",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 2,
+    "topic": "教育法規與政策",
+    "stem": "有關社會階層化的描述，下列何者不正確?",
+    "options": [
+      "現代社會主要是以教育做為分派職業的依據",
+      "階層一旦派定之後，就無法改變",
+      "任何社會都難以消除社會階層化的現象",
+      "結構功能論認為，社會階層化是依職業的重要性與對社會的貢獻度而形成的"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-03",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 3,
+    "topic": "教育社會學與教育行政",
+    "stem": "社會流動可分為向上流動及向下流動，其中教師行業又常扮演著階級流動的中繼站，下列敘述何者符合這個觀察？",
+    "options": [
+      "林老師學校夫妻檔教師很多",
+      "王老師子女都就讀頂尖大學",
+      "李老師寒暑假常能帶全家出國旅遊",
+      "陳老師的父母為農夫兒子為醫師"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-04",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 4,
+    "topic": "教育社會學與教育行政",
+    "stem": "一般通用的階級評定因素，不包括下列何者？",
+    "options": [
+      "種族",
+      "收入",
+      "職業階層",
+      "教育程度"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-05",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 5,
+    "topic": "教育心理學與發展",
+    "stem": "認為社會制度是基於和諧與具有高度共識所形成的機制，以滿足社會有機體的需求，這是下列何種理論的觀點？",
+    "options": [
+      "衝突論",
+      "系統理論",
+      "結構功能論",
+      "符號互動論"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-06",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 6,
+    "topic": "教育社會學與教育行政",
+    "stem": "某日寒流來襲，小華同學到校時又沒穿外套，若依盧梭(Rousseau)的教育觀，教師應如何處理？",
+    "options": [
+      "責罵學生並致電家長送衣來校",
+      "到輔導室拿備用衣物讓學生穿上",
+      "不需多做理會，讓學生自己承受可能的感冒後果",
+      "再把僅有的衣服脫掉讓他更冷"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-07",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 7,
+    "topic": "教育社會學與教育行政",
+    "stem": "斯普朗格(E. Spranger)，認為「社會型」生活類型的人最適合成為教師，試問其中心價值偏重在下列何者？",
+    "options": [
+      "真",
+      "善",
+      "美",
+      "利"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-08",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 8,
+    "topic": "教育哲學與教育史",
+    "stem": "林老師新接班級，他將學生的家庭社經地位、過去學業成就等因素先擱置一旁，純粹以和學生的互動去理解學生，這是基於下列哪一學派主張的運用？",
+    "options": [
+      "現象學",
+      "存在主義",
+      "進步主義",
+      "後現代主義"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-09",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 9,
+    "topic": "教育社會學與教育行政",
+    "stem": "依知識論的觀點，下列何者較不適宜做為判斷知識真假與否的依據？",
+    "options": [
+      "存在時代久遠性",
+      "外在經驗符合度",
+      "內部邏輯一致性",
+      "解決問題效用性"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-10",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 10,
+    "topic": "課程、教學與評量",
+    "stem": "陳老師常在單元結束後進行隨堂測驗，以便了解那些概念需要再加強教學，依測驗的性質，這是屬於下列何種評量？",
+    "options": [
+      "安置性評量",
+      "診斷性評量",
+      "形成性評量",
+      "總結性評量"
+    ],
+    "ans": "B或C",
+    "validAnswers": [
+      "B",
+      "C"
+    ],
+    "isBonus": false,
+    "errata": "依112學年度試題疑義公告更正為B或C皆可",
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-11",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 11,
+    "topic": "教育法規與政策",
+    "stem": "當班級學生發生爭執時，王老師總是耐心聆聽雙方的陳述，並嘗試引導雙方相互尊重理解彼此想法，以能自行達成處理的共識，依課室的管理方法而言，這是那一種學派理論的運用？",
+    "options": [
+      "行為主義學派",
+      "人本主義學派",
+      "訊息處理學派",
+      "精神分析學派"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-12",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 12,
+    "topic": "教育心理學與發展",
+    "stem": "為增加學童記憶力，教師將「2020520520」數字分成字串「2020-520-520」，以和「愛你愛你-我愛你-我愛你」的發音相似，這種是那一種學習理論的運用？",
+    "options": [
+      "行為主義學派",
+      "人本主義學派",
+      "訊息處理學派",
+      "精神分析學派"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-13",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 13,
+    "topic": "教育心理學與發展",
+    "stem": "「如果你手中只有一把鐵鎚，那麼所有東西在你的眼中都將成為釘子」，以皮亞傑(Piaget)的心理發展概念而言，下列何者符合這句話的情境？",
+    "options": [
+      "平衡",
+      "選擇",
+      "同化",
+      "調適"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-14",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 14,
+    "topic": "教育社會學與教育行政",
+    "stem": "下列哪一種發問方式較有助於啟發兒童思考？",
+    "options": [
+      "蘋果和橘子你比較喜歡吃那一種？",
+      "和同學吵架是不是讓你覺得很難過？",
+      "現在已經很晚了為什麼還不去睡覺?",
+      "父母不在家有陌生人按電鈴時該怎麼辦？"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-15",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 15,
+    "topic": "課程、教學與評量",
+    "stem": "「學校應教卻未教」，被概念化為下列何者？",
+    "options": [
+      "空無課程",
+      "潛在課程",
+      "空白課程",
+      "顯著課程"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-16",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 16,
+    "topic": "課程、教學與評量",
+    "stem": "小明在聽完「狼來了」的寓言後，學到「說謊不可以超過三次，不然就會失去效果」，若以課程轉化的觀點而言，這是屬於何種課程？",
+    "options": [
+      "理念課程",
+      "正式課程",
+      "運作課程",
+      "經驗課程"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-17",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 17,
+    "topic": "教育心理學與發展",
+    "stem": "老師宣佈「課堂表現良好的小朋友，少輪值一次值日生」，這是何種獎懲策略的運用？",
+    "options": [
+      "懲罰",
+      "消弱",
+      "正增強",
+      "負增強"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-18",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 18,
+    "topic": "教育社會學與教育行政",
+    "stem": "小明就讀一般國小二年級，家長因故想讓小明參與實驗教育，但又希望能繼續保有原校的學籍，在這種情況下，小明的父母應該為小明選擇下列何種實驗教育型態？",
+    "options": [
+      "在家自學",
+      "自學團體",
+      "自學機構",
+      "公辦民營"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-19",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 19,
+    "topic": "教育法規與政策",
+    "stem": "依據現行法令規定，各校遇有親師衝突，應成立「校園事件處理委員會」，其成員不必包括下列何者？",
+    "options": [
+      "校長",
+      "教師代表",
+      "家長代表",
+      "教育局代表"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-20",
+    "year": 112,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 20,
+    "topic": "教育法規與政策",
+    "stem": "「12 年國民基本教育課程綱要」將課程劃分為「部定學習領域課程」和「校訂彈性學習課程」，下列何者不屬於國小校訂課程？",
+    "options": [
+      "社團",
+      "技藝性課程",
+      "特殊需求領域課程",
+      "統整性主題/專題/議題課程"
+    ],
+    "ans": "送分",
+    "validAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "isBonus": true,
+    "errata": "依112學年度試題疑義公告本題送分",
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-21",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 21,
+    "topic": "國學常識與韻文",
+    "stem": "杏林子說：「人生何處不可入詩，人間何處不可入畫？你透過怎樣的心靈，世界便呈現怎樣的風貌啊!」這句話所闡述的含義，與下列何者相同？",
+    "options": [
+      "行行鄙夫志，悠悠故難量",
+      "一粒麥子若不埋進土裡，仍舊只是一粒麥子",
+      "人的心靈若淨化，則春天處處可見",
+      "你想成為怎樣的人，掌握在自己手裡"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-22",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 22,
+    "topic": "修辭與句法",
+    "stem": "「知道思念從此生根」一句屬形象化的轉化，與下列何者用法一樣？",
+    "options": [
+      "別人是用兩隻腳走路，他卻是長著翅膀飛的",
+      "我的日子滴在時間流裡，沒有聲音，也沒有影子",
+      "新綠的枝子頑皮的張開翅膀，托著嬌豔的花朵",
+      "昆蟲畫著奇妙的曲線，盤旋上下，逐步飛舞"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-23",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 23,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "(甲) 蹴然以驚 (乙)已而復然 (丙)坦然則平矣 以上各句中的「然」字取意相同的為何？",
+    "options": [
+      "甲乙",
+      "甲丙",
+      "乙丙",
+      "以上皆是"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-24",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 24,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "「夕陽西下，斷腸人在天涯。」二句所呈現的意境，近於下列何者？",
+    "options": [
+      "朱雀橋邊野草花，烏衣巷口夕陽斜",
+      "劍外忽傳收薊北，初聞涕淚滿衣裳",
+      "浮雲遊子意，落日故人情",
+      "姑蘇城外寒山寺，夜半鐘聲到客船"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-25",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 25,
+    "topic": "應用文與題辭",
+    "stem": "下列對聯中何者上下聯次序有誤﹖",
+    "options": [
+      "天增歲月人增壽，春滿乾坤福滿門",
+      "傳家有道惟忠厚，處世無奇但率真",
+      "生意興隆通四海，財源茂盛達三江",
+      "四時佳興與人同，萬物靜觀皆自得"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-26",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 26,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "〈天論〉：「日月食而救之，天旱而雩，卜筮然後決大事，非以為得求也，以文之也。」句中「文」之音義，下列何者正確﹖",
+    "options": [
+      "ㄨㄣˊ，有文彩之貌",
+      "ㄨㄣˋ，文飾政事",
+      "ㄨㄣˋ，聲名卓著",
+      "ㄨㄣˊ，光彩奪目"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-27",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 27,
+    "topic": "國學常識與韻文",
+    "stem": "古聖先賢之於水往往別有會心，下列言論與作者配對，何者有誤？",
+    "options": [
+      "程子曰：「半畝方塘一鑑開，天光雲影共徘徊，問渠哪得清如許，為有源頭活水來。」",
+      "荀子曰：「不積跬步，無以至千里；不積小流，無以成江海」",
+      "孔子曰：「逝者如斯夫！不捨晝夜。」",
+      "孟子曰：「原泉混混，不捨晝夜，盈科而後進。」"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-28",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 28,
+    "topic": "國學常識與韻文",
+    "stem": "試問「天上碧桃和露種，日邊紅杏倚雲栽。芙蓉生在秋江上，不向東風怨未開。」詩中作者自比為何?",
+    "options": [
+      "碧桃",
+      "芙蓉",
+      "紅杏",
+      "碧桃、紅杏、芙蓉"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-29",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 29,
+    "topic": "字形、詞語與成語",
+    "stem": "我國古代以農立國，有不少成語都跟植物有關，下列成語之說明何者有誤？",
+    "options": [
+      "「作作有芒｣喻人因畏忌而心生不安",
+      "「抱蔓摘瓜｣比喻株連無辜，趕盡殺絕",
+      "「梅鶴因緣｣比喻隱居或清高",
+      "「瓜瓞綿綿｣比喻子孫繁盛"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-30",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 30,
+    "topic": "修辭與句法",
+    "stem": "「我戰戰兢兢地踩著落花前進，唯恐腳印破壞了這稀世白花地毯。但令我驚奇的是，新的落花立刻修補了我踩過的地方。」請問上面這話中未使用到下列何種修辭法？",
+    "options": [
+      "轉化",
+      "類疊",
+      "映襯",
+      "誇飾"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-31",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 31,
+    "topic": "國學常識與韻文",
+    "stem": "柳宗元〈答韋中立論師道書〉中，自述為文之法有「廉之欲其節」之語，意指?",
+    "options": [
+      "剪裁之法",
+      "謀篇之法",
+      "鍊字之法",
+      "遣詞之法"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-32",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 32,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "下列各組「 」中的字，何者所指顏色皆同﹖",
+    "options": [
+      "「朱」砂／「玄」鳥",
+      "「縞」衣／ 「皓」齒",
+      "「緗」綺／「靛」青",
+      "「絳」帳／青紅「皂」白"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-33",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 33,
+    "topic": "應用文與題辭",
+    "stem": "林大同修書一封寄給李有為，該信開頭的稱謂語使用「函丈」一詞，據此可知二人的關係為﹖",
+    "options": [
+      "翁婿",
+      "師生",
+      "同儕",
+      "以上皆非"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-34",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 34,
+    "topic": "國學常識與韻文",
+    "stem": "由意義相反的兩個單詞組合而成，須依上下文而只取其中一單詞之義，此稱為「偏義複詞」。下列各句「 」中的語詞，不屬於此類的是?",
+    "options": [
+      "此誠危急「存亡」之秋也",
+      "相逢一笑泯「恩仇」",
+      "「國家」興亡，匹夫有責",
+      "遂與外人「間隔」"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-1-35",
+    "year": 112,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 35,
+    "topic": "國學常識與韻文",
+    "stem": "下列各選項中的文句，何者未使用「時間副詞」﹖",
+    "options": [
+      "未果，尋病終。後遂無問津者",
+      "問今是何世，乃不知有漢",
+      "太守即遣人隨其往，尋向所誌",
+      "倏而花，倏而實"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "112-2-01",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 1,
+    "topic": "數與量、因倍數與應用",
+    "stem": "計算多項式11x2＋8x 除以4x2 後，得到的餘式為何？",
+    "options": [
+      "4",
+      "8x",
+      "−x2＋8x",
+      "3x2＋8x"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q01.png"
+  },
+  {
+    "id": "112-2-02",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 2,
+    "topic": "數與量、因倍數與應用",
+    "stem": "算式 (−42)+3 ×[(−12) −(−8) ÷ 4] 之值為何？",
+    "options": [
+      "−58",
+      "−46",
+      "−19",
+      "13"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q02.png"
+  },
+  {
+    "id": "112-2-03",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 3,
+    "topic": "幾何與圖形",
+    "stem": "七個正方形與兩個正三角形的邊長都相等，用它們構造成一個立體的房屋形狀，如圖(一)所示。將這個立體的房屋沿著它的稜邊剪開，然後展開在平面上。下列哪一個選項不可能是它的展開圖？",
+    "options": [
+      "展開圖 (A)（詳見上方題圖）",
+      "展開圖 (B)（詳見上方題圖）",
+      "展開圖 (C)（詳見上方題圖）",
+      "展開圖 (D)（詳見上方題圖）"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q03.png"
+  },
+  {
+    "id": "112-2-04",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 4,
+    "topic": "數與量、因倍數與應用",
+    "stem": "如圖(二)，A、B、C、D、E 分別代表數線上的數，下列哪一個選項的運算結果是負數？圖(二) 𝐸",
+    "options": [
+      "(𝐴−𝐶) × 𝐵",
+      "𝐵× 𝐶",
+      "𝐸−𝐴× 𝐵",
+      "𝐸−𝐵× 𝐶"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q04.png"
+  },
+  {
+    "id": "112-2-05",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 5,
+    "topic": "代數與函數",
+    "stem": "若 a > b > 0，下列哪一個選項代表直線方程式 y = ax + b 和 y = bx + a 的圖形？（請參閱下方題目圖形）",
+    "options": [
+      "圖 (A)",
+      "圖 (B)",
+      "圖 (C)",
+      "圖 (D)"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q05.png"
+  },
+  {
+    "id": "112-2-06",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 6,
+    "topic": "統計與機率",
+    "stem": "如圖(三)是甲校和乙校各抽取100 位八年級學生，參加數學學習能力檢測的成績盒狀圖。下列敘述何者正確？",
+    "options": [
+      "獲得最高分的學生是甲校的學生。",
+      "乙校前50 名的平均成績一定高於甲校前50 名的平均成績。",
+      "甲校中間50%的平均成績比乙校中間50%的平均成績集中。",
+      "甲校後面25%的平均成績比乙校後面25%的平均成績集中。 甲校 乙校圖(三)"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q06.png"
+  },
+  {
+    "id": "112-2-07",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 7,
+    "topic": "數與量、因倍數與應用",
+    "stem": "1如圖(四)是一個3 × 3的方格表。表格中每一行、每一列都必須包括數字1、2、2 N 3 各一個。試求M + N 之值。M",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6圖(四)"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q07.png"
+  },
+  {
+    "id": "112-2-08",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 8,
+    "topic": "數與量、因倍數與應用",
+    "stem": "如圖(五) ，四邊形ABCD 中，𝐵𝐶̅̅̅̅ ∥𝐴𝐷̅̅̅̅，𝐴𝐵̅̅̅̅ = 𝐵𝐶̅̅̅̅且𝐴𝐶̅̅̅̅ = 𝐶𝐷̅̅̅̅。若∠𝐶𝐷𝐸= 140𝑂，試求∠𝐴𝐵𝐶為多少度？",
+    "options": [
+      "90",
+      "100",
+      "120",
+      "140圖(五)"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q08.png"
+  },
+  {
+    "id": "112-2-09",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 9,
+    "topic": "幾何與圖形",
+    "stem": "如圖(六) ，矩形ABCD 中，𝐴𝐷̅̅̅̅ = 𝐵𝐸̅̅̅̅ = 𝑦，𝐴𝐸̅̅̅̅ = 𝐵𝐹̅̅̅̅ = 𝑥。試求 Δ𝐷𝐸𝐹 的面積為何？",
+    "options": [
+      "1 (𝑥+ 𝑦)2",
+      "1 (𝑦−𝑥)2 2 2",
+      "1 (𝑥2 + 𝑦2)",
+      "1 (𝑦2 −𝑥2) 2 2圖(六)"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q09.png"
+  },
+  {
+    "id": "112-2-10",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 10,
+    "topic": "代數與函數",
+    "stem": "數列<an>共有5 項，且 𝑎𝑘−1 + 𝑎𝑘= 2𝑎𝑘+1，∀𝑘∈{2, 3, 4}。若𝑎1 = 12，𝑎5 = 7。試求 𝑎3的值。",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "4"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q10.png"
+  },
+  {
+    "id": "112-2-11",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 11,
+    "topic": "幾何與圖形",
+    "stem": "如圖(七) ，若∆𝐴𝐵𝐶是等腰鈍角三角形，且𝐴𝐵̅̅̅̅ = 𝐴𝐶̅̅̅̅ = 5。試求底邊𝐵𝐶̅̅̅̅ = 𝑥 之值為何？",
+    "options": [
+      "0 < 𝑥< 10",
+      "5 < 𝑥< 10",
+      "5 < x < 5√2",
+      "5√2 < 𝑥< 10圖(七)"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q11.png"
+  },
+  {
+    "id": "112-2-12",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 12,
+    "topic": "數與量、因倍數與應用",
+    "stem": "如圖(八) ，甲、乙、丙三位分別在村莊的附近尋找寶藏。甲位於村莊的正西方9 公里處，乙位於村莊的正南方13 公里處，丙在乙的正東方15 公里處。已知甲、乙兩人與藏寶處寶藏的距離相同，丙恰好位於寶藏的正南方。若三人同樣以4 km/hr的速度衝向藏寶處，請問：誰先抵達藏寶處？此時，其他人距離藏寶處還有多遠？",
+    "options": [
+      "甲和乙先抵達，丙還距離藏寶處4 公里。甲村莊",
+      "甲和乙先抵達，丙還距離藏寶處5 公里。",
+      "丙先抵達，甲和乙還距離藏寶處4 公里。 乙 丙",
+      "丙先抵達，甲和乙還距離藏寶處5 公里。圖(八)"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q12.png"
+  },
+  {
+    "id": "112-2-13",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 13,
+    "topic": "代數與函數",
+    "stem": "若 k為正數，且方程式2𝑥2 −𝑥−𝑘= 0的其中一根是正整數。下列哪一個選項可能是k 的值？",
+    "options": [
+      "2 × 3 × 5",
+      "2 × 5 × 7",
+      "3 × 5 × 11",
+      "3 × 7 × 11"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q13.png"
+  },
+  {
+    "id": "112-2-14",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 14,
+    "topic": "統計與機率",
+    "stem": "永安房屋仲介公司幫甲、乙、丙三位紅牌銷售員統計2022 年上、下半年的銷售總金額比例如表(一)。上半年，甲、乙、丙銷售總金額的比是6：4：5；下半年，甲、乙、丙銷售總金額的比是4：3：5。乙銷售員又說：「無論怎麼比，我上、下半年的銷售總金額都一樣」(單位：百萬元)。下列敘述何者正確？銷售員",
+    "options": [
+      "丙銷售員上、下半年的銷售總金額一樣多。 甲 乙 丙半年",
+      "甲銷售員下半年的銷售總金額比上半年的銷售總金額多。上半年 6 4 5",
+      "丙銷售員和甲銷售員2022 年度的銷售總金額一樣多。下半年 4 3 5",
+      "2022 年度銷售總金額最多的人是丙銷售員。 表(一)"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q14.png"
+  },
+  {
+    "id": "112-2-15",
+    "year": 112,
+    "volume": 2,
+    "subject": "數學",
+    "num": 15,
+    "topic": "數與量、因倍數與應用",
+    "stem": "八位學生針對「質數與互質」概念提出他們的論點：甲生：1 是質數。 戊生：互質的兩個整數一定都是質數。乙生：質數一定都是奇數。 己生：相異的兩個質數必定會互質。丙生：所有的偶數都不是質數。 庚生：最簡分數的分子與分母會互質。丁生：二個偶數有可能互質。 辛生：互質的兩個整數，其最小公倍數等於1。請問：這八位學生所提出關於「質數與互質」概念的敘述，正確的共有幾位？",
+    "options": [
+      "2 位",
+      "3 位",
+      "4 位",
+      "5 位"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/112_q15.png"
+  },
+  {
+    "id": "113-1-01",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 1,
+    "topic": "教育哲學與教育史",
+    "stem": "主張教育目標在於幫助學生在民主社會中作好生活準備，而教師係扮演鼓勵與協助者的角色，此一觀點係來自以下何種哲學派別之影響？",
+    "options": [
+      "理想主義",
+      "實用主義",
+      "存在主義",
+      "邏輯實證主義"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-02",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 2,
+    "topic": "教育法規與政策",
+    "stem": "依據十二年國民基本教育課程綱要之規定，國民小學教育階段之部定課程共有幾個領域學習課程？",
+    "options": [
+      "五個",
+      "六個",
+      "七個",
+      "八個"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-03",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 3,
+    "topic": "教育法規與政策",
+    "stem": "以下何者明文規定禁止體罰學生？",
+    "options": [
+      "國民教育法",
+      "教育人員任用條例",
+      "師資培育法",
+      "教育基本法"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-04",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 4,
+    "topic": "教育心理學與發展",
+    "stem": "國小五年級的甲生筆試評量成績經常起伏不定，在課程活動表現上也常出錯，因此同學不太願意和甲生同組，造成甲生在校各項學習態度日益消極。依據艾力克遜 (E. Erikson) 的心理社會發展理論，甲生所面臨的發展危機為何？",
+    "options": [
+      "退縮內疚",
+      "自貶自卑",
+      "角色混淆",
+      "羞怯懷疑"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-05",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 5,
+    "topic": "教育心理學與發展",
+    "stem": "個體以旁觀者的身份，觀察他人的行為表現就可獲得學習。此一主張係以下何者之觀點？",
+    "options": [
+      "操作制約理論",
+      "發現學習理論",
+      "社會學習理論",
+      "訊息處理學習理論"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-06",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 6,
+    "topic": "教育心理學與發展",
+    "stem": "國小班級導師要求學生必須寫完作業，才可以下課去操場玩。此一增強原理通常被稱為以下何者？",
+    "options": [
+      "普瑞馬克原則(Premack principle)",
+      "月暈效應(Halo effect)",
+      "比馬龍效應(Pygmalion effect)",
+      "彼得定律(Peter principle)"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-07",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 7,
+    "topic": "教育法規與政策",
+    "stem": "依據十二年國民基本教育課程綱要之規定，以下何者並非各領域課程應適切融入的十九項重大議題？",
+    "options": [
+      "多元民族教育",
+      "性別平等教育",
+      "能源教育",
+      "國際教育"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-08",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 8,
+    "topic": "教育社會學與教育行政",
+    "stem": "林校長歷任不同國小校長，深知每所學校面對環境有別，組織氛圍、班級規模、社區特性等差異甚大，需因人、因地與因時制宜並採取不同的行政領導方式。林校長之領導方式性質較貼近以下何種領導型態？",
+    "options": [
+      "權變領導",
+      "服務領導",
+      "道德領導",
+      "轉型領導"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-09",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 9,
+    "topic": "教育法規與政策",
+    "stem": "依《教育基本法》規定，國家對學生權利之保障，不包括以下何者？",
+    "options": [
+      "學習權",
+      "人格發展權",
+      "身體自主權",
+      "校務參與權"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-10",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 10,
+    "topic": "教育心理學與發展",
+    "stem": "國小教師在班級經營策略中常用之「代幣增強制」，其理論依據主要係應用以下何者？",
+    "options": [
+      "古典制約理論",
+      "操作制約理論",
+      "社會學習理論",
+      "認知學習理論"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-11",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 11,
+    "topic": "教育法規與政策",
+    "stem": "依《性別平等教育法》之規定，國民小學每學期應實施性別平等教育相關課程或活動至少幾小時？",
+    "options": [
+      "2 小時",
+      "4 小時",
+      "6 小時",
+      "8 小時"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-12",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 12,
+    "topic": "教育心理學與發展",
+    "stem": "公立某國小辦理高年級學生小鐵人體能競賽活動，全校共設置十個闖關測驗門檻，學生只要通過門檻即可贏得積分，全班學生累積總分超過預定標準，每位學生均可兌換學校提供之獎品。以下對此競賽活動設計之解釋，何者正確？",
+    "options": [
+      "測驗門檻性質屬常模參照，積分為活動增強物",
+      "測驗門檻性質屬標準參照，積分為活動增強物",
+      "測驗門檻性質屬標準參照，積分為代幣增強物",
+      "測驗門檻性質屬常模參照，積分為代幣增強物"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-13",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 13,
+    "topic": "教育法規與政策",
+    "stem": "依《國民小學及國民中學學生成績評量準則》之規定，國小定期評量中紙筆測驗之次數，每學期至多幾次？",
+    "options": [
+      "2 次",
+      "3 次",
+      "4 次",
+      "5 次"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-14",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 14,
+    "topic": "教育法規與政策",
+    "stem": "我國《教育基本法》明定對教師何種權利應予以尊重？",
+    "options": [
+      "工作權",
+      "專業自主權",
+      "待遇權",
+      "管教權"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-15",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 15,
+    "topic": "教育法規與政策",
+    "stem": "依《國民教育法》規定，學校應成立學生申訴評議委員會，其中家長代表之比例為何？",
+    "options": [
+      "不得少於五分之一",
+      "不得少於四分之一",
+      "不得少於三分之一",
+      "不得少於二分之一"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-16",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 16,
+    "topic": "教育法規與政策",
+    "stem": "依《校園霸凌防制準則》之規定，學校教職員工知有疑似校園霸凌事件時，均應立即依規定向權責人員通報，並由學校權責人員向學校主管機關通報，至遲不得超過幾小時？",
+    "options": [
+      "72 小時",
+      "48 小時",
+      "36 小時",
+      "24 小時"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-17",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 17,
+    "topic": "教育法規與政策",
+    "stem": "依《教師法》之規定，以下何者並非教師之義務？",
+    "options": [
+      "擔任導師",
+      "管教學生",
+      "兼任行政職務",
+      "遵守聘約"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-18",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 18,
+    "topic": "教育法規與政策",
+    "stem": "依《偏遠地區學校教育發展條例》之規定，以公費生分發方式至偏遠地區學校聘任之教師，需實際服務至少",
+    "options": [
+      "2 年",
+      "4年",
+      "5 年",
+      "6 年 以上，始得申請介聘至非偏遠地區學校服務"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-19",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 19,
+    "topic": "教育法規與政策",
+    "stem": "依《國民小學及國民中學常態編班及分組學習準則》之規定，國小五年級需重新編班者，以下何者並非可採用之編班方式？",
+    "options": [
+      "測驗成績高低順序以S 型排列",
+      "依學生前學期總成績平均分配",
+      "公開抽籤",
+      "電腦亂數分配"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-20",
+    "year": 113,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 20,
+    "topic": "教育法規與政策",
+    "stem": "依《國民小學與國民中學班級編制及教職員員額編制準則》之規定，國民小學每班學生人數以幾人為原則？",
+    "options": [
+      "29 人",
+      "30 人",
+      "31 人",
+      "32 人"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-21",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 21,
+    "topic": "修辭與句法",
+    "stem": "古典章回小說的回目多屬對偶之聯語，例如《水滸傳》第七回「花和尚倒拔赤松林，豹子頭誤入白虎堂」。試依對偶判斷《紅樓夢》某回之上聯「滴翠亭楊妃戲彩蝶」，則下聯最合適之選項應為：",
+    "options": [
+      "制燈謎賈政悲讖語",
+      "蘅蕪院夜擬菊花題",
+      "埋香冢飛燕泣殘紅",
+      "病瀟湘痴魂驚惡夢"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-22",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 22,
+    "topic": "國學常識與韻文",
+    "stem": "「浮香繞曲岸，圓影覆華池。常恐秋風早，飄零君不知。」詩人所詠對象最可能是：",
+    "options": [
+      "梅",
+      "菊",
+      "蘭",
+      "荷"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-23",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 23,
+    "topic": "國學常識與韻文",
+    "stem": "「一萬匹飄著白鬣的藍馬 / 呼嘯著，疾奔過我的腳下 / 這匹銜著那匹的尾巴 / 直奔向冥冥，寞寞的天涯」。根據詩意，本詩所詠之物最可能為下列何者？",
+    "options": [
+      "海浪",
+      "雲朵",
+      "山巒",
+      "雨滴"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-24",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 24,
+    "topic": "國學常識與韻文",
+    "stem": "下列何者與「門前冷落」為近義詞？",
+    "options": [
+      "車馬盈門",
+      "戶限為穿",
+      "門無蹄轍",
+      "門庭若市"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-25",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 25,
+    "topic": "國學常識與韻文",
+    "stem": "下列詩句何者與「月亮」這個概念有關？甲、「但願人長久，千里共嬋娟」(宋．蘇軾)乙、「玉鉤定誰掛，冰輪了無轍」(宋．陸游)丙、「金烏海底初飛來，朱輝散射青霞開」(唐．韓愈)丁、「風簫聲動，玉壺光轉」(宋．辛棄疾)",
+    "options": [
+      "甲丙丁",
+      "甲乙丁",
+      "甲乙丙丁",
+      "甲乙丙"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-26",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 26,
+    "topic": "字音與聲韻",
+    "stem": "下列選項中，何者「 」中的字讀音完全相同？",
+    "options": [
+      "工程「竣」工 / 疏「浚」河川 / 來回「逡」巡",
+      "貪「贓」枉法 / 笑裡「藏」刀 / 「臧」否人物",
+      "彈盡「援」絕 / 交通罰「鍰」 / 杏林春「暖」",
+      "「齜」牙咧嘴 / 所費不「貲」 / 「趑」趄不前"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-27",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 27,
+    "topic": "國學常識與韻文",
+    "stem": "下列各句中的「區區」一詞，何者與「一心抱區區，懼君不識察」中的「區區」取意較為一致？(甲)「以區區之宋，猶有不欺人之臣」(公羊傳．宋人及楚人平)(乙)「是以區區，不能廢遠」(李密．陳情表)(丙)「然秦以區區之地，致萬乘之權」(賈誼．過秦論)(丁)「感君區區懷!君既若見錄，不久望君來」(樂府詩集．孔雀東南飛)",
+    "options": [
+      "乙",
+      "甲",
+      "丁",
+      "丙"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-28",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 28,
+    "topic": "字音與聲韻",
+    "stem": "下列選項中，何者引號內字音不同？",
+    "options": [
+      "「踧」踖不安 / 前後「簇」擁",
+      "「落」落寡歡 / 賄「賂」當選",
+      "不「忮」不求 / 膾「炙」人口",
+      "三審定「讞」 / 兵不「厭」詐"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-29",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 29,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "下列何者未使用「誇張鋪飾」的表現手法？",
+    "options": [
+      "忽見陌頭楊柳色，悔叫夫婿覓封侯",
+      "劍外忽傳收薊北，初聞涕淚滿衣裳",
+      "千呼萬喚始出來，猶抱琵琶半遮面",
+      "為人性僻耽佳句，語不驚人死不休"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-30",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 30,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "下列選項中，何者與「有數歲孫兒『緣』其肚上戲」句中的「緣」字用法一致？",
+    "options": [
+      "郎今欲渡「緣」何事，如此風波不可行",
+      "不識廬山真面目，只「緣」身在此山中",
+      "以若所為求若所欲，猶「緣」木而求魚",
+      "花徑不曾「緣」客掃，蓬門今始為君開"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-31",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 31,
+    "topic": "國學常識與韻文",
+    "stem": "孔子所謂「詩教」，是指：",
+    "options": [
+      "賦比興",
+      "興觀群怨",
+      "風雅頌",
+      "溫柔敦厚"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-32",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 32,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "「早出暮歸，提竹筒銅絲籠，於敗堵叢草處，探石發穴，靡計不施，迄無濟;即捕得兩三頭，又劣弱不中於款。」(《聊齋誌異．促織》)所謂「不中於款」乃指：",
+    "options": [
+      "不合乎標準",
+      "不適合飼養",
+      "不值錢",
+      "不同品種"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-33",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 33,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "「天高地迥，覺宇宙之無窮，興盡悲來，識盈虛之有數。」(王勃〈滕王閣踐別序〉)當中的「數」意指：",
+    "options": [
+      "規律",
+      "氣數",
+      "明白",
+      "數目"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-34",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 34,
+    "topic": "字形、詞語與成語",
+    "stem": "下列成語何者用字完全正確？",
+    "options": [
+      "如坐針砧",
+      "返樸歸真",
+      "大快朵頤",
+      "為人垢病"
+    ],
+    "ans": "B或C",
+    "validAnswers": [
+      "B",
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-1-35",
+    "year": 113,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 35,
+    "topic": "國學常識與韻文",
+    "stem": "有關王安石〈江上〉一詩，請依詩意及格律選出詩句之正確順序：「江水漾西風 甲、江花脫晚紅 乙、吹過亂山東 丙、離情被橫笛 。」",
+    "options": [
+      "乙丙甲",
+      "甲乙丙",
+      "丙甲乙",
+      "甲丙乙"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-2-01",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 1,
+    "topic": "數與量、因倍數與應用",
+    "stem": "若x 為正整數，且 也是正整數，則x 可能的值有幾個？",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "ans": "送分",
+    "validAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "isBonus": true,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q01.png"
+  },
+  {
+    "id": "113-2-02",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 2,
+    "topic": "幾何與圖形",
+    "stem": "如圖(一)，正方形ABCD、EFGH的邊長皆為15，若多邊形ABIFGHJD的周長為95，則四邊形CIEJ的周長為何？",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35圖(一)"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q02.png"
+  },
+  {
+    "id": "113-2-03",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 3,
+    "topic": "數與量、因倍數與應用",
+    "stem": "中， 、 的垂直平分線交於一點O，若 ，則 =？",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "15"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q03.png"
+  },
+  {
+    "id": "113-2-04",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 4,
+    "topic": "代數與函數",
+    "stem": "有一數列為 1﹐2﹐2﹐3﹐3﹐3﹐4﹐4﹐4﹐4﹐5﹐…，求此數列前200項的和為多少？",
+    "options": [
+      "2580",
+      "2610",
+      "2650",
+      "2670"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q04.png"
+  },
+  {
+    "id": "113-2-05",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 5,
+    "topic": "數與量、因倍數與應用",
+    "stem": "試求 1/1 + 1/(1+2) + 1/(1+2+3) + ... + 1/(1+2+3+⋯+30) 之值。",
+    "options": [
+      "61/30",
+      "59/30",
+      "59/31",
+      "60/31"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q05.png"
+  },
+  {
+    "id": "113-2-06",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 6,
+    "topic": "數與量、因倍數與應用",
+    "stem": "a 和b 皆為正整數，若a 與4 的最大公因數是2；b 與4 的最大公因數也是2。求(a+ b) 與4 的最大公因數為何？",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "6"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q06.png"
+  },
+  {
+    "id": "113-2-07",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 7,
+    "topic": "數與量、因倍數與應用",
+    "stem": "三邊長分別為4, 5, 6，p, q, r 分別代表 內部任意一點至三邊的距離。求p2+q2+ r2 的最小值為何？",
+    "options": [
+      "50",
+      "225/44",
+      "189/49",
+      "289/50"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q07.png"
+  },
+  {
+    "id": "113-2-08",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 8,
+    "topic": "數與量、因倍數與應用",
+    "stem": "試求 2²⁰ − 2¹⁹ ＝？",
+    "options": [
+      "2",
+      "2¹⁸",
+      "2¹⁹",
+      "2²⁰"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q08.png"
+  },
+  {
+    "id": "113-2-09",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 9,
+    "topic": "幾何與圖形",
+    "stem": "如圖（二），O 是圓心，若圖中畫斜線區域的周長（即弦 AB ＋弦 CD ＋弧 AC ＋弧 BD）恰等於此圓 O 的圓周長，則圓心角 θ 為多少（以弳度量表示）？",
+    "options": [
+      "2/3",
+      "3/2",
+      "3/4",
+      "4/3"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q09.png"
+  },
+  {
+    "id": "113-2-10",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 10,
+    "topic": "數與量、因倍數與應用",
+    "stem": "普通數學期中考試共計30 題，答對一題給予3.5 分；答錯一題需倒扣1.5 分；未作答則不給予分數也不倒扣分數。曉華總共填答26 題，他至少要答對幾題總分才會超過80 分？",
+    "options": [
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q10.png"
+  },
+  {
+    "id": "113-2-11",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 11,
+    "topic": "幾何與圖形",
+    "stem": "直角坐標平面上有A ，B ，C ，D 四個點，則ABCD 為哪一種四邊形？",
+    "options": [
+      "長方形",
+      "梯形",
+      "菱形",
+      "箏形"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q11.png"
+  },
+  {
+    "id": "113-2-12",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 12,
+    "topic": "幾何與圖形",
+    "stem": "下列關於四邊形的敘述何者正確？",
+    "options": [
+      "平行四邊形、菱形、等腰三角形都是線對稱圖形。",
+      "長方形的對角線是長方形的對稱軸。",
+      "正 n 邊形有 n 條對稱軸。",
+      "菱形是正方形的一種"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q12.png"
+  },
+  {
+    "id": "113-2-13",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 13,
+    "topic": "數與量、因倍數與應用",
+    "stem": "小明利用乘法公式將 展開後得到 。若為負整數，求 之值。",
+    "options": [
+      "40",
+      "16",
+      "8",
+      "12"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q13.png"
+  },
+  {
+    "id": "113-2-14",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 14,
+    "topic": "數與量、因倍數與應用",
+    "stem": "王老師帶領童軍團若干人參加活動，他將童軍團的成員分成 小隊，每小隊有 人。其中，兩小隊負責搭帳蓬，其餘的小隊負責野炊。若負責野炊的童軍共有32 人，負責搭帳篷的童軍有幾人？",
+    "options": [
+      "6",
+      "8",
+      "16",
+      "48"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q14.png"
+  },
+  {
+    "id": "113-2-15",
+    "year": 113,
+    "volume": 2,
+    "subject": "數學",
+    "num": 15,
+    "topic": "數與量、因倍數與應用",
+    "stem": "下列哪一個選項的算式正確？",
+    "options": [
+      "(-3)² = -9",
+      "(-1)³ = -3",
+      "2³ × 2⁴ = 2¹²",
+      "-2⁴ ÷ (-2) = 8"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/113_q15.png"
+  },
+  {
+    "id": "113-3-01",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 1,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "根據特殊教育法(民國112 年6 月21 日)，身心障礙學生分為幾類？",
+    "options": [
+      "9",
+      "11",
+      "13",
+      "15"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-02",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 2,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "下列哪一類身心障礙學生的出現率最低？",
+    "options": [
+      "聽覺障礙",
+      "自閉症",
+      "學習障礙",
+      "情緒行為障礙"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-03",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 3,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "目前台灣高中職以下(含學前)身心障礙學生人數約：",
+    "options": [
+      "10,000 名",
+      "50,000 名",
+      "100,000 名",
+      "150,000 名"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-04",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 4,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "Reynolds 階梯式安置服務模式的根據是：(甲)障礙程度、(乙)環境限制、(丙)就近安置、(丁)零拒絕。",
+    "options": [
+      "僅(甲)(乙)",
+      "僅(甲)(丙)(丁)",
+      "僅(乙)(丙)(丁)",
+      "(甲)(乙)(丙)(丁)皆是"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-05",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 5,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "將普通學生安排到較多障礙學生的教育環境，一起學習。此種措施稱為：",
+    "options": [
+      "融合教育",
+      "回歸主流",
+      "逆向回歸",
+      "全方位設計"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-06",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 6,
+    "topic": "學習障礙與智能障礙",
+    "stem": "將魏氏智力測驗的結果，以負兩個標準差定義為智能障礙的條件。此種定義「特殊」群體的標準為：",
+    "options": [
+      "統計標準",
+      "醫學標準",
+      "社會標準",
+      "功能標準"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-07",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 7,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "世界各國特殊教育的起源，教育對象多為下列哪一類？",
+    "options": [
+      "智能障礙",
+      "肢體障礙",
+      "感官障礙",
+      "自閉症"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-08",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 8,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "美國在1975 年訂定的94-142 公法，有三大保證？下列何者不在其中？",
+    "options": [
+      "零拒絕",
+      "個別化教育方案",
+      "最少限制環境",
+      "父母參與"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-09",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 9,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "台灣高中職以下特殊教育學生大多安置在哪一個教育安置？",
+    "options": [
+      "特殊教育學校",
+      "集中式特殊教育班",
+      "分散式資源班",
+      "融合班"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-10",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 10,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "阿寶為國小三年級資賦優異學生，教師應該為其訂定：",
+    "options": [
+      "個別化教育計畫",
+      "個別輔導計畫",
+      "個別化支持計畫",
+      "個別化家庭服務計畫"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-11",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 11,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "根據特殊教育法(民國112 年6 月21 日)，特殊教育與相關服務的提供及設施之設置，應符合下列哪些精神？(甲)適性化、(乙)個別化、(丙)通用設計、(丁)合理調整、(戊)社區化、(己)無障礙及可及性。",
+    "options": [
+      "僅(甲)(乙)(戊)(己)",
+      "僅(乙)(丙)(丁)",
+      "僅(甲)(丙)(丁)(己)",
+      "(甲)(乙)(丙)(丁)(戊)(己)皆是"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-12",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 12,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "社會認知生涯理論的核心概念為：",
+    "options": [
+      "人境適配",
+      "自我效能",
+      "人格特質",
+      "角色扮演"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-13",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 13,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "專科以上特殊教育學生的生涯轉銜計畫應納於：",
+    "options": [
+      "個別化教育計畫",
+      "特殊教育方案",
+      "個別化家庭服務計畫",
+      "未有明確規範"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-14",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 14,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "高中階段的學科準備，下列何者以功能性、自我管理為主要轉銜教育目標？",
+    "options": [
+      "升學",
+      "競爭性",
+      "支持性",
+      "庇護性"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-15",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 15,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "下列何者非屬特殊教育相關專業人員？",
+    "options": [
+      "家長",
+      "物理治療師",
+      "社會工作師",
+      "職業輔導"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-16",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 16,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "下列哪一種專業合作模式最強調專業角色的釋放？",
+    "options": [
+      "單專業",
+      "多專業",
+      "專業間",
+      "跨專業"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-17",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 17,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "測量範圍能符合取樣的適切性，稱為：",
+    "options": [
+      "內容效度",
+      "效標關聯效度",
+      "建構效度",
+      "社會效度"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-18",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 18,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "下列哪一種測驗偏重獲得百分等級或標準分數？",
+    "options": [
+      "標準參照測驗",
+      "常模參照測驗",
+      "多元評量",
+      "非標準化測驗"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-19",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 19,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "下列哪一種評量方式重視過程中的介入、提示與協助，來評估學生的潛能及最大表現？",
+    "options": [
+      "生態評量",
+      "動態評量",
+      "形成性評量",
+      "實作評量"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-20",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 20,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "個別化教育計畫需為何種學生設計功能介入方案與行政支援？",
+    "options": [
+      "學習障礙",
+      "情緒與行為問題",
+      "發展遲緩",
+      "多重障礙"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-21",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 21,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "依照特殊教育的發展先後，有(甲)正常化、(乙)融合教育、(丙)回歸主流、(丁)普通教育革新等階段。其順序應為：",
+    "options": [
+      "(甲)(乙)(丙)(丁)",
+      "(丙)(乙)(丁)(甲)",
+      "(甲)(丙)(丁)(乙)",
+      "(丙)(丁)(甲)(乙)"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-22",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 22,
+    "topic": "學習障礙與智能障礙",
+    "stem": "台灣資源教室方案首先啟用在哪一個障礙類別？",
+    "options": [
+      "智能障礙",
+      "學習障礙",
+      "聽覺障礙",
+      "視覺障礙"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-23",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 23,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "小明因為聽力問題而不願到餐廳與同學聚會。此句話描述的是小明的：",
+    "options": [
+      "損傷(impairment)",
+      "失能(disability)",
+      "障礙(handicap)",
+      "限制(limitation)"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-24",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 24,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "下列哪一項做法，最符合特殊教育的正常化原則？",
+    "options": [
+      "盡量讓身心障礙者生活在一般社會當中",
+      "因應身心障礙者常態分配下的個別差異",
+      "培養身心障礙者的正常行為，以取代其不當行為",
+      "盡量以平常心看待身心障礙者"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-25",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 25,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "各級學校向特殊教育行政支持網絡申請服務時，申請後各單位提供諮詢、輔導及服務的期限為：",
+    "options": [
+      "三個月",
+      "一個月",
+      "兩星期",
+      "一星期"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-26",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 26,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "「教育部大專校院及高中職視障學生教育輔具中心」設置於哪一個學校？",
+    "options": [
+      "淡江大學",
+      "中山醫學大學",
+      "國立臺南大學",
+      "國立高雄師範大學"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-27",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 27,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "特殊教育對象的新生、轉學生，學校應於何時訂定個別化教育計畫？",
+    "options": [
+      "開學前",
+      "開學後一個星期",
+      "開學後兩個星期",
+      "開學後一個月內"
+    ],
+    "ans": "送分",
+    "validAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "isBonus": true,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-28",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 28,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "根據《特殊教育法施行細則》，下列何者不是個別化教育計畫的必要項目？",
+    "options": [
+      "學生家庭狀況",
+      "評量方式、日期及標準",
+      "轉銜輔導與服務內容",
+      "家庭支援服務"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-29",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 29,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "發展遲緩兒童是指因神經肌肉的疾病所導致認知、生理、語言溝通、心理及社會互動等方面有落後或異常的兒童。但須發生於：",
+    "options": [
+      "出生時",
+      "3 歲以前",
+      "6 歲以前",
+      "12 歲以前"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-30",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 30,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "「自閉症學者」是指自閉症者具有和他們的心智能力不相稱的驚人能力和才華。具有自閉症學者的人數占自閉症的比例約：",
+    "options": [
+      "2%",
+      "10%",
+      "20%",
+      "30%"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-31",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 31,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "多重障礙學生通常為感官或知動而伴隨哪一類障礙？",
+    "options": [
+      "肢體",
+      "智能",
+      "情緒行為",
+      "自閉症"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-32",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 32,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "有關特殊教育腦性麻痺的定義，下列敘述何者有誤？",
+    "options": [
+      "腦部發育中受到進行性、暫時性的腦部損傷",
+      "顯現動作及姿勢的問題，常伴隨感覺、知覺、認知等神經心理障礙",
+      "導致在活動及生活上有顯著困難",
+      "鑑定由醫師診斷後認定"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-33",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 33,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "有關特殊教育肢體障礙的定義，下列敘述何者有誤？",
+    "options": [
+      "上肢、下肢或軀幹之機能發生障礙",
+      "影響參與學習活動",
+      "先天性肢體功能障礙歸類在發展遲緩",
+      "鑑定由專科醫師診斷後認定"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-34",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 34,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "何種身心障礙類別的鑑定需經一般教育介入反應(Response to Intervention, RTI)仍難有效改善其困難？(甲)智能障礙、(乙)情緒行為障礙、(丙)學習障礙、(丁)自閉症。",
+    "options": [
+      "僅(甲)(乙)",
+      "僅(乙)(丙)",
+      "僅(乙)(丙)(丁)",
+      "僅(甲)(乙)(丙)"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-35",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 35,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "某注意力缺陷過動症學生，上課時常會起來走動，對課程的進行造成很大的干擾。下列輔導策略何者最不適切？",
+    "options": [
+      "教導學生以自我對話的方式，控制離座走動的衝動",
+      "指派其在座位上進行抄寫活動，以減少走動行為",
+      "設計讓其需要活動的任務，減少其他學生異樣眼光",
+      "以功能性行為評量分析其走動行為的原因，並據以因應調整"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-36",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 36,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "陳老師上課呈現新教材時，都會佐以視覺性媒體、發講義或將關鍵字寫在黑板上，以幫助特定學生對於新教材的學習。這位特定學生最可能具有何種障礙？",
+    "options": [
+      "身體病弱",
+      "聽覺障礙",
+      "語言障礙",
+      "視覺障礙"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-37",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 37,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "有關聽覺障礙教育的相關敘述，何者有誤？",
+    "options": [
+      "聽力閾值越大，越難在噪音下聽懂語音訊息",
+      "座位應避免安排靠近窗邊或走廊",
+      "使用電子耳可以減少距離、噪音對於接收聲音的影響",
+      "常以點頭表示聽懂老師交代的事項，需請其複誦或寫下重要內容，以確認正確接收訊息"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-38",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 38,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "小明是一位視覺障礙學生，經測定雙眼視力均為0.02。請問他的主要閱讀方式是什麼？(甲)點字、(乙)有聲書、(丙)螢幕報讀、(丁)放大字體、(戊)光學輔具。",
+    "options": [
+      "僅(甲)(乙)(丙)",
+      "僅(甲)(乙)(戊)",
+      "僅(丁)(戊)",
+      "(甲)(乙)(丙)(丁)(戊)皆是"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-39",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 39,
+    "topic": "資賦優異教育",
+    "stem": "國民教育階段實施資賦優異教育，下列何種方式較不適當？",
+    "options": [
+      "集中式特殊教育班",
+      "分散式資源班",
+      "巡迴輔導班",
+      "特殊教育方案"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "113-3-40",
+    "year": 113,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 40,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "有關學習障礙的敘述，何者最不正確？",
+    "options": [
+      "智力正常或正常程度以上",
+      "須排除環境因素所直接造成",
+      "病因為神經心理功能異常",
+      "鑑定由醫師診斷後認定"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-01",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 1,
+    "topic": "教育法規與政策",
+    "stem": "下列何者非「十二年國民基本教育課程綱要總綱」所列舉之教育議題?",
+    "options": [
+      "人權教育",
+      "閱讀素養",
+      "戶外教育",
+      "食農教育"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-02",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 2,
+    "topic": "教育社會學與教育行政",
+    "stem": "現代社會中個體具備之學歷、專業技能等，可歸類於以下何種資本?",
+    "options": [
+      "經濟資本",
+      "社會資本",
+      "象徵資本",
+      "文化資本"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-03",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 3,
+    "topic": "教育心理學與發展",
+    "stem": "當教師在課堂中正進行防災教育宣導時，突然發生明顯搖晃的地震，使學生對教師宣導內容印象深刻，此種影響記憶之因素，通常稱為以下何者？",
+    "options": [
+      "舌尖現象",
+      "閃光燈效應",
+      "序位效應",
+      "萊斯托夫效應"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-04",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 4,
+    "topic": "教育心理學與發展",
+    "stem": "如果子女將倒垃圾視為不快樂的工作，而當子女完成學校指定的回家作業，父母即回應子女今天可免除倒垃圾。此一從嫌惡情境跳脫以誘發特定行為之標的，通常稱為以下何者？",
+    "options": [
+      "懲罰",
+      "正增強物",
+      "負增強物",
+      "去增強物"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-05",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 5,
+    "topic": "教育法規與政策",
+    "stem": "學生乙每次完成例行分配打掃工作，都會向導師報告自己有切實執行，並待導師予以肯定後才會開心回到座位。根據柯爾柏格 (Kohlberg)的道德發展理論，學生乙應該正處於以下何種階段？",
+    "options": [
+      "階段一：避罰服從取向",
+      "階段二：相對功利取向",
+      "階段三：尋求認可取向",
+      "階段四：遵守法規取向"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-06",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 6,
+    "topic": "課程、教學與評量",
+    "stem": "國民小學每學期安排之體育表演會、結業式、學藝競賽等學習活動，其性質可歸屬為以下何者？",
+    "options": [
+      "正式課程",
+      "彈性課程",
+      "非正式課程",
+      "潛在課程"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-07",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 7,
+    "topic": "教育法規與政策",
+    "stem": "依據十二年國民基本教育課程綱要中關於課程架構之規定，英語文課程係自以下何者開始列入部定課程？",
+    "options": [
+      "第一學習階段(國小1-2 年級)",
+      "第二學習階段(國小3-4 年級)",
+      "第三學習階段(國小5-6 年級)",
+      "第四學習階段(國中7-9 年級)"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-08",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 8,
+    "topic": "教育法規與政策",
+    "stem": "下列何者屬於我國主管機關推動性別平等教育之具體措施？甲、將每年4月20日訂為「性別平等教育日」；乙、進行校園體育活動時應平衡性別，並以男生、女生分開組隊；丙、實施友善提供多元生理用品計畫；丁、學校發生疑似校園性別事件時，相關人員應於36小時內通報。",
+    "options": [
+      "甲、丙",
+      "乙、丁",
+      "甲、丁",
+      "丙、丁"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-09",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 9,
+    "topic": "教育法規與政策",
+    "stem": "社會科教師在學生丙參加期中考後，就其個人分數在全年級同學中所居的相對位置予以解釋，此一作法主要係何種評量類型之應用？",
+    "options": [
+      "形成性評量",
+      "總結性評量",
+      "常模參照評量",
+      "標準參照評量"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-10",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 10,
+    "topic": "教育法規與政策",
+    "stem": "處理中小學學生霸凌事件的「校園霸凌防制準則」，係由以下何者授權教育部訂定？",
+    "options": [
+      "教師法",
+      "教育基本法",
+      "國民教育法",
+      "性別平等教育法"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-11",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 11,
+    "topic": "教育法規與政策",
+    "stem": "依《教育基本法》之規定，以下何者為教育權之主體？",
+    "options": [
+      "教師",
+      "人民",
+      "學校",
+      "國家"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-12",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 12,
+    "topic": "教育法規與政策",
+    "stem": "依據「學校訂定教師輔導與管教學生辦法注意事項」之規定，教師得採取之一般管教措施，以下何者有誤？",
+    "options": [
+      "要求口頭道歉或書面自省",
+      "要求站立反省，但每日累計不得超過1 小時",
+      "限制參加正式課程以外之學校活動",
+      "在教學場所一隅，暫時與其他同學保持適當距離，並以二堂課為限"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-13",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 13,
+    "topic": "教育法規與政策",
+    "stem": "依《國民小學及國民中學學生學習評量辦法》之規定，定期評量中紙筆測驗之次數，國民小學低年級(一、二年級)每學期至多幾次？",
+    "options": [
+      "2 次",
+      "3 次",
+      "4 次",
+      "5 次"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-14",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 14,
+    "topic": "教育法規與政策",
+    "stem": "以下何者非屬我國《教師法》規定之教師權利？",
+    "options": [
+      "參加教師組織",
+      "教學專業自主",
+      "擔任導師",
+      "參加在職進修"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-15",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 15,
+    "topic": "教育心理學與發展",
+    "stem": "個體改變或調整自身認知結構以適應所處環境變遷之需要，此係皮亞傑(J.Piaget)認知發展理論中所指何種過程？",
+    "options": [
+      "組織",
+      "同化",
+      "平衡",
+      "調適"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-16",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 16,
+    "topic": "教育法規與政策",
+    "stem": "小明就讀公立國小且具身心障礙資格，依照《特殊教育法》規定，學校應為其擬定以下哪一項計畫？",
+    "options": [
+      "個別化教育計畫",
+      "個別化家庭服務計畫",
+      "個別化轉銜計畫",
+      "個別輔導計畫"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-17",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 17,
+    "topic": "教育法規與政策",
+    "stem": "依《師資培育法》之規定，設有師資培育中心之大學，得甄選碩、博士在校生及以下何者修習師資職前教育課程？",
+    "options": [
+      "大學應屆畢業生",
+      "大學三年級以上在校生",
+      "大學二年級以上在校生",
+      "大學一年級以上在校生"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-18",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 18,
+    "topic": "教育法規與政策",
+    "stem": "我國教育法律中，以下何者明定學生不受體罰行為侵害？",
+    "options": [
+      "國民教育法",
+      "強迫入學條例",
+      "教師法",
+      "教育基本法"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-19",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 19,
+    "topic": "教育心理學與發展",
+    "stem": "學者布魯姆(B. Bloom)將教學目標區分為以下何者？",
+    "options": [
+      "主學習、附學習、副學習",
+      "認知、情意、技能",
+      "分析、綜合、評鑑",
+      "記憶、理解、應用"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-20",
+    "year": 114,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 20,
+    "topic": "教育法規與政策",
+    "stem": "依據十二年國民基本教育課程綱要所示，國民基本教育之核心素養係強調培養以人為本的「終身學習者」，共分為三大面向，以下何者為非?",
+    "options": [
+      "自主行動",
+      "社會行動",
+      "溝通互動",
+      "社會參與"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-21",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 21,
+    "topic": "字音與聲韻",
+    "stem": "請選出下列各組「」中讀音相同者",
+    "options": [
+      "餘音「繞」梁：芻「蕘」之言",
+      "下「錨」；「瞄」準",
+      "草「菅」人命；「掮」客",
+      "斗「杓」；「鑣」局"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-22",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 22,
+    "topic": "國學常識與韻文",
+    "stem": "由意義相反的兩個單詞組合而成，須依上下文而只取其中一單詞之義，此稱為「偏義複詞」。下列各句「 」中的語詞，不屬於此類的是：",
+    "options": [
+      "此誠危急「存亡」之秋也",
+      "相逢一笑泯「恩仇」",
+      "遂與外人「間隔」",
+      "「國家」興亡，匹夫有責"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-23",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 23,
+    "topic": "字音與聲韻",
+    "stem": "「 」中的讀音，寫成國字後相同的選項為下列何者﹖",
+    "options": [
+      "「ㄨˇ」媚多姿／夫子「ㄨˇ 」然",
+      "雜「ㄨˊ」不整／去「ㄨˊ」存菁",
+      "身陷「ㄌㄧㄥˊ／」圄／螟「ㄌㄧㄥˊ」子",
+      "精神「ㄐㄩㄝˊ」鑠／「ㄐㄩㄝˊ」取財物"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-24",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 24,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "「善學者，師逸而功倍，又從而庸之」的「庸」字，與下列何者當中的「庸」字，字義相近﹖",
+    "options": [
+      "殺之而不怨，利之而不「庸」",
+      "占小善者率以錄，名一藝者無不「庸」",
+      "夫「庸」知其年之先後生於吾乎",
+      "「庸」奴！此何地也，而汝來前"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-25",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 25,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "「ㄕ」和「ㄖ」發音的主要區別為何？",
+    "options": [
+      "送氣與不送氣",
+      "擦音與塞擦音",
+      "清和濁",
+      "舌尖音和舌根音"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-26",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 26,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "《禮記‧學記》中「凡學之道，嚴師為難」。其中「嚴」字之意為何？",
+    "options": [
+      "尊敬",
+      "拜求",
+      "嚴謹",
+      "嚴厲"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-27",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 27,
+    "topic": "國學常識與韻文",
+    "stem": "余光中詩句：「在水中央，在水中央，我是負傷/的泳者，只為采一朵蓮/一朵蓮影，求一整個夏天/仍在池上。」(《蓮的聯想．迴旋曲》)本詩衍化自《 詩經》中哪一篇？",
+    "options": [
+      "桃夭",
+      "靜女",
+      "蒹葭",
+      "摽有梅"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-28",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 28,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "「詠絮之才」指得是：",
+    "options": [
+      "灑脫不羈的才情",
+      "女子之有文才",
+      "高風亮節之才",
+      "吟風弄月的才華"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-29",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 29,
+    "topic": "修辭與句法",
+    "stem": "下列各修辭選項中，何者為非﹖",
+    "options": [
+      "「欲窮千里目，更上一層樓」，屬排比",
+      "「書到用時方恨少，事非經過不知難」，屬對偶",
+      "「弟子不必不如師，師不必賢於弟子」，屬回文",
+      "「民為貴，社稷次之，君為輕」，屬層遞"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-30",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 30,
+    "topic": "國學常識與韻文",
+    "stem": "「我可以鎖住筆／為什麼／卻鎖不住愛和憂傷／在長長的一生裡／為什麼／歡樂總是乍現就凋落／走得最急的都是美好的時光」(席慕蓉〈為什麼〉)請問這首短詩所表達的涵義與下列何者最相近？",
+    "options": [
+      "人生如寄，生命短暫",
+      "好景難留，良辰易逝",
+      "人海茫茫，知音難尋",
+      "昨日已遠，明日可追"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-31",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 31,
+    "topic": "國學常識與韻文",
+    "stem": "下列文句所描寫的文人，何者配對正確﹖",
+    "options": [
+      "一貶世上已經夠落魄，再放夜郎無乃太難堪，至今成謎是你的籍貫：蘇軾",
+      "還不如歸去！修詩書、作春秋，含笑，栽植那七十二株等待茂盛的杏樹：陶淵明",
+      "你實在很迂，很天真，僅僅聽見劍外一記春雷，便喜孜孜的相信春回大地：杜甫",
+      "手捧一部殘破的離騷，兀自坐在一堆鵝卵石上嘔吐，吐盡泥水卻吐不完牢騷：李白"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-32",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 32,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "下列含有「乎」、「哉」、「焉」、「歟」的句子，何者是疑問句？",
+    "options": [
+      "今急而求子是寡人之過也。然鄭亡，子亦有不利焉",
+      "古人以儉為美德，今人乃以儉相詬病。嘻，異哉",
+      "先生不羞，乃有意欲為收責於薛乎",
+      "巫醫、樂師、百工之人。君子不齒，今其智乃反不能及，其可怪也歟"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-33",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 33,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "閩南語俗諺中，「膨風水蛙刣無肉」是虛有其表之意，請問「六月芥菜」的涵義為下列何者﹖",
+    "options": [
+      "好心沒好報",
+      "虛情假意",
+      "自以為是",
+      "不知好歹"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-34",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 34,
+    "topic": "應用文與題辭",
+    "stem": "參加家明為父親舉行八十大壽的餐會時，送上什麼題辭最為合適﹖",
+    "options": [
+      "懿德長昭",
+      "慶衍萱疇",
+      "彤管揚芬",
+      "椿庭日永"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-1-35",
+    "year": 114,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 35,
+    "topic": "字音與聲韻",
+    "stem": "下列何者不是國音的特點？",
+    "options": [
+      "入聲消失",
+      "鼻音韻尾合併",
+      "部分濁聲母清化",
+      "舌尖前及舌尖後聲混合"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-2-01",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 1,
+    "topic": "數與量、因倍數與應用",
+    "stem": "求算式( 之值為何？",
+    "options": [
+      "－58",
+      "－46",
+      "－19",
+      "13"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q01.png"
+  },
+  {
+    "id": "114-2-02",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 2,
+    "topic": "幾何與圖形",
+    "stem": "以坐標平面上直線L：8x 6y 25 為對稱軸，求原點的對稱點為何？",
+    "options": [
+      "( )",
+      "( )",
+      "(3, 4)",
+      "(4, 3)"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q02.png"
+  },
+  {
+    "id": "114-2-03",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 3,
+    "topic": "幾何與圖形",
+    "stem": "如右圖。五位同學對三個圖形的說法如下：甲：這三個圖形都是線對稱圖形。 乙：C 圖形的對稱軸最少。丙：B 圖形的對稱軸最多。 丁：這三個圖形總共有 17 條對稱軸。戊：B 圖形和C 圖形總共有 11 條對稱軸。請問：誰的說法正確？",
+    "options": [
+      "只有丙和戊",
+      "只有甲、乙和丙",
+      "只有甲、乙和丁",
+      "五位同學說法都正確"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q03.png"
+  },
+  {
+    "id": "114-2-04",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 4,
+    "topic": "統計與機率",
+    "stem": "有一群資料值為30、30、30、40、50、50、70、70，這群資料的第2 四分位數為何？",
+    "options": [
+      "40",
+      "45",
+      "50",
+      "55"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q04.png"
+  },
+  {
+    "id": "114-2-05",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 5,
+    "topic": "代數與函數",
+    "stem": "分式方程式 的解為何？",
+    "options": [
+      "－5",
+      "1",
+      "－5 或1",
+      "－2"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q05.png"
+  },
+  {
+    "id": "114-2-06",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 6,
+    "topic": "代數與函數",
+    "stem": "若方程式－x2＋(a2－3) x＋9＝0 的兩根互為相反數，下列哪一個選項正確？",
+    "options": [
+      "a2 = 7",
+      "a2 = 5",
+      "a2 = 3",
+      "a2 = 1"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q06.png"
+  },
+  {
+    "id": "114-2-07",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 7,
+    "topic": "數與量、因倍數與應用",
+    "stem": "如右圖。這是某年 10 月份的月曆。其中，黑框圈起來的這四天日期之和為 60。請問：這一年的教師節是星期幾？",
+    "options": [
+      "星期二",
+      "星期三",
+      "星期四",
+      "星期五"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q07.png"
+  },
+  {
+    "id": "114-2-08",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 8,
+    "topic": "幾何與圖形",
+    "stem": "三位學生針對「柱體與錐體」的構成要素提出看法。甲生；任意一個角柱頂點的個數必為偶數。乙生；任意一個角柱或角錐，它邊的數量和面的數量和必為偶數。丙生：任意一個角錐頂點的數量必為奇數。請問：誰的說法正確？",
+    "options": [
+      "只有甲",
+      "只有甲和乙",
+      "只有甲和丙",
+      "甲、乙和丙皆正確"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q08.png"
+  },
+  {
+    "id": "114-2-09",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 9,
+    "topic": "數與量、因倍數與應用",
+    "stem": "若12 是六位數「18□21■」的因數。請問：□和■共有幾種可能的答案？",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "12"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q09.png"
+  },
+  {
+    "id": "114-2-10",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 10,
+    "topic": "數與量、因倍數與應用",
+    "stem": "高雄市長谷世貿聯合國大樓是一座地上50 層樓高的大廈，也是南臺灣觀夜景的打卡地點之一。大樓管理委員會訂定電梯管理辦法如下：「1」號電梯不列入計算。「2」號電梯只能到達2 的倍數之樓層。「3」號電梯只能到達3 的倍數之樓層。…依此類推。為了「經濟效益」，最少需要幾部電梯才能讓各樓層的民眾都有電梯可以搭乘？",
+    "options": [
+      "8",
+      "15",
+      "17",
+      "26"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q10.png"
+  },
+  {
+    "id": "114-2-11",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 11,
+    "topic": "數與量、因倍數與應用",
+    "stem": "若f(x)為實係數三次多項式將(x+1)f(x)除以x3+2 的餘式為x+2。若f(0)= 4，求 f(2)的值為何？",
+    "options": [
+      "10",
+      "15",
+      "18",
+      "20"
+    ],
+    "ans": "送分",
+    "validAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "isBonus": true,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q11.png"
+  },
+  {
+    "id": "114-2-12",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 12,
+    "topic": "數與量、因倍數與應用",
+    "stem": "試求 1/1 + 1/(1+2) + 1/(1+2+3) + ... + 1/(1+2+3+⋯+30) 之值為何？",
+    "options": [
+      "61/30",
+      "58/31",
+      "59/31",
+      "60/31"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q12.png"
+  },
+  {
+    "id": "114-2-13",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 13,
+    "topic": "幾何與圖形",
+    "stem": "如左下圖 為兩個全等的正三角形，D 和A 分別為 的重心。F B F B固定D 點，將∆ DEF 逆時針方向旋轉，使得A 移至 上(如右下圖)。D A D E A求兩圖中，兩個三角形重疊區域的面積比為何？C E C",
+    "options": [
+      "2：1",
+      "3：2",
+      "4：3",
+      "5：4"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q13.png"
+  },
+  {
+    "id": "114-2-14",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 14,
+    "topic": "數與量、因倍數與應用",
+    "stem": "如右圖，某計算機中有 三個按鍵，以下是這三個按鍵的功能說明：1. ：將螢幕顯示的數變成它的正平方根。例如：螢幕顯示的數為 49 時，按下 後會變成7。2. ：將螢幕顯示的數變成它的倒數。例如：螢幕顯示的數為25 時，按下 後會變成0.04。3. ：將螢幕顯示的數變成它的平方。例如：螢幕顯示的數為6 時，按下 後會變成36。若螢幕顯示的數為 100 時，小明第一下按 ，第二下按 ，第三下按 ，之後以的順序輪流按，當他按完第100 下後，螢幕顯示的數為何？",
+    "options": [
+      "0.01",
+      "0.1",
+      "10",
+      "100"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q14.png"
+  },
+  {
+    "id": "114-2-15",
+    "year": 114,
+    "volume": 2,
+    "subject": "數學",
+    "num": 15,
+    "topic": "統計與機率",
+    "stem": "如下圖，應用數學系三年乙班40 位同學上體育課時，在30 秒內跳繩的圈數統計圖。請問：下列哪一個選項的數值是這40 位同學跳繩的眾數？",
+    "options": [
+      "70 和71",
+      "70.5",
+      "10",
+      "20跳繩圈數"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/114_q15.png"
+  },
+  {
+    "id": "114-3-01",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 1,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "根據台灣的特殊教育法，高級中等以下學校應以團隊合作方式對身心障礙學生訂定什麼呢?",
+    "options": [
+      "個別化支持計畫",
+      "個別化教育計畫",
+      "個別輔導計畫",
+      "個別化教育方案"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-02",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 2,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "根據教育部2023 年特殊教育統計年報，國民小學階段身心障礙類別出現率最高的前兩名是哪兩類呢？",
+    "options": [
+      "情緒行為障礙、自閉症",
+      "學習障礙、智能障礙",
+      "情緒行為障礙、智能障礙",
+      "學習障礙、自閉症"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-03",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 3,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "下列哪一項不是特殊教育法所規定的資賦優異教育類別呢?",
+    "options": [
+      "創造能力資賦優異",
+      "領導能力資賦優異",
+      "藝術才能資賦優異",
+      "數理能力資賦優異"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-04",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 4,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "台灣特殊教育法規定，為推展身心障礙兒童之早期療育，其特殊教育之實施，應自幾歲開始呢?",
+    "options": [
+      "1 歲",
+      "2 歲",
+      "3 歲",
+      "4 歲"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-05",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 5,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "下列哪一類人員不屬於法規所稱的特殊教育相關專業人員呢?",
+    "options": [
+      "教師",
+      "醫師",
+      "聽力師",
+      "社會工作師"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-06",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 6,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "「身心障礙及資賦優異學生鑑定辦法」於民國113 年修正為哪一個名稱呢?",
+    "options": [
+      "特殊需求學生鑑定辦法",
+      "特殊需求學生鑑定與安置",
+      "特殊教育學生及幼兒鑑定辦法",
+      "身心障礙及資賦優異學生鑑定安置辦法"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-07",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 7,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "有關介入反應(Response to Intervention)描述，下列哪一個是正確的?",
+    "options": [
+      "屬於多層次教學",
+      "可減輕普通班教師的教學負擔",
+      "在第二層級介入要進行學習障礙鑑定",
+      "資料蒐集不易因而需要教師的推測"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-08",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 8,
+    "topic": "學習障礙與智能障礙",
+    "stem": "有關多重障礙的敘述，下列何者錯誤？",
+    "options": [
+      "盲聾屬於多重障礙",
+      "指兩種以上的障礙非源自同一原因",
+      "多重障礙也是重度障礙的一種",
+      "智能障礙及腦性麻痺屬於多重障礙"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-09",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 9,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "「口吃」屬於哪一種類型的語言障礙？",
+    "options": [
+      "語音異常",
+      "語暢異常",
+      "嗓音異常",
+      "發展性語言異常"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-10",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 10,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "有關生態評量的敘述，下列何者正確？",
+    "options": [
+      "專屬於重度障礙學生的評量",
+      "較難兼顧生理與心理年齡",
+      "可評估所需的輔具與輔助",
+      "為評量學習成果的方式之一"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-11",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 11,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "台灣特殊教育法中的發展遲緩是指未滿幾歲以下的兒童，因生理、心理或社會環境因素，在多方面之發展較同年齡者顯著落後，且其障礙類別無法確定。",
+    "options": [
+      "3 歲",
+      "4 歲",
+      "5 歲",
+      "6 歲"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-12",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 12,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "美國身心障礙者教育促進法(IDEIA)自2010 年以後，以下列哪一個名稱稱呼智能障礙者呢?",
+    "options": [
+      "Mental retardation",
+      "Mental disability",
+      "Intellectual retardation",
+      "Intellectual disability"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-13",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 13,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "曉華現在是三歲的小朋友，她最不可能被鑑定為下列哪一類的身心障礙呢?",
+    "options": [
+      "自閉症",
+      "聽覺障礙",
+      "學習障礙",
+      "發展障礙"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-14",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 14,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "娟娟被鑑定為一般智能資賦優異，若她接受魏氏智力測驗(平均數100，標準差15)，請問她的智商至少要多少呢?",
+    "options": [
+      "122.5",
+      "130",
+      "145",
+      "150"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-15",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 15,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "根據教育部特殊教育通報網，我國雙重特殊需求學生中，最常出現的身心障礙類別的前兩名為：",
+    "options": [
+      "自閉症與情緒行為障礙",
+      "情緒行為障礙與學習障礙",
+      "學習障礙與聽覺障礙",
+      "聽覺障礙與視覺障礙"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-16",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 16,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "有關人工電子耳的描述，請問何者正確？",
+    "options": [
+      "植入後就能恢復正常聽力",
+      "將聲音訊號由聽神經傳至大腦",
+      "內耳毛細胞受損者不適用",
+      "所有的聽覺障礙者皆適合植入"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-17",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 17,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "國勝有腦性麻痺，他走路時下肢呈現剪刀式的姿勢，較難用手指拿取學用品，其肌肉呈現緊張與收縮的狀態。請問國勝的腦性麻痺屬於哪一個類型呢?",
+    "options": [
+      "震顫型",
+      "僵硬型",
+      "痙孿型",
+      "運動失調型"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-18",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 18,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "有關視覺障礙教育與輔導的描述，何者錯誤？",
+    "options": [
+      "點字是由六個點細胞組合而成",
+      "擴視機可以把字放大",
+      "小型手持式望眼鏡可協助看黑板",
+      "定向行動主要目的在學習使用手杖行動的能力"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-19",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 19,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "有關融合教育的敘述，下列何者正確？",
+    "options": [
+      "融合是否成功端看身心障礙學生在普通班的時間",
+      "最少限制的環境指的是不要給予身心障礙學生太多的限制",
+      "普通班教師和特教教師需要溝通與合作",
+      "一般學生要盡可能地協助身心障礙同儕"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-20",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 20,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "針對低視力學童的教育與輔導，下列哪一項是比較適當呢?",
+    "options": [
+      "因應視力的惡化，提早學習點字",
+      "進行視覺功能訓練，以有效地運用有限的視力",
+      "思考生涯目標，培養音樂或按摩專長",
+      "安排定向行動訓練，以提升行走的安全"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-21",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 21,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "與聽覺障礙者溝通時，下列哪些方式是比較適當的呢?",
+    "options": [
+      "若有手譯員在場，要直接與手譯員對話",
+      "說話時需要刻意放慢速度",
+      "盡可能面向聽覺障礙者",
+      "環境中的噪音影響不大"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-22",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 22,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "有關視覺障礙的鑑定標準，何者正確?",
+    "options": [
+      "視力矯正後優眼視力值未達0.4",
+      "視力矯正後雙眼視力值未達0.3",
+      "一眼視野在20 度以內",
+      "雙眼視野在30 度以內"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-23",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 23,
+    "topic": "資賦優異教育",
+    "stem": "依據《十二年國民基本教育特殊教育課程實施規範》，教師需要依照學生的個別需求進行學習內容、學習歷程、學習環境及學習評量的調整。請問下列敘述何者錯誤？",
+    "options": [
+      "基於資優生的學習特質，加深其數學的困難度，是屬於學習內容的調整",
+      "因應學習功能優異的學生，到高雄市的月世界進行踏查是屬於學習歷程的調整",
+      "因應視障學生的需求，在評量時提供放大試卷是屬於學習評量的調整",
+      "針對有嚴重攻擊行為的學生，提供學生助理員是屬於環境的調整"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-24",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 24,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "以下哪一個不是全校性正向行為支持(School-wide positive behavior support)的特色呢?",
+    "options": [
+      "注重行為問題的預防",
+      "強調依據學生的需求給予不同程度的支持",
+      "可協助學習障礙的鑑定",
+      "第一層級強調正向行為的教導"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-25",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 25,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "有關聽覺障礙者的相關描述，下列何者有誤?",
+    "options": [
+      "戴上助聽器後仍有聽力的問題",
+      "聽不見聲音也不怕吵",
+      "配戴人工電子耳比助聽器好",
+      "會讀唇語"
+    ],
+    "ans": "B或C或D",
+    "validAnswers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-26",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 26,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "請問依據上述的描述，小儒很有可能是哪一類的身心障礙？",
+    "options": [
+      "情緒行為障礙",
+      "語言障礙",
+      "學習障礙",
+      "自閉症"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第26-30 題為題組小儒為國小二年級男生，就讀普通班並接受資源班的服務，(甲)他在魏氏智力量表的全量表智商為110。小儒的口語表達能力與同儕相當，(乙)但他和別人說話時，他主要談論自己喜歡的神奇寶貝，即便同學表現出不感興趣的樣子，他仍會持續討論相同的話題；另外，(丙)當小儒的班級導師請假，出現代課老師時；或是學校進行地震演習而未按照課表上課時，他很難適應，會不斷地喃喃自語說：「老師怎麼沒有來?」，或是「怎麼沒有上課?」。此外，(丁)小儒對於對錯非常地在意，當同班小朋友出現不適當地行為時，他會馬上糾正別人或是去向老師告狀，使得班上同儕對他產生排斥感。",
+    "image": null
+  },
+  {
+    "id": "114-3-27",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 27,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "承接上題，你的判斷依據是什麼呢？",
+    "options": [
+      "甲乙",
+      "乙丙",
+      "丙丁",
+      "丁甲"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第26-30 題為題組小儒為國小二年級男生，就讀普通班並接受資源班的服務，(甲)他在魏氏智力量表的全量表智商為110。小儒的口語表達能力與同儕相當，(乙)但他和別人說話時，他主要談論自己喜歡的神奇寶貝，即便同學表現出不感興趣的樣子，他仍會持續討論相同的話題；另外，(丙)當小儒的班級導師請假，出現代課老師時；或是學校進行地震演習而未按照課表上課時，他很難適應，會不斷地喃喃自語說：「老師怎麼沒有來?」，或是「怎麼沒有上課?」。此外，(丁)小儒對於對錯非常地在意，當同班小朋友出現不適當地行為時，他會馬上糾正別人或是去向老師告狀，使得班上同儕對他產生排斥感。",
+    "image": null
+  },
+  {
+    "id": "114-3-28",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 28,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "如果你是資源班的老師，你會針對小儒的主要困難，安排哪一種特殊需求領域課程呢?",
+    "options": [
+      "社會技巧",
+      "學習策略",
+      "生活管理",
+      "輔助科技應用"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第26-30 題為題組小儒為國小二年級男生，就讀普通班並接受資源班的服務，(甲)他在魏氏智力量表的全量表智商為110。小儒的口語表達能力與同儕相當，(乙)但他和別人說話時，他主要談論自己喜歡的神奇寶貝，即便同學表現出不感興趣的樣子，他仍會持續討論相同的話題；另外，(丙)當小儒的班級導師請假，出現代課老師時；或是學校進行地震演習而未按照課表上課時，他很難適應，會不斷地喃喃自語說：「老師怎麼沒有來?」，或是「怎麼沒有上課?」。此外，(丁)小儒對於對錯非常地在意，當同班小朋友出現不適當地行為時，他會馬上糾正別人或是去向老師告狀，使得班上同儕對他產生排斥感。",
+    "image": null
+  },
+  {
+    "id": "114-3-29",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 29,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "針對小儒無法適應導師請假或是臨時的課程調整，資源班老師要如何建議導師做出有實證根據的調整呢?",
+    "options": [
+      "請導師盡可能不要請假",
+      "當學校地震演習時，小儒的班級要依課表上課",
+      "請小儒到資源班以免干擾其他同學",
+      "盡可能前幾天預先告訴小儒老師或課程安排的變動"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第26-30 題為題組小儒為國小二年級男生，就讀普通班並接受資源班的服務，(甲)他在魏氏智力量表的全量表智商為110。小儒的口語表達能力與同儕相當，(乙)但他和別人說話時，他主要談論自己喜歡的神奇寶貝，即便同學表現出不感興趣的樣子，他仍會持續討論相同的話題；另外，(丙)當小儒的班級導師請假，出現代課老師時；或是學校進行地震演習而未按照課表上課時，他很難適應，會不斷地喃喃自語說：「老師怎麼沒有來?」，或是「怎麼沒有上課?」。此外，(丁)小儒對於對錯非常地在意，當同班小朋友出現不適當地行為時，他會馬上糾正別人或是去向老師告狀，使得班上同儕對他產生排斥感。",
+    "image": null
+  },
+  {
+    "id": "114-3-30",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 30,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "如果小儒上課時一直告狀，導師想到下列幾種方式，請你選出比較適當的方式。",
+    "options": [
+      "請小儒不要告狀，不然同學會討厭",
+      "把小儒的位子安排到第一個，讓他看不到其他同學",
+      "告訴小儒上課應有的行為，並做成圖片或文字的小卡貼在桌上當提醒",
+      "當他告狀第三次時，啟動危機處理流程，請學務主任把小儒帶走，讓其他小朋友知道學校有積極處理"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第26-30 題為題組小儒為國小二年級男生，就讀普通班並接受資源班的服務，(甲)他在魏氏智力量表的全量表智商為110。小儒的口語表達能力與同儕相當，(乙)但他和別人說話時，他主要談論自己喜歡的神奇寶貝，即便同學表現出不感興趣的樣子，他仍會持續討論相同的話題；另外，(丙)當小儒的班級導師請假，出現代課老師時；或是學校進行地震演習而未按照課表上課時，他很難適應，會不斷地喃喃自語說：「老師怎麼沒有來?」，或是「怎麼沒有上課?」。此外，(丁)小儒對於對錯非常地在意，當同班小朋友出現不適當地行為時，他會馬上糾正別人或是去向老師告狀，使得班上同儕對他產生排斥感。",
+    "image": null
+  },
+  {
+    "id": "114-3-31",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 31,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "身體病弱學生的教育與輔導，下列哪一項是不適當的：",
+    "options": [
+      "與其他學生討論幫助身體病弱學生的方式",
+      "減少參與體育課以預防意外的發生",
+      "增進對疾病的認識與調適",
+      "提供適當的輔助科技"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-32",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 32,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "有關智能障礙的描述，下列哪一個描述是正確的？",
+    "options": [
+      "智力測驗的分數是主要的鑑定標準",
+      "特殊學校是最好的教育安置",
+      "需要教導與提供自我決策的機會",
+      "容易受騙所以要減少接觸網路"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "114-3-33",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 33,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "技安的導師把技安的情形描述給學校的特教教師聽，你覺得特教教師會懷疑技安可能有下列哪一個問題呢？",
+    "options": [
+      "注意力缺陷過動症",
+      "情緒行為障礙",
+      "語言障礙",
+      "學習障礙"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第33-35 題為題組技安在學前階段非常活潑，很喜歡聽故事。進入國小後，媽媽每天都花很多時間協助他學習注音符號和國字，低年級的國語文平均成績是90 幾分。導師和媽媽發現技安在唸故事書時有跳行的情形，久而久之，他開始表達自己不喜歡看故事書，但如果聽別人唸給他聽，他能理解故事的內容。到了三年級，技安寫國字的錯誤越來越多，且上課的專注力也越來越短。回家後，當媽媽幫他複習國語文時，技安常常哭泣，並說自己就是笨，學不會。",
+    "image": null
+  },
+  {
+    "id": "114-3-34",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 34,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "承上題，下列哪一個因素比較有可能造成技安在國語文的學習挑戰呢？",
+    "options": [
+      "文化刺激不足",
+      "學校適應困難",
+      "神經心理功能異常",
+      "教學不當"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第33-35 題為題組技安在學前階段非常活潑，很喜歡聽故事。進入國小後，媽媽每天都花很多時間協助他學習注音符號和國字，低年級的國語文平均成績是90 幾分。導師和媽媽發現技安在唸故事書時有跳行的情形，久而久之，他開始表達自己不喜歡看故事書，但如果聽別人唸給他聽，他能理解故事的內容。到了三年級，技安寫國字的錯誤越來越多，且上課的專注力也越來越短。回家後，當媽媽幫他複習國語文時，技安常常哭泣，並說自己就是笨，學不會。",
+    "image": null
+  },
+  {
+    "id": "114-3-35",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 35,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "關於技安在國字書寫與認字的困難，下列的方式哪一個比較不適當呢？",
+    "options": [
+      "國字書空教學",
+      "部件識字教學",
+      "字族文教學",
+      "一般字彙知識教學"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第33-35 題為題組技安在學前階段非常活潑，很喜歡聽故事。進入國小後，媽媽每天都花很多時間協助他學習注音符號和國字，低年級的國語文平均成績是90 幾分。導師和媽媽發現技安在唸故事書時有跳行的情形，久而久之，他開始表達自己不喜歡看故事書，但如果聽別人唸給他聽，他能理解故事的內容。到了三年級，技安寫國字的錯誤越來越多，且上課的專注力也越來越短。回家後，當媽媽幫他複習國語文時，技安常常哭泣，並說自己就是笨，學不會。",
+    "image": null
+  },
+  {
+    "id": "114-3-36",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 36,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "若你是吉利的導師，有關吉利的服用其症狀的相關藥物的議題，下列哪一個反應才是專業的老師應有的呢?",
+    "options": [
+      "請吉利減量服用以減少食慾不佳的副作用",
+      "告訴吉利那是聰明藥，吃了會變聰明",
+      "記錄吉利服藥後的表現",
+      "告訴吉利家長換其他的醫生"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第36-40 題為題組吉利是四年級的學生，被成大兒童精神科醫師診斷為注意力缺陷過動/衝動症，並需要服用相關藥物。服藥後，他的午餐食量有所減少。在普通班的課堂上，吉利經常未舉手就發言或打斷老師的講課，平均每堂課會發生12 次以上。此外，他在下課後與同學玩遊戲時，因為動作過大，常常不小心讓其他同學受傷；當他想加入遊戲時，往往沒有等待他人的同意，也沒有遵守遊戲規則，這導致其他同學的不滿。導師對於吉利在課堂或是下課的表現感到非常困擾，然而，吉利的學科表現平均在90 分以上，在學科的學習沒有明顯的困難。",
+    "image": null
+  },
+  {
+    "id": "114-3-37",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 37,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "導師想起資源班特教教師在開學時曾說過情緒行為障礙的鑑定，因此，詢問特教教師是否可讓吉利接受情緒行為障礙的鑑定。下列有關特教教師的說明，何者正確呢？",
+    "options": [
+      "吉利的學科表現很好，不符合情障的鑑定基準",
+      "需要確認導師或輔導室有提供一般介入且效果有限",
+      "只要有醫生的診斷證明就可以提情緒行為障礙的鑑定",
+      "吉利是男孩子，加上家長太寵了，是管教問題"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第36-40 題為題組吉利是四年級的學生，被成大兒童精神科醫師診斷為注意力缺陷過動/衝動症，並需要服用相關藥物。服藥後，他的午餐食量有所減少。在普通班的課堂上，吉利經常未舉手就發言或打斷老師的講課，平均每堂課會發生12 次以上。此外，他在下課後與同學玩遊戲時，因為動作過大，常常不小心讓其他同學受傷；當他想加入遊戲時，往往沒有等待他人的同意，也沒有遵守遊戲規則，這導致其他同學的不滿。導師對於吉利在課堂或是下課的表現感到非常困擾，然而，吉利的學科表現平均在90 分以上，在學科的學習沒有明顯的困難。",
+    "image": null
+  },
+  {
+    "id": "114-3-38",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 38,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "假設吉利通過台南市鑑輔會的情緒行為障礙鑑定，身為特教教師的你，要如何提供服務呢?甲：吉利沒有學科的困難，提供普通班教師諮詢服務即可乙：針對吉利的行為表現，安排社會技巧課程丙：因為吉利有注意力缺陷過動/衝動症，請其同儕多包容",
+    "options": [
+      "甲",
+      "乙",
+      "丙",
+      "乙丙"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第36-40 題為題組吉利是四年級的學生，被成大兒童精神科醫師診斷為注意力缺陷過動/衝動症，並需要服用相關藥物。服藥後，他的午餐食量有所減少。在普通班的課堂上，吉利經常未舉手就發言或打斷老師的講課，平均每堂課會發生12 次以上。此外，他在下課後與同學玩遊戲時，因為動作過大，常常不小心讓其他同學受傷；當他想加入遊戲時，往往沒有等待他人的同意，也沒有遵守遊戲規則，這導致其他同學的不滿。導師對於吉利在課堂或是下課的表現感到非常困擾，然而，吉利的學科表現平均在90 分以上，在學科的學習沒有明顯的困難。",
+    "image": null
+  },
+  {
+    "id": "114-3-39",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 39,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "請就吉利下課想加入遊戲的狀況，就行為功能評量，指出「沒有等待他人」這個行為問題的前事：",
+    "options": [
+      "衝動過度",
+      "沒有服藥",
+      "對同學不滿",
+      "看到同儕在玩遊戲"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第36-40 題為題組吉利是四年級的學生，被成大兒童精神科醫師診斷為注意力缺陷過動/衝動症，並需要服用相關藥物。服藥後，他的午餐食量有所減少。在普通班的課堂上，吉利經常未舉手就發言或打斷老師的講課，平均每堂課會發生12 次以上。此外，他在下課後與同學玩遊戲時，因為動作過大，常常不小心讓其他同學受傷；當他想加入遊戲時，往往沒有等待他人的同意，也沒有遵守遊戲規則，這導致其他同學的不滿。導師對於吉利在課堂或是下課的表現感到非常困擾，然而，吉利的學科表現平均在90 分以上，在學科的學習沒有明顯的困難。",
+    "image": null
+  },
+  {
+    "id": "114-3-40",
+    "year": 114,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 40,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "請就吉利下課想加入遊戲的狀況，就行為功能評量，指出「沒有等待他人」這個行為問題的功能：",
+    "options": [
+      "獲得玩遊戲",
+      "獲得體能發洩",
+      "獲得情緒發現",
+      "獲得同儕的抱怨"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": "第36-40 題為題組吉利是四年級的學生，被成大兒童精神科醫師診斷為注意力缺陷過動/衝動症，並需要服用相關藥物。服藥後，他的午餐食量有所減少。在普通班的課堂上，吉利經常未舉手就發言或打斷老師的講課，平均每堂課會發生12 次以上。此外，他在下課後與同學玩遊戲時，因為動作過大，常常不小心讓其他同學受傷；當他想加入遊戲時，往往沒有等待他人的同意，也沒有遵守遊戲規則，這導致其他同學的不滿。導師對於吉利在課堂或是下課的表現感到非常困擾，然而，吉利的學科表現平均在90 分以上，在學科的學習沒有明顯的困難。",
+    "image": null
+  },
+  {
+    "id": "115-1-01",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 1,
+    "topic": "教育法規與政策",
+    "stem": "我國公立國小對弱勢背景(處於經濟、文化等條件不利地位)的學生，均會依法給予各類資源與協助，此種積極性差別待遇 (positive discrimination)的具體措施，比較接近於以下何種公平概念？",
+    "options": [
+      "分配公平",
+      "水平公平",
+      "垂直公平",
+      "程序公平"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-02",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 2,
+    "topic": "教育法規與政策",
+    "stem": "現代社會中的特定個體，可能經由家庭獲得生活習慣、談吐氣質等特點，使其在學習過程中具有相對優勢，此一看法可歸類於以下何種資本?",
+    "options": [
+      "經濟資本",
+      "社會資本",
+      "象徵資本",
+      "文化資本"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-03",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 3,
+    "topic": "教育心理學與發展",
+    "stem": "當國小學務主任在學生朝會進行火災防救宣導時，學校午餐廚房突然冒出濃煙並引發警報鈴聲大響，導致學生對宣導內容印象鮮明，此種影響記憶之因素，通常稱為以下何者？",
+    "options": [
+      "閃光燈效應",
+      "強亨利效應",
+      "序位效應",
+      "萊斯托夫效應"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-04",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 4,
+    "topic": "課程、教學與評量",
+    "stem": "近年來諸多國家大力推動的「 STEAM 」跨領域整合教育模式，其內容並不包括以下何者？",
+    "options": [
+      "藝術",
+      "科技",
+      "數學",
+      "語文"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-05",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 5,
+    "topic": "教育社會學與教育行政",
+    "stem": "國小導師要求學生需確實完成作業訂正後，才可在下課時間借閱班級圖書；此一操作制約原理通常被稱為以下何者？",
+    "options": [
+      "彼得定律(Peter principle)",
+      "暈輪效應 (Halo effect)",
+      "普力馬克原則(Premack principle)",
+      "比馬龍效應(Pygmalion effect)"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-06",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 6,
+    "topic": "教育法規與政策",
+    "stem": "我國教育法律中，以下何者明定學生不受霸凌行為侵害？",
+    "options": [
+      "國民教育法",
+      "強迫入學條例",
+      "教師法",
+      "教育基本法"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-07",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 7,
+    "topic": "教育社會學與教育行政",
+    "stem": "國小乙老師請班上學生在5 分鐘內寫出迴紋針的所有可能用途，最終發現丙生的答案是其他同學想不到的使用方式，請問丙生展現的能力應該歸屬為以下何者？",
+    "options": [
+      "獨創力",
+      "流暢力",
+      "變通力",
+      "精進力"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-08",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 8,
+    "topic": "課程、教學與評量",
+    "stem": "國小五年級某班中最有人緣的學生群體，在期中考後開始熱衷閱讀班級新進圖書，並在課餘時間討論與課程相關書籍的內容，進而帶動全班學生閱讀風氣。此一現象較適合用以下何者加以解釋？",
+    "options": [
+      "學校評量機制影響學生行為",
+      "教師常規管理決定學習成效",
+      "同儕群體對學生行為具有顯著影響力",
+      "家庭背景為影響學生學習態度主要因素"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-09",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 9,
+    "topic": "教育法規與政策",
+    "stem": "依據《高級中等以下學校教師解聘不續聘停聘或資遣辦法》規定，公立國小教師若有涉及體罰或霸凌學生情事，學校接獲檢舉後，校長應邀集外聘專業人員及以下何者所屬之教師代表、家長代表召開會議，以決定是否受理？",
+    "options": [
+      "教師成績考核委員會",
+      "校園事件處理會議",
+      "教師評審委員會",
+      "校園霸凌防制委員會"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-10",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 10,
+    "topic": "教育法規與政策",
+    "stem": "依據《學生輔導法》之規定，學校應視學生身心狀況及需求提供三級輔導，而公立國小導師依法至少應執行以下何種層級之輔導？",
+    "options": [
+      "發展性輔導",
+      "媒合性輔導",
+      "介入性輔導",
+      "處遇性輔導"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-11",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 11,
+    "topic": "教育法規與政策",
+    "stem": "依據十二年國民基本教育課程綱要總綱之內容，下列何種課程係由中央主管機關統一規劃，以養成學生基本學力，奠定適性發展的基礎？",
+    "options": [
+      "市定課程",
+      "校訂課程",
+      "部定課程",
+      "班訂課程"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-12",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 12,
+    "topic": "教育法規與政策",
+    "stem": "依《教育基本法》之規定，以下何者為教師應被尊重之權利？",
+    "options": [
+      "進修研習",
+      "待遇福利",
+      "集會結社",
+      "專業自主"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-13",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 13,
+    "topic": "教育法規與政策",
+    "stem": "依據教育部訂定之《國民小學及國民中學學生獎懲準則》規定，以下何者不屬於適用國小學生之獎勵或管教措施?",
+    "options": [
+      "書面嘉獎",
+      "要求靜坐反省",
+      "書面警告",
+      "交由其法定代理人帶回管教"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-14",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 14,
+    "topic": "教育社會學與教育行政",
+    "stem": "教師在班級經營過程中，若忽略某位學生的偏差行為不予以處理，導致其他學生的偏差行為亦日益增加，此種狀況通常稱為以下何種效應？",
+    "options": [
+      "天花板效應(ceiling effect)",
+      "地板效應(floor effect)",
+      "漣漪效應(ripple effect)",
+      "寒蟬效應(chilling effect)"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-15",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 15,
+    "topic": "教育法規與政策",
+    "stem": "依據《教育基本法》規定，國民基本教育階段，國家應保障的學生權利包含以下何者？①學習權 ②受教育權 ③身體自主權 ④專業成長權 ⑤人格發展權",
+    "options": [
+      "①②④⑤",
+      "①②③④",
+      "①③④⑤",
+      "①②③⑤"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-16",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 16,
+    "topic": "教育法規與政策",
+    "stem": "以下何者非屬我國《教師法》規定之教師權利？",
+    "options": [
+      "享有保險權益",
+      "對學校行政事項提出建議",
+      "遵守聘約",
+      "參加在職進修"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-17",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 17,
+    "topic": "教育法規與政策",
+    "stem": "下列何者並非十二年國民基本教育課程綱要總綱揭櫫的核心素養三大面向？",
+    "options": [
+      "自主行動",
+      "倫理道德",
+      "溝通互動",
+      "社會參與"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-18",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 18,
+    "topic": "教育法規與政策",
+    "stem": "依據《性別平等教育法》之規定，透過語言、肢體或其他暴力，對於他人之性別特徵、性別特質、性傾向或性別認同進行貶抑、攻擊或威脅之行為且非屬性騷擾者，係屬於下列何者之定義範疇？",
+    "options": [
+      "性侵害",
+      "性剝削",
+      "性霸凌",
+      "性別認同"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-19",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 19,
+    "topic": "教育法規與政策",
+    "stem": "依據《高級中等以下學校兼任代課及代理教師聘任辦法》規定，以部分時間擔任學校編制內教師因差假或其他原因所遺之課務的教師，稱為以下何者？",
+    "options": [
+      "兼任教師",
+      "代課教師",
+      "代理教師",
+      "支援教師"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-20",
+    "year": 115,
+    "volume": 1,
+    "subject": "教育理念與實務",
+    "num": 20,
+    "topic": "課程、教學與評量",
+    "stem": "國民小學行事曆常態安排之運動會、國語文競賽等學習活動，其性質可歸屬為以下何者？",
+    "options": [
+      "正式課程",
+      "非正式課程",
+      "彈性課程",
+      "潛在課程"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-21",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 21,
+    "topic": "國學常識與韻文",
+    "stem": "下列「 」中的詞語，使用最恰當的是哪一選項？",
+    "options": [
+      "他拾金不昧的行為，值得大家「效尤」",
+      "對於長官的決定，我實在無從「卓裁」",
+      "這次小組的分工，他竟然「漠然」不顧",
+      "聽到中獎的消息，他不禁「莞爾」大笑"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-22",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 22,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "下列文句用語完全適切的是哪一選項？",
+    "options": [
+      "他用心準備了精彩的演講，我定當洗耳恭聽",
+      "他從國外帶回許多禮物，我們全都開心笑納",
+      "校長的話拋磚引玉，引起師生們的熱烈討論",
+      "這是我剛出版的新書，請您拜讀後提供見解"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-23",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 23,
+    "topic": "國學常識與韻文",
+    "stem": "下列二字詞語擴張成為四字的疊字詞時，其意義可能由正面轉為負面的是哪一選項？",
+    "options": [
+      "紛擾／紛紛擾擾",
+      "清楚／清清楚楚",
+      "乾淨／乾乾淨淨",
+      "指點／指指點點"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-24",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 24,
+    "topic": "字形、詞語與成語",
+    "stem": "下列文句用字完全正確的是哪一選項？",
+    "options": [
+      "工商界推舉德高望眾的李董事長向政府進言",
+      "金融風暴來襲，讓許多企業的經營急急可危",
+      "與會專家直言不諱地指出公司營運效率不彰",
+      "滋事體大，政府廣邀各界人士協助危機處理"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-25",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 25,
+    "topic": "國學常識與韻文",
+    "stem": "語文中的數量詞有實指及虛指之別，下列詩詞中的「一片」，屬於實指的是哪一選項？",
+    "options": [
+      "一片春愁待酒澆，人生何處覓桃源",
+      "一片風帆望已極，三湘煙水返何時",
+      "世間無限丹青手，一片傷心畫不成",
+      "稻花香裡說豐年，一片蛙聲添喜慶"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-26",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 26,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "蔣勳〈捨得、捨不得〉：「每到春分，河谷間雲霧繚亂湧動，彷彿紫黑石硯上一層滲水散開的松煙。有時河口落日明滅變換，無端使我想起柴山西子灣看過的一個夏至，也是這樣如火綻放的鳳凰花，紅花與落日燦爛鮮豔到讓人心痛。夏日最後山林間突然響起整山晚蟬的聲音，高亢激昂，會讓人停了工作，聆聽那肺腑深處一聲一聲的嘶叫，在歲月盡頭，仍然毫不疲軟萎弱。」下列對於本文的說明，最正確的是哪一選項？",
+    "options": [
+      "本文寫其因景生情，抒發對美好事物的眷戀",
+      "本文先以時間引出空間，再描寫空間的壯闊",
+      "本文善於運用顏色摹寫技巧，抒發悲涼心境",
+      "本文寫作以時間為主軸，從春分鋪寫到夏至"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-27",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 27,
+    "topic": "字音與聲韻",
+    "stem": "下列詞語「 」中的字，字音兩兩相同的是哪一選項？",
+    "options": [
+      "下「載」檔案／當朝「宰」相",
+      "「曙」光乍現／「倏」陰忽明",
+      "春天「播」種／「撥」發獎金",
+      "「蹺」課兩節／「俏」皮模樣"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-28",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 28,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "農民曆的「歲次」，即是以十天干和十二地支，兩兩相配，始於甲子，終於癸亥，六十為一循環。今年是「丙午」，下個馬年的歲次是下列哪一選項？",
+    "options": [
+      "丙辰",
+      "丙申",
+      "甲午",
+      "戊午"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-29",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 29,
+    "topic": "國學常識與韻文",
+    "stem": "「雙重否定」含有兩個否定詞，卻常常表示「肯定」之意，下列各組詞語皆屬於這種情況的是哪一選項？",
+    "options": [
+      "無遠弗屆／攻無不克",
+      "知無不言／無法無天",
+      "毋枉毋縱／不學無術",
+      "無微不至／非親非故"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-30",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 30,
+    "topic": "字義、文法與閱讀理解",
+    "stem": "北宋．范仲淹〈岳陽樓記〉提到：「至若春和景明，波瀾不驚，上下天光，一碧萬頃。沙鷗翔集，錦鱗游泳，岸芷汀蘭，郁郁青青。」此段描寫洞庭湖的文字，何者正確？",
+    "options": [
+      "在色調上的描寫有明有暗",
+      "在空間上的描寫由近而遠",
+      "在時間上的描寫由早而晚",
+      "在景物上的描寫有動有靜"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-31",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 31,
+    "topic": "國學常識與韻文",
+    "stem": "陳義芝〈草堂沈思〉：「千年前為秋風所破的茅屋／剩日下的竹影搖曳／我小立在那座新築新修的草堂」。詩中所緬懷的人物是唐代詩人是哪一選項？",
+    "options": [
+      "王維",
+      "元稹",
+      "李白",
+      "杜甫"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-32",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 32,
+    "topic": "應用文與題辭",
+    "stem": "「大塊能相假 名山不獨藏」此副對聯最適宜用在何種行業？",
+    "options": [
+      "餐飲業",
+      "出版業",
+      "殯葬業",
+      "旅遊業"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-33",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 33,
+    "topic": "修辭與句法",
+    "stem": "「天時不如地利，地利不如人和」所有修辭格，下列選項何者正確？",
+    "options": [
+      "頂真、層遞",
+      "頂真、回文",
+      "層遞、譬喻",
+      "層遞、回文"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-34",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 34,
+    "topic": "應用文與題辭",
+    "stem": "常用賀辭中，以下哪一個賀辭與其他三個在使用上是不相同的？",
+    "options": [
+      "含英咀華",
+      "揚葩振藻",
+      "鳳振高岡",
+      "繡虎雕龍"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-1-35",
+    "year": 115,
+    "volume": 1,
+    "subject": "國語文",
+    "num": 35,
+    "topic": "國學常識與韻文",
+    "stem": "蘇軾〈赤壁賦〉：「客有吹洞簫者，倚歌而和之，其聲嗚嗚然：如怨如慕，如泣如訴；餘音裊裊，不絕如縷；舞幽壑之潛蛟，泣孤舟之嫠婦。」這段文字主要在表現什麼？",
+    "options": [
+      "影射當時的政治",
+      "表現貶謫的處境",
+      "記述歌詞的內容",
+      "描寫洞簫的聲音"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-2-01",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 1,
+    "topic": "幾何與圖形",
+    "stem": "如圖，△DEF 三邊長分別為4、6、8，若各選項代表一個三角形的三邊長，則下列何者與△DEF 不相似？",
+    "options": [
+      "2、3、4",
+      "0.8、1.2、1.6",
+      "5、7.5、10",
+      "5.2、7.2、9.6"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q01.png"
+  },
+  {
+    "id": "115-2-02",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 2,
+    "topic": "統計與機率",
+    "stem": "假設男孩與女孩出生的機會相等，在一個有 2 名小孩的家庭中，有 1 名男孩、1 名女孩的機率是多少？",
+    "options": [
+      "1",
+      "1/2",
+      "1/4",
+      "1/8"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q02.png"
+  },
+  {
+    "id": "115-2-03",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 3,
+    "topic": "幾何與圖形",
+    "stem": "附圖是由 12 張相同的正方形紙板緊密拼成的長方形。若用同樣的正方形紙板，緊密地拼成另一個圖形，則用完下列哪一數量的紙板，才能拼成與附圖相似的圖形？",
+    "options": [
+      "49",
+      "84",
+      "90",
+      "108"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q03.png"
+  },
+  {
+    "id": "115-2-04",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 4,
+    "topic": "統計與機率",
+    "stem": "甲、乙、丙三個箱子原本各裝有相同數量的球，已知甲箱內的紅球占甲箱內球數的 1/4，乙箱內沒有紅球，丙箱內的紅球占丙箱內球數的 7/12。小蓉將乙、丙兩箱內的球全倒入甲箱後，要從甲箱內取出一球，若甲箱內每球被取出的機會相等，則小蓉取出的球是紅球的機率為何？",
+    "options": [
+      "5/6",
+      "5/12",
+      "5/18",
+      "7/48"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q04.png"
+  },
+  {
+    "id": "115-2-05",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 5,
+    "topic": "統計與機率",
+    "stem": "炳翰全班 36 人參加數學能力檢測，附圖為全班檢測成績的盒狀圖，若炳翰的成績為 55 分，請問下列哪一個名次最有可能是炳翰的名次？",
+    "options": [
+      "8",
+      "17",
+      "23",
+      "29"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q05.png"
+  },
+  {
+    "id": "115-2-06",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 6,
+    "topic": "幾何與圖形",
+    "stem": "如圖，等腰直角三角形 ABC 中，AB ＝AC ，BD ⊥L，CE⊥L，若AD ＝4，AE ＝5，則BC ＝？D A E L C B",
+    "options": [
+      "2 21",
+      "82",
+      "83",
+      "9"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q06.png"
+  },
+  {
+    "id": "115-2-07",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 7,
+    "topic": "數與量、因倍數與應用",
+    "stem": "如圖，小花站在一根高 2 公尺的竹竿前 2 公尺處，如果她的眼睛距離地面 1.6 公尺，向竹竿望去，觀得竹竿頂與電線杆頂重疊在一起，若竹竿與電線杆相距 3 公尺，且小花、竹竿、電線杆皆與地面垂直，則電線杆高為多少公尺？",
+    "options": [
+      "2",
+      "2.4",
+      "2.6",
+      "3"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q07.png"
+  },
+  {
+    "id": "115-2-08",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 8,
+    "topic": "幾何與圖形",
+    "stem": "如圖，P 點在△ABC 外部，且AP 、CP分別將△ABC 中∠A 的外角、∠C 的外角平分。若CP＞AP ＞AC ，則關於△ ABC 三邊長的大小關係，下列何者正確？",
+    "options": [
+      "AB ＞AC ＞BC",
+      "AC ＞AB ＞BC",
+      "BC ＞AC ＞AB",
+      "AC ＞BC ＞AB"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q08.png"
+  },
+  {
+    "id": "115-2-09",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 9,
+    "topic": "幾何與圖形",
+    "stem": "如圖所示，AB 為圓 O 的一弦，且 C 點在 AB 上。已知圓 O 的半徑為 5，OC ＝13 。若 AC：BC ＝3：1，則 BC 的長度為何？",
+    "options": [
+      "2",
+      "3",
+      "2",
+      "2.5"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q09.png"
+  },
+  {
+    "id": "115-2-10",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 10,
+    "topic": "幾何與圖形",
+    "stem": "如圖，︵ 兩點在︵ 。若︵ ＝62°，則︵ AB 是半圓，O 為AB 中點，C、D AB 上，且AD //OC，連接BC 、BD CD AD 的度數為何？",
+    "options": [
+      "56",
+      "58",
+      "60",
+      "62"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q10.png"
+  },
+  {
+    "id": "115-2-11",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 11,
+    "topic": "數與量、因倍數與應用",
+    "stem": "某服飾店的促銷方式是：每件衣服的定價均相同，且每買 2 件衣服可免費多帶走 1 件衣服；此外，若在店內購物總額滿1000 元，再打 9 折。已知促銷期間小芳帶走 4 件衣服及 1 條定價 450 元的皮帶，共花 1,080 元，則每件衣服的定價在下列哪一範圍內？",
+    "options": [
+      "240～280 元",
+      "200～240 元",
+      "160～200 元",
+      "120～160 元"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q11.png"
+  },
+  {
+    "id": "115-2-12",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 12,
+    "topic": "幾何與圖形",
+    "stem": "已知坐標平面上有兩個二次函數 y＝a(x＋1)(x－7)、y＝b(x＋1)(x－15)的圖形，其中 a、b 為整數。判斷將二次函數 y＝b(x＋1)(x－15)的圖形依下列哪一種方式平移後，會使得此兩圖形的對稱軸重疊？",
+    "options": [
+      "向左平移 4 單位",
+      "向右平移 4 單位",
+      "向左平移 8 單位",
+      "向右平移 8 單位"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q12.png"
+  },
+  {
+    "id": "115-2-13",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 13,
+    "topic": "數與量、因倍數與應用",
+    "stem": "若 a、b 為正整數，且 a×b＝25×32×5，則下列何者不可能為 a、b 的最大公因數？",
+    "options": [
+      "1",
+      "6",
+      "8",
+      "12"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q13.png"
+  },
+  {
+    "id": "115-2-14",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 14,
+    "topic": "數與量、因倍數與應用",
+    "stem": "如圖，在 △ABC 中，若 DE // BC，CD 平分 ∠ACB，已知 BC ＝ 10，AC ＝ 8，則 DE ＝？",
+    "options": [
+      "4",
+      "17/4",
+      "23/6",
+      "40/9"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q14.png"
+  },
+  {
+    "id": "115-2-15",
+    "year": 115,
+    "volume": 2,
+    "subject": "數學",
+    "num": 15,
+    "topic": "幾何與圖形",
+    "stem": "如圖，梯形 ABCD 中，EF 為 BD 和 AC 的中點連線，則 EF ＝？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": "assets/math/115_q15.png"
+  },
+  {
+    "id": "115-3-01",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 1,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "根據我國現行《特殊教育法》，身心障礙學生共分為幾類？",
+    "options": [
+      "10 類",
+      "12 類",
+      "13 類",
+      "16 類"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-02",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 2,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "將一名學生的學業成就與全國常模進行比較，以了解其在群體中的相對位置。這屬於下列哪一種差異的觀測？",
+    "options": [
+      "個體內差異",
+      "個體間差異",
+      "生理性別差異",
+      "環境性差異"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-03",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 3,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "根據教育部特殊教育統計年報，哪一種障礙類別的學生人數最多？",
+    "options": [
+      "學習障礙",
+      "智能障礙",
+      "自閉症",
+      "情緒行為障礙"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-04",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 4,
+    "topic": "資賦優異教育",
+    "stem": "關於「雙重殊異」(Twice-Exceptional)學生的定義，下列敘述何者最正確？",
+    "options": [
+      "同時具有兩種以上身心障礙類別的學生",
+      "同時具有資賦優異特質與身心障礙特質的學生",
+      "在學術與藝術兩方面皆表現出眾的資優學生",
+      "智力測驗分數極高，但學業成就表現平庸的普通學生"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-05",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 5,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "關於「轉介前介入」的主要目的，下列何者最正確？",
+    "options": [
+      "縮短鑑定流程，讓學生能儘速進入特殊教育學校就讀",
+      "透過普通教育環境中的教學調整與支持，減少不必要的特殊教育轉介",
+      "為了取代正式的個別化教育計畫，提供更簡易的服務",
+      "強制將表現不佳的學生抽離普通班，以維護其他學生的學習品質"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-06",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 6,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "在學校進行分組專題研究時，由於教材內容過於抽象且缺乏視覺化的輔助工具，加上同儕不瞭解如何與其溝通，導致小宇無法參與小組討論與任務分配，使其無法履行身為「小組成員」與「學習者」的社會角色。下列何者最能描述小宇的情況？",
+    "options": [
+      "損傷 (impairment)",
+      "失能 (disability)",
+      "障礙 (handicap)",
+      "活動限制 (activity limitation)"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-07",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 7,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "Kirk 與 Gallagher 認為人類社會對於身心障礙者的態度，隨時間演進經過：(甲)漠視 (乙)摒棄 (丙)救濟 (丁)教育 四個階段。其演進順序為：",
+    "options": [
+      "(乙)(甲)(丙)(丁)",
+      "(乙)(甲)(丁)(丙)",
+      "(丙)(甲)(乙)(丁)",
+      "(甲)(乙)(丙)(丁)"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-08",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 8,
+    "topic": "學習障礙與智能障礙",
+    "stem": "有關特殊教育學生的敘述，何者正確？",
+    "options": [
+      "「資賦優異」也包含在身心障礙類別之中",
+      "「多重障礙」是指學生同時具有兩類或兩類以上之障礙，且其障礙類別不包含「發展遲緩」",
+      "「學習障礙」是指因感官障礙、智能障礙或環境因素所直接導致之學習成就低下",
+      "「發展遲緩」類別僅適用於未滿六歲之嬰幼兒"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-09",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 9,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "融合教育的核心精神，下列敘述何者最為正確？",
+    "options": [
+      "讓特殊學生在普通班級中與同儕共同學習，並透過行政與專業支持獲得適性教育",
+      "將特殊學生集中在特教學校，以獲得最專業的醫療與教育資源",
+      "要求特殊學生的學業表現與評量標準必須與普通學生完全一致",
+      "減少普通學生的學習內容與難度，以利教師能全心照顧特殊學生"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-10",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 10,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "有關「最少限制環境」的敘述，何者最為正確？",
+    "options": [
+      "所有特殊學生不論其障礙程度，皆必須全時待在普通班級",
+      "以特殊教育學校作為所有身心障礙學生的首選安置場所，以確保校園安全",
+      "完全排除教室內所有可能干擾特殊學生的環境刺激，以利學生專注學習",
+      "優先考慮普通班級，僅在提供支持服務後仍無法獲益時，才考慮限制較多的安置場所"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-11",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 11,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "關於「逆向回歸」(Reverse Mainstreaming)的定義，下列敘述何者最正確？",
+    "options": [
+      "強制將特教班學生全時安置於普通班级中學習",
+      "安排普通班學生進入特教班或特殊學校，與身心障礙學生共同參與活動",
+      "將特教生從資源班撤回，重新安置於集中式特教班的過程",
+      "要求身心障礙學生必須在學業成績追上同儕後，才能回到普通班"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-12",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 12,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "有關「無障礙設計(Barrier-Free Design)」與「通用設計(Universal Design)」的敘述，下列何者最適當？",
+    "options": [
+      "無障礙設計通常是在建築完成後，針對特定障礙者的需求進行「補救式」改裝",
+      "通用設計針對身心障礙學生的學習需求，不考慮普通學生的使用便利性",
+      "無障礙設計的受惠對象比通用設計更廣泛，包含老人、孕婦及暫時受傷者",
+      "兩者皆強調必須為特殊學生準備另一套完全不同的教學教材"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-13",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 13,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "小明因腦性麻痺致使書寫速度極慢。期末考試時，小明申請調整性評量。下列何者最為恰當？",
+    "options": [
+      "將小明的期末考改為免試，以平均分數代替",
+      "將考卷題目數量減半，但計分標準與其他同學相同",
+      "提供延長考試時間，並安排獨立考場",
+      "應試時間與普通學生相同，但來不及作答的題目以口頭方式進行補考"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-14",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 14,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "下列特殊教育安置型態，限制環境最大的是：",
+    "options": [
+      "資源班",
+      "巡迴輔導",
+      "在家教育",
+      "特殊教育實驗班"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-15",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 15,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "某校為腦性麻痺學生召開個別化教育計畫會議。物理治療師在會中示範如何正確抱持學生，並語言治療師則示範溝通圖卡的設計與運用，後續由特教老師在日常教學中執行，治療師定期追蹤指導。請問此作法最符合哪一種團隊合作模式？",
+    "options": [
+      "多專業團隊模式",
+      "專業間團隊模式",
+      "跨專業團隊模式",
+      "諮詢團隊模式"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-16",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 16,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "輔助科技依照其科技複雜程度可分為高、中、低科技。下列哪一項輔具最符合「低科技」(Low-Tech)的特徵？",
+    "options": [
+      "具備語音合成功能的溝通板",
+      "放置在課本上方便翻頁的泡棉膠或防滑墊",
+      "透過眼動追蹤控制電腦螢幕的輸入裝置",
+      "能將文字自動轉換為點字的點字顯示器"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-17",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 17,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "根據《特殊教育法》，資賦優異學生除了「一般智能」與「學術性向」外，還包含哪些類別？",
+    "options": [
+      "藝術才能、創造能力、領導才能、其他特殊才能",
+      "藝術才能、體育才能、人際智能、內省智能",
+      "語言才能、數理才能、科學才能、資訊才能",
+      "創造能力、音樂才能、舞蹈才能、戲劇才能"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-18",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 18,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "小強在數學課遇到困難的練習題時，常會大聲尖叫並拍打桌子，隨後老師為了維持教室秩序，會叫小強到教室後方「冷靜」，小強因此不用繼續寫數學題。經分析發現小強行為的功能是「逃避任務」。針對此個案，下列哪一項介入策略最符合「正向行為支持」 (PBS) 的原則？",
+    "options": [
+      "前事控制策略：在數學練習前，將任務拆解成小步驟，降低其挫折感",
+      "替代行為教導：教導小強在遇到困難時，練習舉手說「請幫幫我」或「我需要休息」",
+      "後果處理策略：當小強尖叫時，不再讓他去後方冷靜，而是堅持要求他完成最少量的練習後才休息",
+      "以上皆是，應透過組合式介入方案(BIP)同時執行"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-19",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 19,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "關於「轉銜服務」的核心目標，下列敘述何者最正確？",
+    "options": [
+      "協助學生適應新的醫療環境，以治癒其身心障礙",
+      "協助學生從目前的教育階段順利過渡到下一個階段(如升學、就業或獨立生活)",
+      "強制要求學生在畢業前必須考取至少一張勞動部核發的技術證照",
+      "縮短學生的學習年限，使其能提早進入職場分擔家庭經濟"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-20",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 20,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "各級主管機關為執行特殊教育學生鑑定、安置、就學輔導及諮詢等事宜，應成立下列哪一個法定組織？",
+    "options": [
+      "特殊教育資源中心",
+      "特殊教育學生鑑定及就學輔導會",
+      "個別化教育計畫擬定小組",
+      "專業團隊服務推動小組"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-21",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 21,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "各級學校向特殊教育支持網絡申請支持服務時，支持網絡各單位應於學校申請後多少時間內，提供所需的諮詢、輔導及服務？",
+    "options": [
+      "一個月",
+      "三星期",
+      "兩星期",
+      "一星期"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-22",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 22,
+    "topic": "學習障礙與智能障礙",
+    "stem": "關於「文化家族性智能障礙」的特徵，下列敘述何者正確？",
+    "options": [
+      "學生通常伴隨有明顯的腦部病變或生理缺陷",
+      "智力落後的程度通常屬於重度或極重度等級",
+      "此類障礙完全由環境因素造成，與遺傳因素無關",
+      "家庭成員中(如父母或兄弟姊妹)通常至少有一人以上亦為智能障礙者"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-23",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 23,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "小林校長為了幫助個子較矮的小朋友建立自信，將賽跑跑道改裝成隧道模樣，使個子高的學生必須彎腰跑步，而個子矮的學生則能順利衝刺。請問校長的做法最符合哪個理念？",
+    "options": [
+      "透過環境調整創造「成功經驗」，以扭轉學生的「預期失敗」心理",
+      "落實「最少限制環境」，讓所有學生在完全相同的物理條件下競爭",
+      "採取「功能性評量」，針對學生的障礙進行補救",
+      "實施「逆向回歸」，讓普通學生體驗障礙的參與限制"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-24",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 24,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "在聽力學上，幾分貝以上的聽力損失稱為「聾」：",
+    "options": [
+      "80",
+      "90",
+      "100",
+      "110 分貝"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-25",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 25,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "下列哪些是特殊教育專業團隊的相關專業人員？(甲)特殊教育教師 (乙)醫師 (丙)學校護理人員 (丁)社會工作師 (戊)定向行動專業人員。",
+    "options": [
+      "僅(乙) (丁) (戊)",
+      "僅(甲) (丙)",
+      "僅(乙)(丙)(丁)",
+      "(甲)(乙)(丙)(丁)(戊)均是"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-26",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 26,
+    "topic": "感官、肢體障礙與輔具",
+    "stem": "曉玫老師的班級有一位腦性麻痺的學生，手部功能、手眼協調不佳，難以自行吃飯。請問曉玫老師就教於哪一種相關專業人員最為合適？",
+    "options": [
+      "物理治療師",
+      "職能治療師",
+      "語言治療師",
+      "教學助理員"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-27",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 27,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "小華為國小三年級資賦優異學生，根據特教法規需為他訂定何種計畫？",
+    "options": [
+      "個別化家庭服務計畫",
+      "個別化教育計畫",
+      "個別輔導計畫",
+      "個別化服務計畫"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-28",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 28,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "根據《特殊教育課程教材教法及評量方式實施辦法》，特殊教育學生的評量應採下列何種方式？",
+    "options": [
+      "多元評量",
+      "動態評量",
+      "功能性評量",
+      "生態評量"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-29",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 29,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "關於「自我決策」(self-determination)的敘述，何者最為正確？",
+    "options": [
+      "透過環境調整以「減少選擇情境」，由教育者代為規劃目標以降低學生的挫折感",
+      "個體了解並認識自己的長處與限制，進而為自身相關事物做決定並願意為其負責",
+      "重視決定結果的「絕對正確性」，避免學生陷入預期失敗的循環",
+      "個體在不受外在環境限制或他人建議的前提下，展現出的主觀意志與行動"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-30",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 30,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "關於智能障礙的鑑定基準，下列敘述何者最為精確？",
+    "options": [
+      "只要團體式智力測驗結果未達平均數負二個標準差，且學科學習有顯著困難者即可",
+      "滿足「心智功能明顯低下」以及「生活自理、語言溝通、社會人際等任一向度有顯著困難」兩條件即可",
+      "心智功能方面，必須明顯低下或個別智力測驗結果未達平均數負二個標準差",
+      "鑑定時僅需考量心智功能，適應行為之表現僅作為安置後的教學參考，不列入鑑定基準"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-31",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 31,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "林老師欲透過工作分析法教導智能障礙學生小強「倒開水」。下列哪一項做法「違反」工作分析法之原則？",
+    "options": [
+      "將「倒開水」的基本歷程依自然規則分化為數個小步驟，如：伸出手、握住把手、提起水壺等",
+      "考慮到小強的障礙程度較重，林老師應將步驟分化得比輕度障礙者更為細膩、細小",
+      "為了確保學生能習得細節，應盡可能將此單一技能細分為 15 至 20 個步驟以增強連結",
+      "在教學過程中常詢問「你怎麼辦？」來引導學生思考，以增進其自我決策的能力"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-32",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 32,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "兒童能接收清楚的視覺訊息，但大腦皮質的視覺區或視覺通路受到干擾，導致無法處理與解釋所接收到的訊息，呈現出有「看」沒有「到」的現象。此種視覺損傷稱為：",
+    "options": [
+      "視覺皮質盲",
+      "低視力",
+      "視神經萎縮",
+      "全盲"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-33",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 33,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "關於視覺損傷者常見的「固著行為」，何者正確？",
+    "options": [
+      "這種行為是視覺損傷者特有的現象，非視障者絕不會出現",
+      "常見的動作包括搖擺身體、按壓眼睛或奇怪的手部運動等",
+      "只有重度視覺損傷者才會出現固著行為，輕度者則無此現象",
+      "固著行為是學生為了引起老師注意而刻意表現出的社交技巧"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-34",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 34,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "自閉症係因何種功能的異常，而顯現出溝通、社會互動及行為興趣上的嚴重問題？",
+    "options": [
+      "神經心理功能",
+      "認知執行功能",
+      "肢體運動功能",
+      "感官知覺功能"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-35",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 35,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "下列敘述最符合自閉症者心智理論低落的表現？",
+    "options": [
+      "在朝會時對校長說：「你講太久了！」",
+      "經常像錄音機一樣重複對方剛說過的話",
+      "無法透過手勢或眼神與他人共享焦點",
+      "說話時語調平淡且過高，缺乏一般的抑揚頓挫"
+    ],
+    "ans": "A",
+    "validAnswers": [
+      "A"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-36",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 36,
+    "topic": "資賦優異教育",
+    "stem": "關於資賦優異學生的「非同步發展」現象，何者最為精確？",
+    "options": [
+      "學生的生理年齡與心理年齡的發展不一致",
+      "學生的認知能力遠超越其社會及情緒的發展",
+      "學生在語文、數學、藝術等不同學術領域間的表現落差極大",
+      "學業成就與內在潛能之間產生顯著差異"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-37",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 37,
+    "topic": "特教課程、教學與行為介入",
+    "stem": "根據特殊教育課程實施規範，有哪些課程調整的方向？(甲)學習內容(乙)學習歷程(丙)學習環境(丁)學習評量(戊)學習節數/學分數。",
+    "options": [
+      "僅甲丁",
+      "僅甲乙丁",
+      "僅甲乙丙丁",
+      "甲乙丙丁戊都是"
+    ],
+    "ans": "D",
+    "validAnswers": [
+      "D"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-38",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 38,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "根據《身心障礙學生考試服務辦法》，下列哪一項屬於「試場服務」的範疇？",
+    "options": [
+      "提供放大試卷或點字試卷",
+      "提供電腦輸入法作答或電腦打字代謄",
+      "調整考試時間，包括提早入場或延長作答時間",
+      "提供擴視機、放大鏡或點字機等硬體設備"
+    ],
+    "ans": "C",
+    "validAnswers": [
+      "C"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-39",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 39,
+    "topic": "特教法規、鑑定與安置",
+    "stem": "林老師利用「標準化提示流程」引導、記錄學生在獲得提示後的反應與思路過程。此做法最符合哪一個評量概念？",
+    "options": [
+      "常模參照評量",
+      "動態評量",
+      "生態評量",
+      "多元評量"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  },
+  {
+    "id": "115-3-40",
+    "year": 115,
+    "volume": 3,
+    "subject": "特殊教育導論",
+    "num": 40,
+    "topic": "自閉症與ADHD/情障",
+    "stem": "陳老師每次在呈現新教材時，都會佐以視覺性媒體、發講義或將關鍵字寫在黑板上，以幫助特定學生對於新教材的學習。這位特定學生最可能具有何種障礙？",
+    "options": [
+      "身體病弱",
+      "聽覺障礙",
+      "情緒行為障礙",
+      "視覺障礙"
+    ],
+    "ans": "B",
+    "validAnswers": [
+      "B"
+    ],
+    "isBonus": false,
+    "errata": null,
+    "passage": null,
+    "image": null
+  }
+]
