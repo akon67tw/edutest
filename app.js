@@ -1,6 +1,8 @@
 (() => {
   const QUESTIONS = window.NUTN_QUESTIONS || [];
   const LESSONS = window.NUTN_LESSONS || [];
+  const MICRO_DAYS = window.NUTN_MICRO_DAYS || [];
+  const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
   const OPT_KEYS = ["A", "B", "C", "D"];
 
   const STORAGE_KEYS = {
@@ -9,6 +11,8 @@
     history: "nutn_edutest_history_v1",
     doneSteps: "nutn_edutest_elem_done_v1",
     activeStep: "nutn_edutest_active_step_v1",
+    doneMicroDays: "nutn_edutest_micro_done_v1",
+    activeMicroDay: "nutn_edutest_micro_day_v1",
   };
 
   function loadJson(key, fallback) {
@@ -31,6 +35,8 @@
   let historyList = loadJson(STORAGE_KEYS.history, []);
   let doneSteps = new Set(loadJson(STORAGE_KEYS.doneSteps, []));
   let activeStepId = loadJson(STORAGE_KEYS.activeStep, LESSONS[0] ? LESSONS[0].id : "step1");
+  let doneMicroDays = new Set(loadJson(STORAGE_KEYS.doneMicroDays, []));
+  let activeMicroDay = Number(loadJson(STORAGE_KEYS.activeMicroDay, 1)) || 1;
   let blurMode = false;
   let flippedCards = new Set();
 
@@ -590,14 +596,320 @@
   }
 
   // =========================================================
+  // TAB 1: 30-DAY MICRO-LEARNING STUDIO
+  // =========================================================
+  function getQuestionsByIds(ids) {
+    return (ids || []).map((id) => QUESTION_MAP.get(id)).filter(Boolean);
+  }
+
+  function toggleMicroDayDone(dayNum) {
+    if (doneMicroDays.has(dayNum)) doneMicroDays.delete(dayNum);
+    else doneMicroDays.add(dayNum);
+    saveJson(STORAGE_KEYS.doneMicroDays, Array.from(doneMicroDays));
+  }
+
+  function renderMicroStudio() {
+    const container = $("#micro-studio-container");
+    if (!container || !MICRO_DAYS.length) return;
+
+    const current = MICRO_DAYS.find((d) => d.day === activeMicroDay) || MICRO_DAYS[0];
+    activeMicroDay = current.day;
+    saveJson(STORAGE_KEYS.activeMicroDay, activeMicroDay);
+
+    const doneCount = doneMicroDays.size;
+    const totalDays = MICRO_DAYS.length;
+    const pct = Math.round((doneCount / totalDays) * 100);
+    const isDone = doneMicroDays.has(current.day);
+
+    const nextUndone = MICRO_DAYS.find((d) => !doneMicroDays.has(d.day));
+
+    const dayButtonsHtml = MICRO_DAYS.map((d) => {
+      const cls = [
+        "micro-day-btn",
+        d.day === current.day ? "active" : "",
+        doneMicroDays.has(d.day) ? "done" : "",
+        d.type !== "lesson" ? "special" : "",
+      ]
+        .filter(Boolean)
+        .join(" ");
+      const shortTag =
+        d.type === "review"
+          ? "複習"
+          : d.type === "mock"
+          ? `模考${d.year}`
+          : d.subject === "教育理念與實務"
+          ? "教育"
+          : d.subject === "國語文"
+          ? "國文"
+          : "數學";
+      return `
+        <button type="button" class="${cls}" data-micro-day="${d.day}" title="Day ${d.day}：${esc(d.title)}">
+          <strong>${doneMicroDays.has(d.day) ? "✓" : "D" + d.day}</strong>
+          <small>${esc(shortTag)}</small>
+        </button>
+      `;
+    }).join("");
+
+    let bodyHtml = "";
+    if (current.type === "lesson") {
+      bodyHtml = `
+        <div class="micro-section-box">
+          <h3>一、3 分鐘白話微講義（一次只啃這 5 條）</h3>
+          <ul class="micro-bullets ${blurMode ? "blur-active" : ""}">
+            ${current.bullets.map((b) => `<li>${b}</li>`).join("")}
+          </ul>
+        </div>
+
+        <div class="micro-feynman">
+          <strong>二、一句話費曼檢核（試著蓋住上面回答）</strong>
+          <div>${esc(current.feynman)}</div>
+        </div>
+
+        <div>
+          <h3 style="font-size:15.5px; margin:0 0 10px; color:var(--primary);">三、立刻小驗收（即時顯示答案＋白話詳解）</h3>
+          <div class="micro-quiz-actions">
+            <button type="button" class="micro-quiz-btn minimal" id="btn-micro-min">
+              <strong>🟢 極累 2 分鐘保底（${current.minimalIds.length} 題）</strong>
+              <span>沒電也算打卡！只練最關鍵 2 題</span>
+            </button>
+            <button type="button" class="micro-quiz-btn primary" id="btn-micro-core">
+              <strong>⭐ 今日核心必做（${current.coreIds.length} 題）</strong>
+              <span>15 分鐘標準版，附完整白話詳解</span>
+            </button>
+            <button type="button" class="micro-quiz-btn" id="btn-micro-all">
+              <strong>📚 本段全部真題（${current.allIds.length} 題）</strong>
+              <span>含延伸加練，一次刷完此主題全部考題</span>
+            </button>
+          </div>
+        </div>
+      `;
+    } else if (current.type === "review") {
+      bodyHtml = `
+        <div class="micro-section-box">
+          <h3>本週間隔複習重點（今天不學新知識！）</h3>
+          <p style="margin:0 0 10px; font-size:14.5px; line-height:1.65;">${esc(current.summary)}</p>
+          <ul class="micro-bullets">
+            ${current.tips.map((t) => `<li>${esc(t)}</li>`).join("")}
+          </ul>
+        </div>
+        <div class="micro-quiz-actions">
+          <button type="button" class="micro-quiz-btn primary" id="btn-micro-wrong">
+            <strong>🔁 重練目前錯題本（${wrongIds.size} 題）</strong>
+            <span>把答錯過的題目直接消滅</span>
+          </button>
+          <button type="button" class="micro-quiz-btn minimal" id="btn-micro-step-cards">
+            <strong>🃏 前往本週系統教材與翻卡</strong>
+            <span>快速刷過主動回憶翻卡</span>
+          </button>
+          <button type="button" class="micro-quiz-btn" id="btn-micro-bookmarks">
+            <strong>★ 複習個人收藏題（${bookmarkIds.size} 題）</strong>
+            <span>專攻星號標記的易忘考點</span>
+          </button>
+        </div>
+      `;
+    } else if (current.type === "mock") {
+      bodyHtml = `
+        <div class="micro-section-box">
+          <h3>全真模擬驗收指南（${current.year} 學年度）</h3>
+          <p style="margin:0 0 10px; font-size:14.5px; line-height:1.65;">${esc(current.summary)}</p>
+          <ul class="micro-bullets">
+            ${current.tips.map((t) => `<li>${esc(t)}</li>`).join("")}
+          </ul>
+        </div>
+        <div class="micro-quiz-actions">
+          <button type="button" class="micro-quiz-btn primary" id="btn-micro-mock-all">
+            <strong>🎯 全套合考 50 題（100 分）</strong>
+            <span>第 1 卷＋第 2 卷完整模擬</span>
+          </button>
+          <button type="button" class="micro-quiz-btn minimal" id="btn-micro-mock-v1">
+            <strong>分段先考第 1 卷（35 題 · 70 分）</strong>
+            <span>教育理念與實務＋國語文</span>
+          </button>
+          <button type="button" class="micro-quiz-btn" id="btn-micro-mock-v2">
+            <strong>分段先考第 2 卷（15 題 · 30 分）</strong>
+            <span>國小教程數學（含原卷圖題）</span>
+          </button>
+        </div>
+      `;
+    }
+
+    container.innerHTML = `
+      <div class="micro-shell">
+        <div class="micro-top-card">
+          <div class="micro-top-head">
+            <div>
+              <h2>30 天無痛微嚼學習（每天只要 15 分鐘）</h2>
+              <p class="micro-top-sub">把全部 250 題與必考知識拆成 24 個小段落＋4 天複習＋2 回模考，沒時間也能用「2 分鐘保底」打卡不斷鏈。</p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="tool-pill ${blurMode ? "active" : ""}" id="btn-micro-blur">
+                主動回憶遮罩：<strong>${blurMode ? "開啟" : "關閉"}</strong>
+              </button>
+              ${nextUndone && nextUndone.day !== current.day ? `<button type="button" class="btn btn-ghost btn-xs" id="btn-micro-next-undone">跳到下一個未完成（Day ${nextUndone.day}）</button>` : ""}
+            </div>
+          </div>
+
+          <div class="micro-progress-row">
+            <span class="progress-badge">打卡進度 <strong>${doneCount} / ${totalDays} 天</strong>（${pct}%）</span>
+            <div class="micro-progress-track">
+              <div class="progress-fill" style="width:${pct}%"></div>
+            </div>
+            <span style="font-size:12.5px; color:var(--ink-muted);">已收錄 250 題全詳解 · 52 張翻卡</span>
+          </div>
+
+          <div class="micro-day-grid">${dayButtonsHtml}</div>
+        </div>
+
+        <article class="micro-card">
+          <div class="micro-card-head">
+            <div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+                <span class="q-id-badge">Day ${current.day} / 30</span>
+                <span class="tag tag-teal">${esc(current.week)}</span>
+                <span class="tag tag-amber">${esc(current.subject)}</span>
+                ${isDone ? `<span class="tag" style="background:#dcfce7; color:#166534;">✓ 已完成打卡</span>` : ""}
+              </div>
+              <h2 class="micro-card-title">${esc(current.title)}</h2>
+              ${current.sources ? `<p class="micro-source-note">對應範圍：${esc(current.sources)}</p>` : ""}
+            </div>
+            <button type="button" class="btn ${isDone ? "btn-ghost" : "btn-primary"} btn-sm" id="btn-micro-toggle-done">
+              ${isDone ? "✓ 已打卡（點此取消）" : "✓ 標記 Day " + current.day + " 完成"}
+            </button>
+          </div>
+
+          ${bodyHtml}
+
+          <div class="micro-footer-bar">
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-micro-prev" ${current.day <= 1 ? "disabled" : ""}>← Day ${Math.max(1, current.day - 1)}</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-micro-to-learn">查看完整系統教材與 52 張翻卡 →</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-micro-next" ${current.day >= totalDays ? "disabled" : ""}>Day ${Math.min(totalDays, current.day + 1)} →</button>
+          </div>
+        </article>
+      </div>
+    `;
+
+    $$("[data-micro-day]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeMicroDay = Number(btn.dataset.microDay);
+        renderMicroStudio();
+      });
+    });
+
+    $("#btn-micro-blur").addEventListener("click", () => {
+      blurMode = !blurMode;
+      const learnBlurBtn = $("#btn-toggle-blur");
+      if (learnBlurBtn) {
+        learnBlurBtn.classList.toggle("active", blurMode);
+        $("#blur-state-label").textContent = blurMode ? "開啟（點擊遮罩看答案）" : "關閉";
+      }
+      renderMicroStudio();
+    });
+
+    $$("#micro-studio-container .blur-active strong").forEach((el) => {
+      el.addEventListener("click", () => el.classList.toggle("revealed"));
+    });
+
+    const nextUndoneBtn = $("#btn-micro-next-undone");
+    if (nextUndoneBtn && nextUndone) {
+      nextUndoneBtn.addEventListener("click", () => {
+        activeMicroDay = nextUndone.day;
+        renderMicroStudio();
+      });
+    }
+
+    $("#btn-micro-toggle-done").addEventListener("click", () => {
+      const wasDone = doneMicroDays.has(current.day);
+      toggleMicroDayDone(current.day);
+      if (!wasDone && current.day < totalDays) {
+        activeMicroDay = current.day + 1;
+      }
+      renderMicroStudio();
+    });
+
+    $("#btn-micro-prev").addEventListener("click", () => {
+      if (current.day > 1) {
+        activeMicroDay = current.day - 1;
+        renderMicroStudio();
+      }
+    });
+
+    $("#btn-micro-next").addEventListener("click", () => {
+      if (current.day < totalDays) {
+        activeMicroDay = current.day + 1;
+        renderMicroStudio();
+      }
+    });
+
+    $("#btn-micro-to-learn").addEventListener("click", () => switchTab("learn"));
+
+    if (current.type === "lesson") {
+      $("#btn-micro-min").addEventListener("click", () => {
+        startQuiz({
+          title: `Day ${current.day} 極累保底（${current.minimalIds.length} 題）`,
+          mode: "custom",
+          questions: getQuestionsByIds(current.minimalIds),
+          instant: true,
+        });
+      });
+      $("#btn-micro-core").addEventListener("click", () => {
+        startQuiz({
+          title: `Day ${current.day} 核心必做：${current.title}`,
+          mode: "custom",
+          questions: getQuestionsByIds(current.coreIds),
+          instant: true,
+        });
+      });
+      $("#btn-micro-all").addEventListener("click", () => {
+        startQuiz({
+          title: `Day ${current.day} 完整特訓（${current.allIds.length} 題）`,
+          mode: "custom",
+          questions: getQuestionsByIds(current.allIds),
+          instant: true,
+        });
+      });
+    } else if (current.type === "review") {
+      $("#btn-micro-wrong").addEventListener("click", () => {
+        const qs = shuffle(QUESTIONS.filter((q) => wrongIds.has(q.id)));
+        if (!qs.length) return alert("目前錯題本是空的，表現很棒！");
+        startQuiz({ title: `Day ${current.day} 錯題複習`, mode: "custom", questions: qs, instant: true });
+      });
+      $("#btn-micro-step-cards").addEventListener("click", () => {
+        activeStepId = current.stepId || "step1";
+        switchTab("learn");
+      });
+      $("#btn-micro-bookmarks").addEventListener("click", () => {
+        const qs = shuffle(QUESTIONS.filter((q) => bookmarkIds.has(q.id)));
+        if (!qs.length) return alert("目前沒有收藏題目，刷題時可點右上角 ☆ 收藏易錯題！");
+        startQuiz({ title: `Day ${current.day} 收藏題複習`, mode: "custom", questions: qs, instant: true });
+      });
+    } else if (current.type === "mock") {
+      const yr = current.year;
+      $("#btn-micro-mock-all").addEventListener("click", () => {
+        const qs = QUESTIONS.filter((q) => q.year === yr).sort((a, b) => a.volume - b.volume || a.num - b.num);
+        startQuiz({ title: `${yr} 學年度 國小教程全套合考（50 題）`, mode: "mock", questions: qs, instant: false });
+      });
+      $("#btn-micro-mock-v1").addEventListener("click", () => {
+        const qs = QUESTIONS.filter((q) => q.year === yr && q.volume === 1).sort((a, b) => a.num - b.num);
+        startQuiz({ title: `${yr} 學年度 第 1 卷模擬考（35 題）`, mode: "mock", questions: qs, instant: false });
+      });
+      $("#btn-micro-mock-v2").addEventListener("click", () => {
+        const qs = QUESTIONS.filter((q) => q.year === yr && q.volume === 2).sort((a, b) => a.num - b.num);
+        startQuiz({ title: `${yr} 學年度 第 2 卷數學模擬考（15 題）`, mode: "mock", questions: qs, instant: false });
+      });
+    }
+  }
+
+  // =========================================================
   // NAVIGATION
   // =========================================================
   function switchTab(tabName) {
     $$(".nav-tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === tabName));
     $$(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `tab-${tabName}`));
+    if (tabName === "micro") renderMicroStudio();
     if (tabName === "learn") renderStudyStudio();
     if (tabName === "bank") renderBankSection();
     if (tabName === "pdfs") renderPdfLibrary();
+    window.scrollTo({ top: 0, behavior: "instant" });
   }
 
   // =========================================================
@@ -713,6 +1025,11 @@
       }
     }
 
+    const explanationHtml =
+      reveal && q.explanation
+        ? `<div class="explanation-box"><div class="explanation-title">白話詳解與知識點</div><div class="explanation-body">${esc(q.explanation)}</div></div>`
+        : "";
+
     $("#active-question-card").innerHTML = `
       <div class="q-meta-row">
         <div class="q-tags">
@@ -729,6 +1046,7 @@
       ${imageHtml}
       <div class="options-list">${optionsHtml}</div>
       ${feedbackHtml}
+      ${explanationHtml}
     `;
 
     $("#btn-star-active").addEventListener("click", () => {
@@ -872,6 +1190,7 @@
                   })
                   .join("")}
               </div>
+              ${q.explanation ? `<div class="explanation-box"><div class="explanation-title">白話詳解與知識點</div><div class="explanation-body">${esc(q.explanation)}</div></div>` : ""}
             </div>
           `)
           .join("")
@@ -1077,6 +1396,7 @@
             })
             .join("")}
         </div>
+        ${showAns && q.explanation ? `<div class="explanation-box"><div class="explanation-title">白話詳解與知識點</div><div class="explanation-body">${esc(q.explanation)}</div></div>` : ""}
       </div>
     `;
   }
@@ -1105,6 +1425,7 @@
     renderPomodoro();
     syncTopicDropdown("#custom-subject", "#custom-topic");
     syncTopicDropdown("#bank-subject", "#bank-topic");
+    renderMicroStudio();
     renderStudyStudio();
 
     $$(".nav-tab").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));

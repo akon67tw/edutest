@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='36' font-family='sans-serif' font-weight='700'%3E%E5%8D%97%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -21,19 +22,25 @@
         </div>
       </div>
       <nav class="main-nav" aria-label="主要功能導覽">
-        <button type="button" class="nav-tab active" data-tab="learn" id="tab-btn-learn">1. 步驟研讀教材</button>
-        <button type="button" class="nav-tab" data-tab="quiz" id="tab-btn-quiz">2. 線上測驗</button>
+        <button type="button" class="nav-tab active" data-tab="micro" id="tab-btn-micro">1. 30天微學習</button>
+        <button type="button" class="nav-tab" data-tab="learn" id="tab-btn-learn">2. 系統教材</button>
+        <button type="button" class="nav-tab" data-tab="quiz" id="tab-btn-quiz">3. 線上測驗</button>
         <button type="button" class="nav-tab" data-tab="bank" id="tab-btn-bank">
-          3. 題庫與錯題 <span class="badge-count" id="nav-review-count">0</span>
+          4. 題庫與錯題 <span class="badge-count" id="nav-review-count">0</span>
         </button>
-        <button type="button" class="nav-tab" data-tab="pdfs" id="tab-btn-pdfs">4. 原始 PDF 試卷</button>
+        <button type="button" class="nav-tab" data-tab="pdfs" id="tab-btn-pdfs">5. 原始 PDF</button>
       </nav>
     </div>
   </header>
 
   <main class="container main-content">
-    <!-- TAB 1: DETAILED STEP-BY-STEP STUDY STUDIO -->
-    <section id="tab-learn" class="tab-panel active">
+    <!-- TAB 1: 30-DAY MICRO-LEARNING STUDIO -->
+    <section id="tab-micro" class="tab-panel active">
+      <div id="micro-studio-container"></div>
+    </section>
+
+    <!-- TAB 2: DETAILED STEP-BY-STEP STUDY STUDIO -->
+    <section id="tab-learn" class="tab-panel">
       <div class="learn-control-bar">
         <div class="learn-control-top">
           <div class="learn-progress-inline">
@@ -262,7 +269,7 @@
           </select>
           <label class="checkbox-label">
             <input type="checkbox" id="bank-show-answers" checked />
-            顯示官方答案
+            顯示官方答案與詳解
           </label>
         </div>
         <div class="bank-summary" id="bank-summary"></div>
@@ -283,8 +290,9 @@
     </div>
   </footer>
 
-  <script src="data/questions.js?v=3"></script>
-  <script src="lessons.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <script src="data/questions.js?v=4"></script>
+  <script src="lessons.js?v=4"></script>
+  <script src="micro-lessons.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
