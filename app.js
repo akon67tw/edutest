@@ -3,8 +3,16 @@
   const LESSONS = window.NUTN_LESSONS || [];
   const MICRO_TRACKS = window.NUTN_MICRO_TRACKS || [];
   const MATH_WORKBOOK = window.NUTN_MATH_WORKBOOK || [];
+  const MATH_FIGURES = window.NUTN_MATH_FIGURES || {};
   const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
   const OPT_KEYS = ["A", "B", "C", "D"];
+
+  function renderMathFigureHtml(q, compact = false) {
+    const fig = MATH_FIGURES[q.id];
+    if (!fig) return "";
+    const html = typeof fig === "string" ? fig : fig.html;
+    return `<div class="math-figure-wrap math-figure-vector${compact ? " math-figure-compact" : ""}">${html}</div>`;
+  }
 
   const STORAGE_KEYS = {
     wrong: "nutn_edutest_wrong_v1",
@@ -1757,12 +1765,7 @@
       ? `<span class="tag tag-errata">官方釋疑：${esc(q.ans)} 皆可</span>`
       : "";
 
-    const imageHtml = q.image
-      ? `<div class="math-figure-wrap">
-           <img src="${esc(q.image)}" alt="${esc(q.year)}學年度數學第${q.num}題原卷圖形" loading="lazy" />
-           <div class="math-figure-caption">官方原卷題目與圖形（第 ${q.num} 題）</div>
-         </div>`
-      : "";
+    const imageHtml = renderMathFigureHtml(q, false);
 
     const optionsHtml = q.options
       .map((optText, idx) => {
@@ -1956,7 +1959,7 @@
                 <span class="tag tag-amber">您的作答：${chosen ? esc(chosen) : "未作答"} ｜ 正解：${esc(q.ans)}</span>
               </div>
               <div class="q-stem">${esc(q.stem)}</div>
-              ${q.image ? `<div class="math-figure-wrap"><img src="${esc(q.image)}" alt="題圖" /></div>` : ""}
+              ${renderMathFigureHtml(q, false)}
               <div class="bank-opts">
                 ${q.options
                   .map((o, i) => {
@@ -2075,24 +2078,60 @@
         ),
       ].join("");
 
+      function renderWorkbookItemHtml(q, g, idx, showAns) {
+        const isStarred = bookmarkIds.has(q.id);
+        const maxOptLen = Math.max(...q.options.map((o) => String(o).length));
+        const colsClass =
+          maxOptLen <= 12 ? "wb-opts-4col" : maxOptLen <= 28 ? "wb-opts-2col" : "wb-opts-1col";
+        const errataTag = q.errata
+          ? `<span class="tag tag-errata">${esc(q.errata)}</span>`
+          : q.isBonus
+          ? `<span class="tag tag-errata">送分</span>`
+          : q.validAnswers.length > 1
+          ? `<span class="tag tag-errata">正解：${esc(q.ans)}</span>`
+          : "";
+
+        return `
+          <div class="wb-item" data-qid="${q.id}">
+            <div class="wb-item-head">
+              <div class="wb-item-tags">
+                <span class="wb-num">${idx + 1}.</span>
+                <span class="wb-qid">${q.year}-${q.volume}-${String(q.num).padStart(2, "0")}</span>
+                <span class="wb-topic">${esc(q.topic)}</span>
+                ${errataTag}
+                ${showAns ? `<span class="wb-ans-pill">答：${esc(q.ans)}</span>` : ""}
+              </div>
+              <button type="button" class="star-btn no-print ${isStarred ? "starred" : ""}" data-star-id="${q.id}">
+                ${isStarred ? "★ 已收藏" : "☆ 收藏"}
+              </button>
+            </div>
+            <div class="wb-stem">${esc(q.stem)}</div>
+            ${renderMathFigureHtml(q, true)}
+            <div class="wb-opts ${colsClass}">
+              ${q.options
+                .map((o, i) => {
+                  const k = OPT_KEYS[i];
+                  const isAns = showAns && (q.isBonus || q.validAnswers.includes(k));
+                  return `<div class="wb-opt ${isAns ? "is-answer" : ""}">(${k}) ${esc(o)}</div>`;
+                })
+                .join("")}
+            </div>
+            ${showAns && q.explanation ? `<div class="wb-exp"><strong>解析：</strong>${esc(q.explanation)}</div>` : ""}
+          </div>
+        `;
+      }
+
       const groupsHtml = visibleGroups
         .map((g) => {
           const qs = getQuestionsByIds(g.questionIds);
           const cardsHtml = qs
-            .map((q, idx) =>
-              renderQuestionCardReadonly(
-                q,
-                mathWbShowAns,
-                null,
-                `<span class="wb-num-badge">${esc(g.code)} · 第 ${idx + 1} 題</span>`
-              )
-            )
+            .map((q, idx) => renderWorkbookItemHtml(q, g, idx, mathWbShowAns))
             .join("");
           return `
             <section class="wb-group-section" id="wb-group-${esc(g.id)}">
               <div class="wb-group-header">
                 <div class="wb-group-meta">
-                  <div class="q-tags" style="margin-bottom:6px;">
+                  <div class="q-tags" style="margin-bottom:4px;">
                     <span class="q-id-badge">${esc(g.code)}</span>
                     <span class="tag tag-teal">${esc(g.moduleName)}</span>
                     <span class="tag tag-amber">集中練習 ${qs.length} 題</span>
@@ -2114,7 +2153,24 @@
             </section>
           `;
         })
-        .join(`<hr class="handout-divider" />`);
+        .join("");
+
+      const answerKeyHtml = !mathWbShowAns
+        ? `<section class="wb-answer-key">
+            <h4>✅ 數學題本簡答速查表（空白自測後對答案用）</h4>
+            <div class="wb-answer-key-grid">
+              ${visibleGroups
+                .map((g) => {
+                  const qs = getQuestionsByIds(g.questionIds);
+                  const row = qs
+                    .map((q, idx) => `${idx + 1}.${q.isBonus ? "送分" : esc(q.ans)}`)
+                    .join("　");
+                  return `<div class="wb-ak-group"><strong>${esc(g.code)}：</strong>${row}</div>`;
+                })
+                .join("")}
+            </div>
+          </section>`
+        : "";
 
       listEl.innerHTML = `
         <div class="wb-control-card no-print">
@@ -2135,22 +2191,23 @@
           <div class="wb-bottom-bar">
             <label class="checkbox-label">
               <input type="checkbox" id="wb-show-answers" ${mathWbShowAns ? "checked" : ""} />
-              顯示答案與破題詳解（取消勾選＝空白自我測驗題本）
+              顯示答案與破題詳解（取消勾選＝精簡空白練習卷＋末頁簡答速查）
             </label>
-            <span class="bank-summary">目前顯示：<strong>${visibleGroups.length}</strong> 個題型、共 <strong>${visibleCount} / 150</strong> 題（含原卷幾何圖形與白話步驟解析）</span>
+            <span class="bank-summary">目前顯示：<strong>${visibleGroups.length}</strong> 個題型、共 <strong>${visibleCount} / 150</strong> 題（純文字已校對重排，54 張幾何與統計圖表以向量重繪）</span>
           </div>
         </div>
 
         <header class="print-handout-header wb-print-only-header">
           <div class="print-handout-badges">
-            <span class="tag tag-teal">國小教程數學題型分類題本（A4 列印）</span>
+            <span class="tag tag-teal">國小教程數學題型分類題本（A4 精簡版）</span>
             <span class="tag tag-muted">106–115 學年度 · 共 ${visibleGroups.length} 題型 · ${visibleCount} 題</span>
           </div>
           <h2>國立臺南大學國小教程數學 — 歷屆同概念集中學習題本</h2>
-          <p class="print-handout-sub">將相同數學概念與考法集中編排，每題型附「破題關鍵公式」與歷屆真題；可切換顯示／隱藏解答作為自測卷或詳解本。</p>
+          <p class="print-handout-sub">將相同數學概念與考法集中編排，每題型附「破題關鍵公式」與歷屆真題；54 張必看圖表採高解析向量重繪。</p>
         </header>
 
         ${groupsHtml}
+        ${answerKeyHtml}
       `;
 
       $$("[data-wb-mod]").forEach((btn) => {
@@ -2341,7 +2398,7 @@
           </div>
         </div>
         <div class="q-stem" style="font-size:15.5px; margin-bottom:10px;">${esc(q.stem)}</div>
-        ${q.image ? `<div class="math-figure-wrap"><img src="${esc(q.image)}" alt="${esc(q.id)}" loading="lazy" /></div>` : ""}
+        ${renderMathFigureHtml(q, false)}
         <div class="bank-opts">
           ${q.options
             .map((o, i) => {

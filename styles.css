@@ -553,12 +553,85 @@ select:focus, input[type="search"]:focus {
 }
 
 .math-figure-wrap {
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   border: 1px solid var(--border);
   border-radius: 8px;
   overflow: hidden;
   background: #fafafa;
   padding: 8px;
+}
+
+.math-figure-vector {
+  background: #ffffff;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.math-figure-compact {
+  margin: 6px 0 8px;
+  padding: 6px 8px;
+  border-color: #e2e8f0;
+}
+
+.math-svg {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 220px;
+  height: auto;
+}
+
+.math-figure-compact .math-svg {
+  max-height: 155px;
+}
+
+.math-inline-table {
+  width: auto;
+  max-width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  background: #ffffff;
+}
+
+.math-inline-table th,
+.math-inline-table td {
+  border: 1px solid #cbd5e1;
+  padding: 5px 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.math-inline-table th {
+  background: #f1f5f9;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.math-table-compact th,
+.math-table-compact td {
+  padding: 3px 8px;
+  font-size: 12.5px;
+}
+
+.math-callout-fig {
+  width: 100%;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 3px solid var(--teal);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.math-callout-fig-title {
+  font-weight: 700;
+  color: var(--teal-dark);
+  margin-bottom: 4px;
 }
 
 .math-figure-wrap img {
@@ -2549,8 +2622,34 @@ select:focus, input[type="search"]:focus {
     max-width: 100% !important;
   }
 
+  .math-figure-wrap {
+    margin: 4px 0 6px !important;
+    padding: 4px 6px !important;
+    border-color: #d1d5db !important;
+    background: #ffffff !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .math-svg {
+    max-height: 125px !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+
+  .math-inline-table th,
+  .math-inline-table td {
+    padding: 2px 6px !important;
+    font-size: 8.8pt !important;
+  }
+
+  .math-callout-fig {
+    padding: 4px 8px !important;
+    font-size: 8.8pt !important;
+  }
+
   .math-figure-wrap img {
-    max-width: 460px !important;
+    max-width: 420px !important;
   }
 
   .chapter-hero,
@@ -2624,14 +2723,115 @@ select:focus, input[type="search"]:focus {
 
   .wb-print-only-header {
     display: block !important;
-    margin-bottom: 14px;
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom: 1.5px solid #0f766e;
+  }
+
+  .wb-print-only-header h2 {
+    font-size: 13pt !important;
+    margin: 2px 0 !important;
+  }
+
+  .wb-print-only-header .print-handout-sub {
+    font-size: 8.8pt !important;
+    margin: 0 !important;
   }
 
   .wb-group-section {
     box-shadow: none !important;
-    border-color: #d1d5db !important;
+    border: none !important;
+    border-top: 1.5px solid #334155 !important;
+    border-radius: 0 !important;
     background: #ffffff !important;
-    margin-bottom: 14px;
+    padding: 8px 0 4px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .wb-group-header {
+    margin-bottom: 5px !important;
+  }
+
+  .wb-group-meta h3 {
+    font-size: 11pt !important;
+    margin: 2px 0 !important;
+  }
+
+  .wb-group-sub {
+    font-size: 8.5pt !important;
+  }
+
+  .wb-formula-box {
+    padding: 5px 8px !important;
+    margin-bottom: 7px !important;
+    font-size: 8.8pt !important;
+    line-height: 1.4 !important;
+    border-radius: 4px !important;
+  }
+
+  .wb-questions-stack {
+    gap: 0 !important;
+  }
+
+  .wb-item {
+    border: none !important;
+    border-bottom: 1px dashed #cbd5e1 !important;
+    border-radius: 0 !important;
+    padding: 6px 2px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .wb-item:last-child {
+    border-bottom: none !important;
+  }
+
+  .wb-item-head {
+    margin-bottom: 3px !important;
+    font-size: 8.5pt !important;
+  }
+
+  .wb-stem {
+    font-size: 9.8pt !important;
+    line-height: 1.45 !important;
+    margin-bottom: 4px !important;
+  }
+
+  .wb-opts {
+    gap: 3px 12px !important;
+    font-size: 9.3pt !important;
+  }
+
+  .wb-opt {
+    padding: 1px 4px !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  .wb-opt.is-answer {
+    font-weight: 700 !important;
+    color: #065f46 !important;
+    text-decoration: underline;
+  }
+
+  .wb-exp {
+    margin-top: 4px !important;
+    padding: 4px 7px !important;
+    font-size: 8.6pt !important;
+    line-height: 1.4 !important;
+    background: #f8fafc !important;
+    border-left: 2.5px solid #0f766e !important;
+  }
+
+  .wb-answer-key {
+    margin-top: 12px !important;
+    padding: 8px 10px !important;
+    border: 1px solid #94a3b8 !important;
+    background: #ffffff !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .wb-group-header,
@@ -2756,8 +2956,9 @@ select:focus, input[type="search"]:focus {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 20px 22px;
+  padding: 18px 20px;
   box-shadow: var(--shadow);
+  margin-bottom: 16px;
 }
 
 .wb-group-header {
@@ -2766,18 +2967,18 @@ select:focus, input[type="search"]:focus {
   justify-content: space-between;
   align-items: flex-start;
   gap: 12px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .wb-group-meta h3 {
   font-family: "Noto Serif TC", serif;
-  font-size: 19px;
+  font-size: 18.5px;
   color: var(--ink);
-  margin: 0 0 4px;
+  margin: 0 0 3px;
 }
 
 .wb-group-sub {
-  font-size: 13.5px;
+  font-size: 13px;
   color: var(--ink-muted);
   margin: 0;
 }
@@ -2792,18 +2993,164 @@ select:focus, input[type="search"]:focus {
   background: #fefce8;
   border: 1px solid #fde68a;
   border-left: 4px solid var(--amber);
-  border-radius: 10px;
-  padding: 11px 14px;
+  border-radius: 8px;
+  padding: 9px 12px;
   font-size: 13.5px;
-  line-height: 1.65;
+  line-height: 1.55;
   color: #78350f;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .wb-questions-stack {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
+}
+
+.wb-item {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 11px 14px;
+  background: #ffffff;
+}
+
+.wb-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.wb-item-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+}
+
+.wb-num {
+  font-weight: 800;
+  color: #92400e;
+  font-size: 14px;
+}
+
+.wb-qid {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #475569;
+  background: #f1f5f9;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.wb-topic {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.wb-ans-pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: #065f46;
+  background: #d1fae5;
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+
+.wb-stem {
+  font-size: 14.8px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--ink);
+  margin-bottom: 7px;
+}
+
+.wb-opts {
+  display: grid;
+  gap: 5px 14px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.wb-opts-4col {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.wb-opts-2col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.wb-opts-1col {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 680px) {
+  .wb-opts-4col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wb-opts-2col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wb-opt {
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: var(--ink);
+}
+
+.wb-opt.is-answer {
+  background: #ecfdf5;
+  color: #065f46;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px #6ee7b7;
+}
+
+.wb-exp {
+  margin-top: 7px;
+  padding: 7px 10px;
+  background: #f8fafc;
+  border-left: 3px solid var(--teal);
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #334155;
+}
+
+.wb-answer-key {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-top: 14px;
+}
+
+.wb-answer-key h4 {
+  font-family: "Noto Serif TC", serif;
+  font-size: 15px;
+  margin: 0 0 8px;
+  color: var(--teal-dark);
+}
+
+.wb-answer-key-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 6px 14px;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.wb-ak-group {
+  color: var(--ink);
+}
+
+.wb-ak-group strong {
+  color: #92400e;
+  margin-right: 4px;
 }
 
 .wb-num-badge {
