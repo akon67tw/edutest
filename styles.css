@@ -2519,6 +2519,40 @@ select:focus, input[type="search"]:focus {
     background: #ffffff !important;
   }
 
+  .chapter-hero {
+    grid-template-columns: minmax(0, 1fr) 100px !important;
+    gap: 12px !important;
+    padding: 14px 16px !important;
+    align-items: start !important;
+  }
+
+  .chapter-hero.no-img {
+    grid-template-columns: 1fr !important;
+  }
+
+  .chapter-illustration {
+    width: 100px !important;
+    max-width: 100px !important;
+    border-radius: 8px !important;
+    justify-self: end !important;
+  }
+
+  .chapter-illustration img {
+    width: 100% !important;
+    height: 72px !important;
+    object-fit: cover !important;
+  }
+
+  .svg-figure-card svg {
+    max-height: 185px !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+
+  .math-figure-wrap img {
+    max-width: 460px !important;
+  }
+
   .chapter-hero,
   .print-handout-header,
   .lesson-card,

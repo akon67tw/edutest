@@ -22,7 +22,7 @@ window.NUTN_LESSONS = [
             headers: ["公平與機會均等概念", "核心定義（完整對照）", "學校實務舉例與命題陷阱"],
             rows: [
               ["<strong>水平公平<br>(Horizontal Equity)</strong>", "條件相同者給予「相同」的對待，確保人人享有平等的基本起點與資源。", "例：國民義務教育免學費、常態編班、每位學生基本生均經費相同。（注意：下次考題若描述「不管地區或家庭背景，每人分配相同基本資源」，就要選<strong>水平公平</strong>！）"],
-              ["<strong>垂直公平<br>(Vertical Equity)</strong>", "起點或條件不同者給予「差異化」對待；對弱勢者給予更多補助，又稱「<strong>積極性差別待遇</strong>」（呼應羅爾斯 Rawls 正義論的「差異原則」）。", "例：《教育基本法》第 4 條對原住民、身心障礙、偏遠地區及經濟文化弱勢給予特別資源與經費補助（<strong>教育優先區</strong>，110-1-06、111-1-17、115-1-01）。"],
+              ["<strong>垂直公平<br>(Vertical Equity)</strong>", "起點或條件不同者給予「差異化」對待；對弱勢者給予更多補助，又稱「<strong>積極性差別待遇</strong>」（呼應<strong>羅爾斯</strong> (Rawls) 正義論的「差異原則」）。", "例：《教育基本法》第 4 條對原住民、身心障礙、偏遠地區及經濟文化弱勢給予特別資源與經費補助（<strong>教育優先區</strong>，110-1-06、111-1-17、115-1-01）。"],
               ["<strong>教育機會均等三大階段</strong>", "① <strong>入學機會均等</strong>（不因性別、階級被拒於校門外）<br>② <strong>教育過程均等</strong>（校內師資、設備、常態編班）<br>③ <strong>教育結果（成就）相對均等</strong>（補救教學拉近學習落差）", "重視新住民原生文化與多元文化教育，主要在落實「教育機會均等」（110-1-13、111-1-18）。"],
             ],
           },
@@ -172,28 +172,28 @@ window.NUTN_LESSONS = [
     shortTitle: "教心哲學社會",
     title: "教育哲學、心理學、評量與社會學完整研讀",
     readTime: "約 20 分鐘",
-    weightNote: "涵蓋第 1 卷其餘 9～11 題（10 年共 100+ 題理論題）！本次補齊「中西教育本質對比」、「福祿貝爾／永恆主義／批判教育學」、「Pavlov 古典制約與 Gardner 多元智能」、「Glaser 教學模式與直接教學法」、「Bowles & Gintis 衝突論」及「各國教育行政體制與課程組織四規準」，知識網路更完整！",
+    weightNote: "涵蓋第 1 卷其餘 9～11 題（10 年共 100+ 題理論題）！所有學者採「中文譯名 (English)」雙語標註——開啟「主動回憶遮罩」時會遮住內文中文、只留英文，搭配純英文認臉翻卡，避免讀的時候只看中文、考場遇到純英文卻認不出來！",
     illustration: "assets/illustrations/step2_psych.jpg",
     illustrationAlt: "教育心理學認知鷹架插圖",
     quizLabel: "做 5 題驗收步驟 2（教心與理論）",
     quizFilter: { subject: "教育理念與實務", topic: "教育心理學與發展" },
-    feynmanPrompt: "試著口語比較兩組最常搞混的概念：①「常模參照評量」vs.「標準參照評量」有什麼差別？② Glaser（1963）一般教學模式的四個步驟順序是什麼？③ 哪一個國家採中央集權制、哪兩個採地方分權？",
-    mnemonic: "六大必背組：① Peters 三規準「<strong>價認願</strong>」；② Glaser 教學「<strong>目起活評</strong>」；③ 課程組織四規準「<strong>繼順統銜</strong>」；④ 評量時機「<strong>安形診總</strong>」；⑤ Erikson 國小「<strong>勤奮 vs 自卑</strong>」；⑥ Bourdieu 四資本「<strong>經文社象</strong>」。",
+    feynmanPrompt: "試著不看中文回答：① 看到選項只有 R. S. Peters、F.W.A. Froebel、Glaser、Gardner 時，各自對應哪個理論？②「常模參照評量」vs.「標準參照評量」有什麼差別？③ 哪一個國家採中央集權制、哪兩個採地方分權？",
+    mnemonic: "六大必背組：① <strong>皮德斯</strong> (Peters) 三規準「<strong>價認願</strong>」；② <strong>葛雷瑟</strong> (Glaser) 教學「<strong>目起活評</strong>」；③ 課程組織四規準「<strong>繼順統銜</strong>」；④ 評量時機「<strong>安形診總</strong>」；⑤ <strong>艾瑞克森</strong> (Erikson) 國小「<strong>勤奮 vs 自卑</strong>」；⑥ <strong>布迪厄</strong> (Bourdieu) 四資本「<strong>經文社象</strong>」。",
     sections: [
       {
         heading: "2.1 教育本質、中西對比、規準與哲學思潮（完整架構）",
-        lead: "先弄懂「中西對教育的根本看法」、「什麼才算教育？」（Peters 三規準）與「各派哲學家如何看待老師和學生？」，哲學題就能用邏輯推出答案。",
+        lead: "先弄懂「中西對教育的根本看法」、「什麼才算教育？」（<strong>皮德斯</strong> Peters 三規準）與「各派哲學家如何看待老師和學生？」，並用認字首法記住曾考過純英文的學者！",
         blocks: [
           {
             type: "cards",
             items: [
               {
-                title: "Peters 教育三大規準 ＆ 中西教育比較",
-                body: "• <strong>R. S. Peters 教育三規準</strong>：① <strong>合價值性</strong>（向善）；② <strong>合認知性</strong>（真知非洗腦）；③ <strong>合自願性</strong>（尊重意願）。不含「合社會性／普及性」（107-1-09、110-1-16、111-1-04）。<br>• <strong>知識論判斷真偽三標準</strong>：符應說、融貫說、實用說（不含時代久遠性，112-1-09）。<br>• <strong>中西教育比較（108-1-19、109-1-15）</strong>：中國傳統強調「<strong>外爍</strong>」（由上而下規範）與「明人倫／成聖成賢」（非強身強國）；西方源自拉丁文 <i>educere</i>，強調「<strong>內發引導與發展個體潛能</strong>」。",
+                title: "皮德斯 (R. S. Peters) 教育三大規準 ＆ 中西教育比較",
+                body: "• <strong>皮德斯</strong> (R. S. Peters ⚠️考純英文) <strong>教育三規準</strong>：① <strong>合價值性</strong>（向善）；② <strong>合認知性</strong>（真知非洗腦）；③ <strong>合自願性</strong>（尊重意願）。不含「合社會性／普及性」（107-1-09、108-1-09、109-1-18、110-1-16、111-1-04）。<br>• <strong>知識論判斷真偽三標準</strong>：符應說、融貫說、實用說（不含時代久遠性，112-1-09）。<br>• <strong>中西教育比較（108-1-19、109-1-15）</strong>：中國傳統強調「<strong>外爍</strong>」（由上而下規範）與「明人倫／成聖成賢」（非強身強國）；西方源自拉丁文 <i>educere</i>，強調「<strong>內發引導與發展個體潛能</strong>」。",
               },
               {
-                title: "經師 vs. 人師、教師特質、Spranger ＆ 教育目的說",
-                body: "• <strong>經師 vs. 人師 ＆ Pullias/Young 教師角色（106-1-14/15/16）</strong>：「經師」傳授知識；「人師」能對學生產生「<strong>人格感化</strong>」。Pullias &amp; Young 指出教師以身作則分享人生理念，實踐的是「<strong>表率</strong>」角色；優良教師須具真理熱愛、教育愛與專業良心（非只重個人權益）；福祿貝爾（Froebel）亦言：「<strong>教育之道無他，惟愛與榜樣而已</strong>」（106-1-10）。<br>• <strong>Spranger 文化價值六型</strong>：理論(真)、經濟(利)、審美(美)、<strong>社會型(善／教育愛，最適合當教師！112-1-07)</strong>、政治(權)、宗教(聖)。<br>• <strong>教育目的說</strong>：Spencer <strong>生活預備說</strong> vs. Dewey <strong>教育無目的說</strong>（111-1-14）；師生互動本質為雙方在情感與觀念彼此影響調整的「<strong>態度轉化歷程</strong>」（106-1-13）。",
+                title: "經師 vs. 人師、教師特質、斯普朗格 ＆ 教育目的說",
+                body: "• <strong>經師 vs. 人師 ＆ 蒲理亞斯／楊格教師角色（106-1-14/15/16）</strong>：「經師」傳授知識；「人師」能對學生產生「<strong>人格感化</strong>」。<strong>蒲理亞斯</strong> (Pullias) 與<strong>楊格</strong> (Young) 指出教師以身作則分享人生理念，實踐的是「<strong>表率</strong>」角色；優良教師須具真理熱愛、教育愛與專業良心（非只重個人權益）；<strong>福祿貝爾</strong> (F.W.A. Froebel ⚠️考純英文) 亦言：「<strong>教育之道無他，惟愛與榜樣而已</strong>」（106-1-10）。<br>• <strong>斯普朗格</strong> (E. Spranger) <strong>文化價值六型</strong>：理論(真)、經濟(利)、審美(美)、<strong>社會型(善／教育愛，最適合當教師！112-1-07)</strong>、政治(權)、宗教(聖)。<br>• <strong>教育目的說</strong>：<strong>史賓塞</strong> (Spencer) <strong>生活預備說</strong> vs. <strong>杜威</strong> (Dewey) <strong>教育無目的說</strong>（111-1-14）；師生互動本質為「<strong>態度轉化歷程</strong>」（106-1-13）。",
               },
             ],
           },
@@ -201,27 +201,33 @@ window.NUTN_LESSONS = [
             type: "table",
             headers: ["六大教育哲學與思潮", "代表人物與核心主張", "教室裡的教師角色與考點"],
             rows: [
-              ["<strong>理想主義 (Idealism)</strong>", "柏拉圖 (Plato)、康德；重視永恆真理、心靈修養與道德典範。", "教師是道德與知識典範，重視經典閱讀與思辨。"],
-              ["<strong>自然主義 (Naturalism)</strong>", "<strong>盧梭 (Rousseau)</strong>《愛彌兒》；稱兒童為「<strong>高尚的野蠻人</strong>」(106-1-09)，主張「消極教育」與順應天性。", "「<strong>自然懲罰後果</strong>」：寒流不穿外套就自行承受微涼感冒的後果（112-1-06）。"],
-              ["<strong>實用／進步主義 (Pragmatism)</strong>", "<strong>杜威 (John Dewey)</strong>；「做中學」、教育即生長與經驗重組。", "教師不是單向灌輸者，而是民主討論中的<strong>鼓勵者與協助者</strong>（113-1-01）。"],
-              ["<strong>永恆主義 (Perennialism)</strong>", "<strong>赫欽斯 (Hutchins)</strong>、阿德勒；主張真理跨越時空不變，應透過「閱讀經典名著（Great Books）」訓練理性。", "代表人物即<strong>赫欽斯</strong>（107-1-11、109-1-17）；留意桑代克屬聯結／行為派，非人本主義！"],
-              ["<strong>批判教育學 (Critical)</strong>", "<strong>Freire、Giroux、Apple</strong>；主張「傳道授業解惑」<strong>絕非價值中立</strong>，須揭露教材與學校中隱藏的意識型態與權力宰制。", "引導學生批判反思社會結構不公（108-1-16）。"],
-              ["<strong>存在主義＆現象學</strong>", "沙特、布伯；強調個體選擇與師生「吾—汝」平等對話；現象學主張「擱置成見」直接理解學生（112-1-08）。", "尊重學生主體性與生命意義。"],
+              ["<strong>理想主義 (Idealism)</strong>", "<strong>柏拉圖</strong> (Plato)、<strong>康德</strong> (Kant)；重視永恆真理、心靈修養與道德典範。", "教師是道德與知識典範，重視經典閱讀與思辨。"],
+              ["<strong>自然主義 (Naturalism)</strong>", "<strong>盧梭</strong> (Rousseau)《愛彌兒》；稱兒童為「<strong>高尚的野蠻人</strong>」(106-1-09)，主張「消極教育」與順應天性。", "「<strong>自然懲罰後果</strong>」：寒流不穿外套就自行承受微涼感冒的後果（112-1-06）。"],
+              ["<strong>實用／進步主義 (Pragmatism)</strong>", "<strong>杜威</strong> (John Dewey)；「做中學」、教育即生長與經驗重組。", "教師不是單向灌輸者，而是民主討論中的<strong>鼓勵者與協助者</strong>（113-1-01）。"],
+              ["<strong>永恆主義 (Perennialism)</strong>", "<strong>赫欽斯</strong> (Hutchins)、<strong>阿德勒</strong> (Adler)；主張真理跨越時空不變，應透過「閱讀經典名著（Great Books）」訓練理性。", "代表人物即<strong>赫欽斯</strong> (Hutchins)（107-1-11、109-1-17）；留意<strong>桑代克</strong> (Thorndike) 屬聯結／行為派，非人本主義！"],
+              ["<strong>批判教育學 (Critical)</strong>", "<strong>弗雷勒</strong> (Freire)、<strong>季胡</strong> (Giroux)、<strong>艾波</strong> (Apple)；主張「傳道授業解惑」<strong>絕非價值中立</strong>，須揭露教材與學校中隱藏的意識型態與權力宰制。", "引導學生批判反思社會結構不公（108-1-16）。"],
+              ["<strong>存在主義＆現象學</strong>", "<strong>沙特</strong> (Sartre)、<strong>布伯</strong> (Buber)；強調個體選擇與師生「吾—汝」平等對話；現象學主張「擱置成見」直接理解學生（112-1-08）。", "尊重學生主體性與生命意義。"],
             ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "⚠️ 考場「純英文人名」防呆指南（開啟遮罩時只留英文自我測驗！）",
+            body: "南大 106–115 年雖多數「中文（英文）」並列，但有 7 位高頻人物曾<strong>直接出純英文</strong>（選擇題不用會默寫，只要「認字首」秒連理論！）：<br>• <strong>F.W.A. Froebel</strong>（<strong>F</strong>→「福」→ <strong>福祿貝爾</strong>：愛與榜樣，106-1-10）｜<strong>J.H. Pestalozzi</strong>（<strong>Pesta</strong>→<strong>裴斯塔洛齊</strong>：教育愛，106-1-10 選項）<br>• <strong>R. S. Peters</strong>（<strong>Peter</strong>→<strong>皮德斯</strong>：教育三規準「價認願」，108/109/111 連考純英文！）<br>• <strong>Glaser</strong>（<strong>Gla</strong>透視步驟→<strong>葛雷瑟</strong>：一般教學模式「目起活評」，107/108 皆只寫 Glaser！）<br>• <strong>Gardner</strong>（<strong>Garden</strong>花園→<strong>迦納／嘉納</strong>：園丁種八大智慧，109-1-13 只寫 Gardner！）<br>• <strong>J. Piaget</strong>（<strong>Pia</strong>一階階→<strong>皮亞傑</strong>）｜<strong>A. Maslow</strong>（<strong>Ma</strong>金字塔山→<strong>馬斯洛</strong>，106-1-10 全英文選項）｜<strong>Salman Khan</strong>（<strong>薩爾曼．可汗</strong>：可汗學院翻轉影片，108-1-20）。",
           },
         ],
       },
       {
         heading: "2.2 認知發展、多元智能、古典/操作制約與記憶系統",
-        lead: "把皮亞傑、維高斯基、Ausubel、Bandura、Pavlov 古典制約、Gardner 八大智能與訊息處理論全部串起來。",
+        lead: "把<strong>皮亞傑</strong> (Piaget)、<strong>維高斯基</strong> (Vygotsky)、<strong>奧蘇貝爾</strong> (Ausubel)、<strong>班杜拉</strong> (Bandura)、<strong>巴夫洛夫</strong> (Pavlov) 古典制約、<strong>迦納</strong> (Gardner) 八大智能與訊息處理論全部串起來。",
         blocks: [
           {
             type: "svg",
-            caption: "圖 2-1：皮亞傑認知平衡歷程（左）與維高斯基近側發展區 ZPD（右）",
+            caption: "圖 2-1：皮亞傑 (Piaget) 認知平衡歷程（左）與維高斯基 (Vygotsky) 近側發展區 ZPD（右）",
             svg: `<svg viewBox="0 0 660 220" class="concept-svg" role="img" aria-label="皮亞傑與維高斯基理論圖解">
               <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#0f5c5e"/></marker></defs>
               <rect x="10" y="10" width="315" height="200" rx="12" fill="#f8f6f0" stroke="#ddd6c7"/>
-              <text x="167" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#0f5c5e">皮亞傑：認知平衡與基模調整</text>
+              <text x="167" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#0f5c5e">皮亞傑 (Piaget)：認知平衡與基模調整</text>
               <rect x="30" y="52" width="110" height="36" rx="8" fill="#ccfbf1" stroke="#0f5c5e"/>
               <text x="85" y="75" text-anchor="middle" font-size="12" font-weight="600" fill="#172526">既有基模</text>
               <path d="M142 70 L186 70" stroke="#0f5c5e" stroke-width="2" marker-end="url(#arr)"/>
@@ -238,7 +244,7 @@ window.NUTN_LESSONS = [
               <text x="167" y="186" text-anchor="middle" font-size="11" fill="#526364">例：手裡只有鐵鎚，眼裡一切都是釘子＝同化（112-1-13）</text>
 
               <rect x="338" y="10" width="312" height="200" rx="12" fill="#f8f6f0" stroke="#ddd6c7"/>
-              <text x="494" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#0f5c5e">維高斯基：近側發展區 (ZPD)</text>
+              <text x="494" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#0f5c5e">維高斯基 (Vygotsky)：近側發展區 (ZPD)</text>
               <circle cx="494" cy="122" r="74" fill="#fef3c7" stroke="#b45309" stroke-dasharray="4 3"/>
               <circle cx="494" cy="122" r="52" fill="#ccfbf1" stroke="#0f5c5e" stroke-width="2"/>
               <circle cx="494" cy="122" r="27" fill="#0f5c5e"/>
@@ -249,7 +255,7 @@ window.NUTN_LESSONS = [
           },
           {
             type: "table",
-            headers: ["皮亞傑 4 大階段", "約略年齡", "關鍵特徵（完整記憶）"],
+            headers: ["皮亞傑 (Piaget) 4 大階段", "約略年齡", "關鍵特徵（完整記憶）"],
             rows: [
               ["<strong>感覺動作期</strong>", "0–2 歲", "透過感官動作認識世界；最重要成就是建立「<strong>物體恆存性</strong>」（看不見仍知存在，111-1-11）。"],
               ["<strong>前運思期</strong>", "2–7 歲", "「自我中心主義」、單向不可逆、<strong>知覺集中傾向</strong>（把杯水倒進寬水桶仍覺原本杯子水較多，109-1-02）、尚無保留概念。"],
@@ -261,16 +267,16 @@ window.NUTN_LESSONS = [
             type: "cards",
             items: [
               {
-                title: "Ausubel 意義學習 ＆ Pavlov 古典制約 ＆ 桑代克",
-                body: "• <strong>Ausubel 意義接受學習論</strong>：關鍵在於連結學生腦中的「<strong>先備知識／舊經驗</strong>」，教學前宜用「<strong>前導組織</strong>」（107-1-03、108-1-03、109-1-05、110-1-18、111-1-01）。<br>• <strong>Pavlov 古典制約四要件（107-1-12）</strong>：<strong>非制約刺激 (UCS)</strong>、<strong>非制約反應 (UCR)</strong>、<strong>制約刺激 (CS)</strong>、<strong>制約反應 (CR)</strong>（不含「刺激反應」這個泛稱）。<br>• <strong>桑代克 (Thorndike)</strong>：屬聯結／行為派（準備律、練習律、效果律），不是人本主義（107-1-11）；<strong>人本心理學</strong>代表才是 Maslow 與 Rogers（106-1-11、109-1-03）。",
+                title: "奧蘇貝爾 (Ausubel) 意義學習 ＆ 巴夫洛夫 (Pavlov) 古典制約 ＆ 桑代克",
+                body: "• <strong>奧蘇貝爾</strong> (Ausubel) <strong>意義接受學習論</strong>：關鍵在於連結學生腦中的「<strong>先備知識／舊經驗</strong>」，教學前宜用「<strong>前導組織</strong>」（107-1-03、108-1-03、109-1-05、110-1-18、111-1-01）。<br>• <strong>巴夫洛夫</strong> (Pavlov) <strong>古典制約四要件（107-1-12）</strong>：<strong>非制約刺激 (UCS)</strong>、<strong>非制約反應 (UCR)</strong>、<strong>制約刺激 (CS)</strong>、<strong>制約反應 (CR)</strong>（不含「刺激反應」這個泛稱）。<br>• <strong>桑代克</strong> (Thorndike)：屬聯結／行為派（準備律、練習律、效果律），不是人本主義（107-1-11）；<strong>人本心理學</strong>代表才是<strong>馬斯洛</strong> (Maslow ⚠️考純英文) 與<strong>羅傑斯</strong> (Rogers)（106-1-11、109-1-03）。",
               },
               {
-                title: "Bandura 觀察學習・自我效能 ＆ 維高斯基社會文化論",
-                body: "• <strong>Bandura 社會學習論（108-1-04、110-1-11、111-1-12、113-1-05）</strong>：以旁觀者身分觀看楷模言行或媒體報導而「有樣學樣」屬觀察學習（注意 → 保持 → 再生 → 動機）；提升學生自信／自我效能最有效策略為「<strong>肯定過去的成功經驗</strong>」（110-1-05）。<br>• <strong>維高斯基 (Vygotsky)</strong>：強調「<strong>社會文化互動</strong>」與語言促發認知（106-1-12），主張「學習引導發展」（皮亞傑主張發展先於學習）、透過鷹架協助 ZPD（107-1-04、109-1-11/12）；幼兒私語有助自我調節（111-1-13）。",
+                title: "班杜拉 (Bandura) 觀察學習・自我效能 ＆ 維高斯基社會文化論",
+                body: "• <strong>班杜拉</strong> (Bandura) <strong>社會學習論（108-1-04、110-1-11、111-1-12、113-1-05）</strong>：以旁觀者身分觀看楷模言行或媒體報導而「有樣學樣」屬觀察學習（注意 → 保持 → 再生 → 動機）；提升學生自信／自我效能最有效策略為「<strong>肯定過去的成功經驗</strong>」（110-1-05）。<br>• <strong>維高斯基／維果斯基</strong> (Vygotsky)：強調「<strong>社會文化互動</strong>」與語言促發認知（106-1-12），主張「學習引導發展」（皮亞傑主張發展先於學習）、透過鷹架協助 ZPD（107-1-04、109-1-11/12）；幼兒私語有助自我調節（111-1-13）。",
               },
               {
-                title: "Gardner 多元智能 ＆ 訊息處理論三層記憶",
-                body: "• <strong>Gardner 八大智慧（109-1-13）</strong>：語文、邏輯-數學、空間、肢體-動覺、音樂、人際、內省、自然觀察（⚠️ <strong>沒有「社會觀察的」智慧！</strong>）。<br>• <strong>訊息處理三階段（107-1-10）</strong>：<strong>感官記憶 → 短期／工作記憶（7±2 意元集組，112-1-12）→ 長期記憶</strong>（突發強烈情緒觸發「<strong>閃光燈效應</strong>」，114-1-03、115-1-03）。",
+                title: "迦納／嘉納 (Gardner) 多元智能 ＆ 訊息處理論三層記憶",
+                body: "• <strong>迦納／嘉納</strong> (Gardner ⚠️考純英文) <strong>八大智慧（109-1-13）</strong>：語文、邏輯-數學、空間、肢體-動覺、音樂、人際、內省、自然觀察（⚠️ <strong>沒有「社會觀察的」智慧！</strong>）。<br>• <strong>訊息處理三階段（107-1-10）</strong>：<strong>感官記憶 → 短期／工作記憶（7±2 意元集組，112-1-12）→ 長期記憶</strong>（突發強烈情緒觸發「<strong>閃光燈效應</strong>」，114-1-03、115-1-03）。",
               },
             ],
           },
@@ -278,19 +284,19 @@ window.NUTN_LESSONS = [
       },
       {
         heading: "2.3 發展任務、道德階梯、操作制約、教學模式與防衛機轉",
-        lead: "除了操作制約與防衛機轉，再補齊 Glaser 一般教學模式、直接教學法、人本主義班級經營、可汗學院翻轉教室與民主班級經營理念！",
+        lead: "除了操作制約與防衛機轉，再補齊<strong>葛雷瑟</strong> (Glaser) 一般教學模式、直接教學法、人本主義班級經營、可汗學院翻轉教室與民主班級經營理念！",
         blocks: [
           {
             type: "table",
             headers: ["發展理論", "完整階段對照（務必連貫看！）", "教室情境舉例"],
             rows: [
-              ["<strong>Erikson<br>心理社會發展<br>（前五階段）</strong>", "① 0–1 歲：信任 vs. 不信任<br>② 1–3 歲：自主行動 vs. 羞愧懷疑<br>③ 3–6 歲：自動自發 vs. 退縮內疚<br>④ <strong>6–12 歲（國小）：勤奮進取 vs. 自貶自卑（學習重要社會與學業技巧，110-1-12）</strong><br>⑤ 12–18 歲（國高中）：自我統合 vs. 角色混淆", "小五甲生功課起伏、同學不願和他同組而變得消極 → 面臨「<strong>自貶自卑</strong>」危機（111-1-10、113-1-04）。"],
-              ["<strong>Kohlberg<br>道德發展三期六階</strong>", "<strong>道德成規前期（前習俗）</strong>：1 避罰服從、2 相對功利<br><strong>道德成規期（習俗）</strong>：3 <strong>尋求認可（好孩子）</strong>、4 遵守法規<br><strong>道德成規後期（後習俗）</strong>：5 <strong>社會契約</strong>、6 普遍倫理<br>⚠️ <strong>無「道德具體期」！</strong>（107-1-17、108-1-15）", "• 幫別人使別人快樂就是好行為／等老師稱讚 → <strong>尋求認可</strong>（110-1-02、114-1-05）。<br>• 班會討論合理性定公約 → <strong>社會契約</strong>（111-1-20）。"],
+              ["<strong>艾瑞克森／艾力克遜<br>(Erikson)<br>心理社會發展（前五階段）</strong>", "① 0–1 歲：信任 vs. 不信任<br>② 1–3 歲：自主行動 vs. 羞愧懷疑<br>③ 3–6 歲：自動自發 vs. 退縮內疚<br>④ <strong>6–12 歲（國小）：勤奮進取 vs. 自貶自卑（學習重要社會與學業技巧，110-1-12）</strong><br>⑤ 12–18 歲（國高中）：自我統合 vs. 角色混淆", "小五甲生功課起伏、同學不願和他同組而變得消極 → 面臨「<strong>自貶自卑</strong>」危機（111-1-10、113-1-04）。"],
+              ["<strong>柯爾柏格／郭爾堡<br>(Kohlberg)<br>道德發展三期六階</strong>", "<strong>道德成規前期（前習俗）</strong>：1 避罰服從、2 相對功利<br><strong>道德成規期（習俗）</strong>：3 <strong>尋求認可（好孩子）</strong>、4 遵守法規<br><strong>道德成規後期（後習俗）</strong>：5 <strong>社會契約</strong>、6 普遍倫理<br>⚠️ <strong>無「道德具體期」！</strong>（107-1-17、108-1-15）", "• 幫別人使別人快樂就是好行為／等老師稱讚 → <strong>尋求認可</strong>（110-1-02、114-1-05）。<br>• 班會討論合理性定公約 → <strong>社會契約</strong>（111-1-20）。"],
             ],
           },
           {
             type: "svg",
-            caption: "圖 2-2：Skinner 操作制約四象限（分辨增強 vs. 懲罰的關鍵）",
+            caption: "圖 2-2：史金納 (Skinner) 操作制約四象限（分辨增強 vs. 懲罰的關鍵）",
             svg: `<svg viewBox="0 0 640 215" class="concept-svg" role="img" aria-label="操作制約四象限圖">
               <text x="235" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#0f5c5e">目標：讓好行為「增加」（增強）</text>
               <text x="505" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">目標：讓壞行為「減少」（懲罰）</text>
@@ -334,12 +340,12 @@ window.NUTN_LESSONS = [
             type: "cards",
             items: [
               {
-                title: "Glaser 一般教學模式、直接教學法、角色扮演與可汗學院",
-                body: "• <strong>Glaser（1963）一般教學模式四步驟（107-1-13、108-1-11）</strong>：<strong>教學目標 → 起點行為 → 教學活動 → 教學評量</strong>。<br>• <strong>直接教學法（109-1-01）</strong>：<strong>課程一開始就要說明學習目標</strong>（絕非結束時才說！），並示範練習、隨時檢核理解與給候答時間。<br>• <strong>角色扮演法（106-1-08）</strong>：讓學生體驗各行各業辛勞並達到「感同身受」；<strong>可汗學院 Khan Academy（108-1-20）</strong>：透過線上觀看影片進行自主與翻轉學習；<strong>認知學習投入</strong>＝努力＋<strong>學習策略</strong>的掌握（106-1-01）。",
+                title: "葛雷瑟 (Glaser) 一般教學模式、直接教學法、角色扮演與可汗學院",
+                body: "• <strong>葛雷瑟</strong> (Glaser 1963 ⚠️考純英文) <strong>一般教學模式四步驟（107-1-13、108-1-11）</strong>：<strong>教學目標 → 起點行為 → 教學活動 → 教學評量</strong>。<br>• <strong>直接教學法（109-1-01）</strong>：<strong>課程一開始就要說明學習目標</strong>（絕非結束時才說！），並示範練習、隨時檢核理解與給候答時間。<br>• <strong>角色扮演法（106-1-08）</strong>：體驗各行各業辛勞並達「感同身受」；<strong>可汗學院</strong> (Salman Khan ⚠️考純英文, Khan Academy, 108-1-20)：透過線上觀看影片進行自主與翻轉學習；<strong>認知學習投入</strong>＝努力＋<strong>學習策略</strong>的掌握（106-1-01）。",
               },
               {
-                title: "班級經營派別、Bloom 目標、創造力 4 力與行為主義",
-                body: "• <strong>班級經營原則與派別（106-1-03/20、112-1-11、113-1-06、115-1-05/14）</strong>：集科學、藝術與哲學精神於一身（開學前即開始）；<strong>人本主義學派</strong>（Rogers、Gordon）在學生爭執時同理傾聽並引導民主協商達成共識；與學生一起討論班規；Premack 原則；<strong>漣漪效應</strong>（115-1-14）。<br>• <strong>行為主義 S-R 取向（106-1-05、107-1-02、108-1-02、109-1-04/20、110-1-10、111-1-07）</strong>：重視外在環境制約、增強與行為改變技術（編序／精熟／CAI，不同於建構式教學 108-1-18）；<strong>正負增強皆為強化好行為</strong>。<br>• <strong>Bloom 三大領域（114-1-19）</strong>：認知、情意（含「組織」110-1-04）、動作技能；創造力 4 力（流暢/變通/<strong>獨創</strong> 115-1-07/精進）；開放擴散發問（112-1-14）。",
+                title: "班級經營派別、布魯姆 (Bloom) 目標、創造力 4 力與行為主義",
+                body: "• <strong>班級經營原則與派別（106-1-03/20、112-1-11、113-1-06、115-1-05/14）</strong>：集科學、藝術與哲學精神於一身（開學前即開始）；<strong>人本主義學派</strong>（<strong>羅傑斯</strong> Rogers、<strong>高登</strong> Gordon）在學生爭執時同理傾聽並引導民主協商達成共識；與學生一起討論班規；<strong>普力馬克／普瑞馬克原則</strong> (Premack principle)；<strong>庫寧</strong> (Kounin) <strong>漣漪效應</strong>（115-1-14）。<br>• <strong>行為主義 S-R 取向（106-1-05、107-1-02、108-1-02、109-1-04/20、110-1-10、111-1-07）</strong>：重視外在環境制約、增強與行為改變技術（編序／精熟／CAI，不同於建構式教學 108-1-18）；<strong>正負增強皆為強化好行為</strong>。<br>• <strong>布魯姆</strong> (Bloom) <strong>三大領域（114-1-19）</strong>：認知、情意（含<strong>克拉斯霍爾</strong> Krathwohl 之「組織」110-1-04）、動作技能；<strong>吉爾福／托倫斯</strong> (Guilford / Torrance) 創造力 4 力（流暢/變通/<strong>獨創</strong> 115-1-07/精進）；開放擴散發問（112-1-14）。",
               },
             ],
           },
@@ -347,23 +353,23 @@ window.NUTN_LESSONS = [
       },
       {
         heading: "2.4 教育社會學典範、行政體制 SWOT 與課程／評量全整理",
-        lead: "補齊衝突論代表人物、同儕參考團體、古德拉課程轉化五層次、各國教育行政集權/分權、學校 SWOT、課程組織四規準與評量維度！",
+        lead: "補齊衝突論代表人物、同儕參考團體、<strong>古德拉</strong> (Goodlad) 課程轉化五層次、各國教育行政集權/分權、學校 SWOT、課程組織四規準與評量維度！",
         blocks: [
           {
             type: "table",
             headers: ["教育社會學與行政重點", "核心觀點與分類", "相關概念與考點"],
             rows: [
-              ["<strong>結構功能論 vs. 衝突論</strong>", "• <strong>結構功能論</strong>（<strong>涂爾幹、派森斯、墨頓</strong>）：社會如有機體各司其職、靠價值共識維持和諧、漸進適應（107-1-08、111-1-08、112-1-05）；孔德三進程（神學→玄學→科學，112-1-01）。<br>• <strong>衝突論</strong>（Marx、<strong>包里斯 Bowles ＆ 金蒂斯 Gintis</strong>、Bourdieu）：批判學校複製階級與資本宰制（108-1-08、109-1-09）。", "• <strong>Bourdieu 四大資本</strong>：經濟、<strong>文化資本</strong>（氣質 115-1-02、<strong>學歷技能</strong> 114-1-02）、社會、象徵。<br>• <strong>同儕群體／參考團體</strong>：班上高人緣小團體帶動閱讀風氣（115-1-08）；<strong>數位原生代</strong>（106-1-18）；<strong>學校</strong>防範少年犯（106-1-19）。"],
+              ["<strong>結構功能論 vs. 衝突論</strong>", "• <strong>結構功能論</strong>（<strong>涂爾幹</strong> Durkheim、<strong>派森斯</strong> Parsons、<strong>墨頓</strong> Merton）：社會如有機體各司其職、靠價值共識維持和諧、漸進適應（107-1-08、111-1-08、112-1-05）；<strong>孔德</strong> (Comte) 三進程（神學→玄學→科學，112-1-01）。<br>• <strong>衝突論</strong>（<strong>馬克思</strong> Marx、<strong>包里斯</strong> Bowles ＆ <strong>金蒂斯</strong> Gintis、<strong>布迪厄</strong> Bourdieu）：批判學校複製階級與資本宰制（108-1-08、109-1-09）。", "• <strong>布迪厄</strong> (Bourdieu) <strong>四大資本</strong>：經濟、<strong>文化資本</strong>（氣質 115-1-02、<strong>學歷技能</strong> 114-1-02）、社會、象徵。<br>• <strong>同儕群體／參考團體</strong>：班上高人緣小團體帶動閱讀風氣（115-1-08）；<strong>普倫斯基</strong> (Prensky) <strong>數位原生代</strong>（106-1-18）；<strong>學校</strong>防範少年犯（106-1-19）。"],
               ["<strong>社會流動與階層評定</strong>", "• <strong>垂直流動</strong>（向上/向下，教師常扮演「<strong>代間向上流動</strong>」中繼站，112-1-02/03） vs. <strong>水平流動</strong>。<br>• 汎用三指標：收入、職業階層、教育程度（<strong>不含種族</strong>，112-1-04）。", "符號互動論：擱置家世成見透過日常互動理解學生（112-1-08）。"],
-              ["<strong>組織文化、行政體制與 SWOT</strong>", "• <strong>科層體制 (Weber)</strong>：命令層級、角色明確、法定職權（106-1-02、111-1-19）。<br>• <strong>權變領導</strong>：依氛圍規模因地制宜（113-1-08）。<br>• <strong>各國行政體制（109-1-16）</strong>：<strong>日本、法國＝中央集權</strong>；德、美＝地方分權；英國＝中央地方均權。<br>• <strong>SWOT 分析（110-1-09）</strong>：優勢、劣勢、機會、<strong>威脅 (Threat)</strong>。", "考「哪國採中央集權制？」選<strong>日本</strong>！"],
+              ["<strong>組織文化、行政體制與 SWOT</strong>", "• <strong>科層體制</strong>（<strong>韋伯</strong> Weber）：命令層級、角色明確、法定職權（106-1-02、111-1-19）。<br>• <strong>權變領導</strong>：依氛圍規模因地制宜（113-1-08）。<br>• <strong>各國行政體制（109-1-16）</strong>：<strong>日本、法國＝中央集權</strong>；德、美＝地方分權；英國＝中央地方均權。<br>• <strong>SWOT 分析（110-1-09）</strong>：優勢、劣勢、機會、<strong>威脅 (Threat)</strong>。", "考「哪國採中央集權制？」選<strong>日本</strong>！"],
             ],
           },
           {
             type: "table",
             headers: ["課程層次／分類／組織規準 ＆ 評量", "各類定義（一網打盡）", "經典分辨題"],
             rows: [
-              ["<strong>古德拉 Goodlad 課程轉化五層次（112-1-16）</strong>", "① <strong>理念課程</strong>（學者建議） → ② <strong>正式課程</strong>（官方課綱） → ③ <strong>知覺課程</strong>（教師解讀） → ④ <strong>運作課程</strong>（教室實際教） → ⑤ <strong>經驗課程</strong>（學生實際體悟與收穫）", "學生聽完寓言後自己領悟「說謊不可超過三次」＝<strong>經驗課程</strong>！"],
-              ["<strong>學校課程四分類 ＆ 定義／組織規準</strong>", "• <strong>四類課程</strong>：正式（課表學科）、<strong>非正式課程</strong>（學校行事曆之<strong>運動會、體育表演會、結業式、學藝競賽</strong>，114-1-06、115-1-20）、潛在課程、<strong>懸缺／空無課程</strong>（Eisner「應教卻未教」，112-1-15；⚠️ 無「空白課程」107-1-14、108-1-12）。<br>• <strong>課程定義</strong>：學科、計畫、經驗、目標（非「課程即教育」109-1-14、110-1-08）；<strong>組織四規準</strong>：<strong>繼續性、順序性、統整性、銜接性</strong>（無「合理性」107-1-20）。", "• <strong>STEAM</strong>：科學、科技、工程、藝術、數學（不含語文，115-1-04）。"],
+              ["<strong>古德拉 (Goodlad) 課程轉化五層次（112-1-16）</strong>", "① <strong>理念課程</strong>（學者建議） → ② <strong>正式課程</strong>（官方課綱） → ③ <strong>知覺課程</strong>（教師解讀） → ④ <strong>運作課程</strong>（教室實際教） → ⑤ <strong>經驗課程</strong>（學生實際體悟與收穫）", "學生聽完寓言後自己領悟「說謊不可超過三次」＝<strong>經驗課程</strong>！"],
+              ["<strong>學校課程四分類 ＆ 定義／組織規準</strong>", "• <strong>四類課程</strong>：正式（課表學科）、<strong>非正式課程</strong>（學校行事曆之<strong>運動會、體育表演會、結業式、學藝競賽</strong>，114-1-06、115-1-20）、潛在課程、<strong>懸缺／空無課程</strong>（<strong>艾斯納</strong> Eisner「應教卻未教」，112-1-15；⚠️ 無「空白課程」107-1-14、108-1-12）。<br>• <strong>課程定義</strong>：學科、計畫、經驗、目標（非「課程即教育」109-1-14、110-1-08）；<strong>組織四規準</strong>：<strong>繼續性、順序性、統整性、銜接性</strong>（無「合理性」107-1-20）。", "• <strong>STEAM</strong>：科學、科技、工程、藝術、數學（不含語文，115-1-04）。"],
               ["<strong>教學評量分類（兩大維度）</strong>", "• <strong>依時機（4 種）</strong>：<strong>安置（預備）性、形成性</strong>（單元後隨堂測驗檢視進度與調整教學，112-1-10）、<strong>診斷性、總結性</strong>（⚠️ 無「類別性評量」，108-1-10）。<br>• <strong>依分數參照（2 種）</strong>：<strong>常模參照</strong>（比全年級名次／PR 相對位置，114-1-09） vs. <strong>標準參照</strong>（比精熟門檻：待關心／基礎／精熟，107-1-05、108-1-05、113-1-12）。", "<strong>信度 vs. 效度</strong>：有效度必有信度；有信度未必有效度。"],
             ],
           },
@@ -371,21 +377,24 @@ window.NUTN_LESSONS = [
       },
     ],
     flashcards: [
-      { q: "R. S. Peters 提出的教育三大規準是哪三個？（哪兩個常當干擾選項？）", a: "合價值性、合認知性、合自願性（常混入「合社會性」或「普及性」當錯誤選項）。" },
-      { q: "「寒流沒穿外套就讓他自己承受感冒後果」與「高尚的野蠻人」反映哪位哲學家的教育觀？", a: "盧梭（Rousseau）的自然主義（自然懲罰後果與《愛彌兒》）。另記福祿貝爾言：「教育之道無他，惟愛與榜樣而已」。" },
-      { q: "Bourdieu 提出哪四種資本？「學歷與專業技能」屬於哪一種？", a: "經濟資本、文化資本、社會資本、象徵資本；學歷與專業技能屬於「文化資本」（制度化狀態）。" },
+      { q: "【純英文認臉測驗①】看到選項出現 F.W.A. Froebel / J.H. Pestalozzi / R. S. Peters 時，各自對應哪位學者與考點？", a: "Froebel（F→福）＝福祿貝爾「教育之道無他，惟愛與榜樣而已」；Pestalozzi＝裴斯塔洛齊「教育愛／直觀教學」；R. S. Peters＝皮德斯「教育三大規準：合價值性、合認知性、合自願性（不含合社會性、普及性）」。" },
+      { q: "【純英文認臉測驗②】題目只寫 Glaser (1963) 與 Gardner (1983) 時，各自是誰、有什麼核心內容？", a: "Glaser＝葛雷瑟「一般教學模式四步驟：教學目標→起點行為→教學活動→教學評量」；Gardner＝迦納／嘉納「八大多元智能（語文、數理邏輯、空間、肢體動覺、音樂、人際、內省、自然觀察，不含社會觀察智慧）」。" },
+      { q: "【純英文認臉測驗③】看到 Ausubel、Bandura、Erikson、Kohlberg、Vygotsky 時，如何一秒對應譯名與考點？", a: "Ausubel＝奧蘇貝爾（先備知識/前導組織）；Bandura＝班杜拉（觀察學習/成功經驗提升自我效能）；Erikson＝艾瑞克森（國小：勤奮進取 vs. 自貶自卑）；Kohlberg＝柯爾柏格/郭爾堡（道德三期六階，無道德具體期）；Vygotsky＝維高斯基（社會文化/鷹架/ZPD）。" },
+      { q: "R. S. Peters（皮德斯）提出的教育三大規準是哪三個？（哪兩個常當干擾選項？）", a: "合價值性、合認知性、合自願性（常混入「合社會性」或「普及性」當錯誤選項）。" },
+      { q: "「寒流沒穿外套就讓他自己承受感冒後果」與「高尚的野蠻人」反映哪位哲學家的教育觀？", a: "盧梭（Rousseau）的自然主義（自然懲罰後果與《愛彌兒》）。另記福祿貝爾（Froebel）言：「教育之道無他，惟愛與榜樣而已」。" },
+      { q: "Bourdieu（布迪厄）提出哪四種資本？「學歷與專業技能」屬於哪一種？", a: "經濟資本、文化資本、社會資本、象徵資本；學歷與專業技能屬於「文化資本」（制度化狀態）。" },
       { q: "「常模參照評量」與「標準參照評量」如何區分？把學生分為待關心/基礎/精熟是哪一種？", a: "常模比「排名／PR」；標準比「預設門檻」。分為待關心、基礎、精熟三等級屬於「標準參照評量」。" },
       { q: "「形成性評量」與「診斷性評量」有什麼差異？有「類別性評量」嗎？", a: "形成性檢查過程進度並調整教學；診斷性針對困難找病因。評量四大類為安置(預備)、形成、診斷、總結，沒有「類別性評量」。" },
-      { q: "心理防衛機轉中，「酸葡萄心理」屬於哪一種？「學科不好改在美術獲肯定」呢？", a: "酸葡萄＝合理化作用；學科不好改在美術找肯定＝補償作用。" },
-      { q: "Kounin 班級經營中，忽略一位學生的偏差行為導致全班效仿增加，稱為什麼效應？", a: "漣漪效應（Ripple Effect）。" },
-      { q: "Glaser（1963）一般教學模式四個步驟依序是什麼？直接教學法何時要說學習目標？", a: "教學目標 → 起點行為 → 教學活動 → 教學評量；直接教學法在課程「一開始」就要明確說明目標。" },
-      { q: "Gardner 多元智能理論八種智慧包含「社會觀察智慧」嗎？", a: "不包含！八大智慧為語文、數理邏輯、空間、肢體動覺、音樂、人際、內省、自然觀察者智慧。" },
-      { q: "操作制約中，「表現好免輪值日生」與「寫完作業才能看圖書」分別是什麼原理？", a: "免輪值日生＝負增強；先寫完作業再看圖書＝普力馬克原則。Pavlov 古典制約四要件是 UCS/UCR/CS/CR。" },
-      { q: "Bloom 認知領域教學目標包含「組織」嗎？「組織」屬於哪一個領域？", a: "不包含！「組織」屬於 Krathwohl 情意領域教學目標。認知領域修訂版為記憶、理解、應用、分析、評鑑、創造。" },
-      { q: "小南把杯水倒進水桶仍覺得杯水較多，這是皮亞傑哪一階段、什麼傾向？", a: "前運思期的「知覺集中傾向」（尚無保留概念）。具體運思期才具備去知覺集中、保留概念與遞移推理。" },
+      { q: "心理防衛機轉中，「酸葡萄心理」屬於哪一種？「學科不好改在美術獲肯定」呢？", a: "酸葡萄＝合理化作用（Rationalization）；學科不好改在美術找肯定＝補償作用（Compensation）。" },
+      { q: "Kounin（庫寧）班級經營中，忽略一位學生的偏差行為導致全班效仿增加，稱為什麼效應？", a: "漣漪效應（Ripple Effect）。" },
+      { q: "Glaser（1963，葛雷瑟）一般教學模式四個步驟依序是什麼？直接教學法何時要說學習目標？", a: "教學目標 → 起點行為 → 教學活動 → 教學評量；直接教學法在課程「一開始」就要明確說明目標。" },
+      { q: "Gardner（迦納）多元智能理論八種智慧包含「社會觀察智慧」嗎？", a: "不包含！八大智慧為語文、數理邏輯、空間、肢體動覺、音樂、人際、內省、自然觀察者智慧。" },
+      { q: "Skinner 操作制約中，「表現好免輪值日生」與「寫完作業才能看圖書」分別是什麼原理？", a: "免輪值日生＝負增強；先寫完作業再看圖書＝普力馬克原則（Premack principle）。Pavlov（巴夫洛夫）古典制約四要件是 UCS/UCR/CS/CR。" },
+      { q: "Bloom（布魯姆）認知領域教學目標包含「組織」嗎？「組織」屬於哪一個領域？", a: "不包含！「組織」屬於 Krathwohl（克拉斯霍爾）情意領域教學目標。認知領域修訂版為記憶、理解、應用、分析、評鑑、創造。" },
+      { q: "小南把杯水倒進水桶仍覺得杯水較多，這是 Piaget（皮亞傑）哪一階段、什麼傾向？", a: "前運思期的「知覺集中傾向」（尚無保留概念）。具體運思期才具備去知覺集中、保留概念與遞移推理。" },
       { q: "課程組織的四大規準是哪四個？（哪一個不是？）有「空白課程」這個分類嗎？", a: "繼續性、順序性、統整性、銜接性（不含「合理性」）；學校課程分正式、非正式、潛在、懸缺四種，沒有「空白課程」。" },
-      { q: "包里斯（Bowles）是結構功能論還是衝突論？哪個國家的中央教育行政採「中央集權制」？", a: "包里斯是衝突論（結構功能論為涂爾幹、派森斯、墨頓）；「日本」文部科學省屬中央集權制（德美屬地方分權）。" },
-      { q: "Goodlad 古德拉課程轉化五層次是什麼？運動會與學藝競賽屬哪一類課程？「學校應教卻未教」呢？", a: "理念 → 正式 → 知覺 → 運作 → 經驗課程（學生內化心得）；運動會／學藝競賽屬「非正式課程」；應教卻未教屬 Eisner「空無（懸缺）課程」。" },
+      { q: "Bowles（包里斯）是結構功能論還是衝突論？哪個國家的中央教育行政採「中央集權制」？", a: "包里斯（Bowles）是衝突論（結構功能論為涂爾幹 Durkheim、派森斯 Parsons、墨頓 Merton）；「日本」文部科學省屬中央集權制（德美屬地方分權）。" },
+      { q: "Goodlad（古德拉）課程轉化五層次是什麼？運動會與學藝競賽屬哪一類課程？「學校應教卻未教」呢？", a: "理念 → 正式 → 知覺 → 運作 → 經驗課程（學生內化心得）；運動會／學藝競賽屬「非正式課程」；應教卻未教屬 Eisner（艾斯納）「空無（懸缺）課程」。" },
     ],
     references: [
       { name: "南大官方推薦書目：Robert E. Slavin（2021）", url: "", desc: "《教育心理學：理論與實際》（4 版，張文哲譯，學富文化）。" },
