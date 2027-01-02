@@ -4,6 +4,8 @@
   const MICRO_TRACKS = window.NUTN_MICRO_TRACKS || [];
   const MATH_WORKBOOK = window.NUTN_MATH_WORKBOOK || [];
   const MATH_FIGURES = window.NUTN_MATH_FIGURES || {};
+  const SCHOLARS = window.NUTN_SCHOLARS || [];
+  const renderScholarPortrait = window.renderScholarPortraitSvg || (() => "");
   const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
   const OPT_KEYS = ["A", "B", "C", "D"];
 
@@ -60,6 +62,14 @@
   let mathWbModule = "ALL";
   let mathWbGroupId = "ALL";
   let mathWbShowAns = true;
+
+  // Hall of Scholars state
+  let scholarCategory = "ALL";
+  let scholarSource = "ALL";
+  let scholarEngOnly = false;
+  let scholarExpandAll = false;
+  let scholarSearch = "";
+  let activeScholarId = null;
 
   // Pomodoro state (25:00 = 1500 sec)
   let pomoSeconds = 1500;
@@ -317,7 +327,15 @@
             <p class="chapter-weight">${esc(step.weightNote)}</p>
             <div class="mnemonic-box lesson-content">${step.mnemonic}</div>
             ${
-              step.id === "step4"
+              step.id === "step2"
+                ? `<div class="wb-promo-banner no-print">
+                     <div>
+                       <strong>🏛️ 人名跟流派容易搞混嗎？</strong>
+                       <span>我們已整理好本教材＋歷屆題庫共 <strong>66 位教育名人</strong>的專屬畫像、生平故事與純英文考點提醒！</span>
+                     </div>
+                     <button type="button" class="btn btn-primary btn-sm" data-open-scholars="ALL">開啟教育名人堂 (66 位) →</button>
+                   </div>`
+                : step.id === "step4"
                 ? `<div class="wb-promo-banner no-print">
                      <div>
                        <strong>📐 想直接「以題代學」？</strong>
@@ -521,6 +539,13 @@
 
     $$("[data-open-mathbook]").forEach((btn) => {
       btn.addEventListener("click", () => openMathWorkbook(btn.dataset.openMathbook || "ALL", "ALL"));
+    });
+
+    $$("[data-open-scholars]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        scholarCategory = btn.dataset.openScholars || "ALL";
+        switchTab("scholars");
+      });
     });
   }
 
@@ -1693,6 +1718,7 @@
     if (tabName === "learn") renderStudyStudio();
     if (tabName === "bank") renderBankSection();
     if (tabName === "pdfs") renderPdfLibrary();
+    if (tabName === "scholars") renderScholarsHall();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
@@ -2580,6 +2606,30 @@
     });
 
     document.addEventListener("keydown", (e) => {
+      if (activeScholarId) {
+        if (e.key === "Escape") {
+          activeScholarId = null;
+          renderScholarModal();
+          return;
+        }
+        if (e.key === "ArrowLeft") {
+          const prevBtn = $("#btn-scholar-prev");
+          if (prevBtn && !prevBtn.disabled) {
+            e.preventDefault();
+            prevBtn.click();
+          }
+          return;
+        }
+        if (e.key === "ArrowRight") {
+          const nextBtn = $("#btn-scholar-next");
+          if (nextBtn && !nextBtn.disabled) {
+            e.preventDefault();
+            nextBtn.click();
+          }
+          return;
+        }
+      }
+
       if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") return;
 
       // Teaching slide navigation in Tab 1 (30-day micro-learning)
@@ -2620,6 +2670,355 @@
         $("#btn-next-q").click();
       }
     });
+  }
+
+  // =========================================================
+  // HALL OF SCHOLARS (教育名人堂 66 位人物專頁)
+  // =========================================================
+  const scholarQuestionsCache = new Map();
+  function getScholarQuestions(scholar) {
+    if (scholarQuestionsCache.has(scholar.id)) return scholarQuestionsCache.get(scholar.id);
+    const terms = scholar.matchTerms || [scholar.nameZh, scholar.shortEn];
+    const matched = QUESTIONS.filter((q) => {
+      if (q.subject !== "教育理念與實務") return false;
+      const hay = `${q.stem} ${q.options.join(" ")} ${q.explanation || ""}`;
+      return terms.some((t) => {
+        if (/^[A-Za-z.\s]+$/.test(t)) {
+          const escaped = t.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          return new RegExp(`\\b${escaped}\\b`, "i").test(hay);
+        }
+        return hay.includes(t);
+      });
+    });
+    scholarQuestionsCache.set(scholar.id, matched);
+    return matched;
+  }
+
+  function getFilteredScholars() {
+    const q = scholarSearch.trim().toLowerCase();
+    return SCHOLARS.filter((s) => {
+      if (scholarCategory !== "ALL" && s.category !== scholarCategory) return false;
+      if (scholarSource !== "ALL" && s.sourceBadge !== scholarSource) return false;
+      if (scholarEngOnly && !s.engExamAlert) return false;
+      if (q) {
+        const blob = `${s.nameZh} ${s.nameEn} ${s.shortEn} ${s.categoryLabel} ${s.nationality} ${s.oneLiner} ${s.quote} ${s.achievements.join(" ")} ${s.story}`.toLowerCase();
+        if (!blob.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderScholarsGridAndCount() {
+    const gridWrap = $("#scholars-grid-wrap");
+    const countLabel = $("#scholars-count-label");
+    if (!gridWrap) return;
+
+    const filtered = getFilteredScholars();
+    if (countLabel) {
+      countLabel.innerHTML = `目前顯示：<strong>${filtered.length}</strong> / ${SCHOLARS.length} 位教育名人`;
+    }
+
+    if (!filtered.length) {
+      gridWrap.innerHTML = `<div class="panel-card" style="text-align:center; padding:32px; color:var(--ink-muted);">找不到符合條件的教育名人，請試著清除關鍵字或切換領域篩選。</div>`;
+      return;
+    }
+
+    const cardsHtml = filtered
+      .map((s) => {
+        const relatedQs = getScholarQuestions(s);
+        const expandedHtml = scholarExpandAll
+          ? `
+            <div class="scholar-expanded-body">
+              <div class="scholar-quote-mini">${esc(s.quote)}</div>
+              <div>
+                <strong>📌 重要事蹟與教育考點：</strong>
+                <ul class="scholar-bullets">
+                  ${s.achievements.map((a) => `<li>${esc(a)}</li>`).join("")}
+                </ul>
+              </div>
+              <div class="scholar-story-mini">
+                <strong>📖 人物故事與典故：</strong>${esc(s.story)}
+              </div>
+            </div>
+          `
+          : "";
+
+        return `
+          <article class="scholar-card" data-scholar-card="${esc(s.id)}">
+            <div class="scholar-card-top">
+              <div class="scholar-portrait-wrap">
+                ${renderScholarPortrait(s)}
+              </div>
+              <div class="scholar-head-meta">
+                <div class="scholar-badges">
+                  <span class="tag ${s.sourceBadge === "教材核心" ? "tag-teal" : "tag-muted"}">${esc(s.sourceBadge)}</span>
+                  <span class="tag tag-amber">${esc(s.categoryLabel)}</span>
+                  ${s.engExamAlert ? `<span class="tag tag-eng-alert">⚠️ 曾考純英文</span>` : ""}
+                </div>
+                <h3 class="scholar-name-zh">${esc(s.nameZh)}</h3>
+                <div class="scholar-name-en">${esc(s.nameEn)}</div>
+                <div class="scholar-life">${esc(s.nationality)} · ${esc(s.years)}</div>
+              </div>
+            </div>
+            <p class="scholar-oneliner">${esc(s.oneLiner)}</p>
+            ${expandedHtml}
+            <div class="scholar-card-actions no-print">
+              <span class="scholar-q-count">${relatedQs.length ? `歷屆相關考題：${relatedQs.length} 題` : "教材必背／書目代表"}</span>
+              <button type="button" class="btn btn-secondary btn-xs" data-open-scholar="${esc(s.id)}">
+                🖼️ 看畫像詳解與故事 →
+              </button>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    gridWrap.innerHTML = `<div class="scholars-grid ${scholarExpandAll ? "expanded-view" : ""}">${cardsHtml}</div>`;
+
+    $$("[data-open-scholar]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeScholarId = btn.dataset.openScholar;
+        renderScholarModal();
+      });
+    });
+  }
+
+  function renderScholarModal() {
+    const existing = $("#scholar-modal-root");
+    if (existing) existing.remove();
+    if (!activeScholarId) return;
+
+    const list = getFilteredScholars();
+    const pool = list.some((x) => x.id === activeScholarId) ? list : SCHOLARS;
+    const idx = pool.findIndex((x) => x.id === activeScholarId);
+    const s = pool[idx];
+    if (!s) return;
+
+    const prevS = idx > 0 ? pool[idx - 1] : null;
+    const nextS = idx < pool.length - 1 ? pool[idx + 1] : null;
+    const relatedQs = getScholarQuestions(s);
+
+    const qChipsHtml = relatedQs.length
+      ? `
+        <div class="scholar-q-chips">
+          ${relatedQs
+            .slice(0, 12)
+            .map((q) => `<span class="q-id-badge">${esc(q.id)}</span>`)
+            .join("")}
+          ${relatedQs.length > 12 ? `<span class="tag tag-muted">…等共 ${relatedQs.length} 題</span>` : ""}
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-scholar-quiz">
+          🎯 立即演練「${esc(s.nameZh)}」相關歷屆試題（${relatedQs.length} 題）
+        </button>
+      `
+      : `<p style="font-size:13.5px; color:var(--ink-muted); margin:0;">此學者目前主要出現於系統教材核心概念、指定書目或科學學習法，暫無單獨命題題號。</p>`;
+
+    const modalRoot = document.createElement("div");
+    modalRoot.id = "scholar-modal-root";
+    modalRoot.className = "scholar-modal-backdrop no-print";
+    modalRoot.innerHTML = `
+      <div class="scholar-modal" role="dialog" aria-modal="true" aria-label="${esc(s.nameZh)} 詳細介紹">
+        <div class="scholar-modal-head">
+          <div class="scholar-portrait-wrap">
+            ${renderScholarPortrait(s)}
+          </div>
+          <div style="flex:1; min-width:0; padding-right:28px;">
+            <div class="scholar-badges">
+              <span class="tag ${s.sourceBadge === "教材核心" ? "tag-teal" : "tag-muted"}">${esc(s.sourceBadge)}</span>
+              <span class="tag tag-amber">${esc(s.categoryLabel)}</span>
+              ${s.engExamAlert ? `<span class="tag tag-eng-alert">⚠️ 南大曾考純英文：${esc(s.shortEn)}</span>` : ""}
+            </div>
+            <h3 class="scholar-name-zh" style="font-size:23px;">${esc(s.nameZh)}</h3>
+            <div class="scholar-name-en" style="font-size:14.5px;">${esc(s.nameEn)}（考題常見寫法：${esc(s.shortEn)}）</div>
+            <div class="scholar-life" style="font-size:13px;">${esc(s.nationality)} · ${esc(s.years)}</div>
+          </div>
+          <button type="button" class="scholar-modal-close" id="btn-scholar-modal-close" aria-label="關閉">✕</button>
+        </div>
+
+        <div class="scholar-modal-body">
+          <div class="scholar-modal-quote">${esc(s.quote)}</div>
+
+          <div class="scholar-modal-section">
+            <h4>🔑 一句話秒記</h4>
+            <p style="margin:0; font-size:14.5px; line-height:1.65; color:var(--ink);">${esc(s.oneLiner)}</p>
+          </div>
+
+          <div class="scholar-modal-section">
+            <h4>📌 重要事蹟與教育貢獻（考前必抓）</h4>
+            <ul class="scholar-bullets" style="font-size:14px; line-height:1.7;">
+              ${s.achievements.map((a) => `<li>${esc(a)}</li>`).join("")}
+            </ul>
+          </div>
+
+          <div class="scholar-modal-section">
+            <h4>📖 人物小故事與經典實驗／典故</h4>
+            <div class="scholar-story-box">${esc(s.story)}</div>
+          </div>
+
+          <div class="scholar-modal-section">
+            <h4>📝 十年歷屆題庫關聯</h4>
+            ${qChipsHtml}
+          </div>
+        </div>
+
+        <div class="scholar-modal-foot">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-scholar-prev" ${prevS ? "" : "disabled"}>
+            ← ${prevS ? esc(prevS.nameZh) : "已是第一位"}
+          </button>
+          <span style="font-size:12.5px; color:var(--ink-muted);">第 ${idx + 1} / ${pool.length} 位（可用 ← → 鍵切換）</span>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-scholar-next" ${nextS ? "" : "disabled"}>
+            ${nextS ? esc(nextS.nameZh) : "已是最後一位"} →
+          </button>
+        </div>
+      </div>
+    `;
+
+    document.body.appendChild(modalRoot);
+
+    modalRoot.addEventListener("click", (e) => {
+      if (e.target === modalRoot) {
+        activeScholarId = null;
+        renderScholarModal();
+      }
+    });
+    $("#btn-scholar-modal-close").addEventListener("click", () => {
+      activeScholarId = null;
+      renderScholarModal();
+    });
+    if (prevS) {
+      $("#btn-scholar-prev").addEventListener("click", () => {
+        activeScholarId = prevS.id;
+        renderScholarModal();
+      });
+    }
+    if (nextS) {
+      $("#btn-scholar-next").addEventListener("click", () => {
+        activeScholarId = nextS.id;
+        renderScholarModal();
+      });
+    }
+    const quizBtn = $("#btn-scholar-quiz");
+    if (quizBtn && relatedQs.length) {
+      quizBtn.addEventListener("click", () => {
+        activeScholarId = null;
+        renderScholarModal();
+        startQuiz({
+          title: `教育名人特訓：${s.nameZh} (${s.shortEn})`,
+          mode: "custom",
+          questions: relatedQs,
+          instant: true,
+        });
+      });
+    }
+  }
+
+  function renderScholarsHall() {
+    const container = $("#scholars-container");
+    if (!container) return;
+
+    const cats = [
+      { id: "ALL", label: "全部名人" },
+      { id: "philosophy", label: "教育哲學與倫理" },
+      { id: "psychology", label: "教育心理與發展" },
+      { id: "pedagogy", label: "教學與課程評量" },
+      { id: "sociology", label: "教育社會學與行政" },
+      { id: "contemporary", label: "數位與學習法" },
+      { id: "exam_ext", label: "歷屆試題延伸" },
+    ];
+
+    const catPillsHtml = cats
+      .map((c) => {
+        const cnt = c.id === "ALL" ? SCHOLARS.length : SCHOLARS.filter((s) => s.category === c.id).length;
+        return `<button type="button" class="pill-btn ${scholarCategory === c.id ? "active" : ""}" data-sch-cat="${c.id}">${esc(c.label)} (${cnt})</button>`;
+      })
+      .join("");
+
+    const engCount = SCHOLARS.filter((s) => s.engExamAlert).length;
+    const coreCount = SCHOLARS.filter((s) => s.sourceBadge === "教材核心").length;
+    const extCount = SCHOLARS.filter((s) => s.sourceBadge === "題庫延伸").length;
+
+    container.innerHTML = `
+      <div class="scholars-control-card no-print">
+        <div class="scholars-hero-row">
+          <div>
+            <h2>🏛️ 教育名人堂（系統教材 ${coreCount} 位 ＋ 歷屆試題延伸 ${extCount} 位 ＝ 共 ${SCHOLARS.length} 位）</h2>
+            <p class="scholars-hero-sub">每位學者皆附專屬向量畫像、名言金句、必考事蹟與生平故事；用「人物故事」記住理論，考場上看到英文名字也能秒速對號入座！</p>
+          </div>
+          <div class="scholars-top-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-scholars-expand">
+              ${scholarExpandAll ? "🗂️ 收合為精簡畫像牆" : "📖 全部展開事蹟與故事"}
+            </button>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-scholars-print">🖨️ 列印教育名人圖鑑</button>
+          </div>
+        </div>
+
+        <div class="scholars-filter-row">${catPillsHtml}</div>
+
+        <div class="scholars-toolbar">
+          <div class="scholars-search-wrap">
+            <input type="search" id="scholar-search-input" class="scholars-search-input" placeholder="搜尋中文/英文名、理論或故事（例：Peters、鷹架、漣漪、可汗…）" value="${esc(scholarSearch)}" />
+            <label class="checkbox-label">
+              <input type="checkbox" id="scholar-eng-only" ${scholarEngOnly ? "checked" : ""} />
+              ⚠️ 只看曾考純英文（${engCount} 位）
+            </label>
+            <select id="scholar-source-select" class="select-sm" style="padding:5px 10px; border:1px solid var(--border); border-radius:8px; font:inherit; font-size:13px;">
+              <option value="ALL" ${scholarSource === "ALL" ? "selected" : ""}>收錄來源：全部 (${SCHOLARS.length})</option>
+              <option value="教材核心" ${scholarSource === "教材核心" ? "selected" : ""}>僅教材核心 (${coreCount})</option>
+              <option value="題庫延伸" ${scholarSource === "題庫延伸" ? "selected" : ""}>僅歷屆題庫延伸 (${extCount})</option>
+            </select>
+          </div>
+          <span class="bank-summary" id="scholars-count-label"></span>
+        </div>
+      </div>
+
+      <header class="print-handout-header scholars-print-header">
+        <div class="print-handout-badges">
+          <span class="tag tag-teal">臺南大學國小教程甄試 — 教育名人圖鑑</span>
+          <span class="tag tag-muted">共 ${SCHOLARS.length} 位教育哲學／心理／社會與教學名人</span>
+        </div>
+        <h2>教育名人堂：專屬畫像、核心事蹟與故事總整理</h2>
+        <p class="print-handout-sub">含系統教材 ${coreCount} 位核心學者與歷屆試題延伸 ${extCount} 位代表人物（標註 ⚠️ 為南大曾考純英文姓名之高頻學者）。</p>
+      </header>
+
+      <div id="scholars-grid-wrap"></div>
+    `;
+
+    $$("[data-sch-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        scholarCategory = btn.dataset.schCat;
+        renderScholarsHall();
+      });
+    });
+
+    $("#scholar-search-input").addEventListener("input", (e) => {
+      scholarSearch = e.target.value;
+      renderScholarsGridAndCount();
+    });
+
+    $("#scholar-eng-only").addEventListener("change", (e) => {
+      scholarEngOnly = e.target.checked;
+      renderScholarsGridAndCount();
+    });
+
+    $("#scholar-source-select").addEventListener("change", (e) => {
+      scholarSource = e.target.value;
+      renderScholarsGridAndCount();
+    });
+
+    $("#btn-scholars-expand").addEventListener("click", () => {
+      scholarExpandAll = !scholarExpandAll;
+      renderScholarsHall();
+    });
+
+    $("#btn-scholars-print").addEventListener("click", () => {
+      if (!scholarExpandAll) {
+        scholarExpandAll = true;
+        renderScholarsHall();
+      }
+      setTimeout(() => window.print(), 60);
+    });
+
+    renderScholarsGridAndCount();
   }
 
   init();

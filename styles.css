@@ -2840,6 +2840,43 @@ select:focus, input[type="search"]:focus {
     break-inside: avoid;
     page-break-inside: avoid;
   }
+
+  .scholars-control-card,
+  .scholar-modal-backdrop,
+  .scholar-card-actions {
+    display: none !important;
+  }
+
+  .scholars-print-header {
+    display: block !important;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1.5px solid #0f766e;
+  }
+
+  .scholars-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .scholars-grid.expanded-view {
+    grid-template-columns: 1fr !important;
+  }
+
+  .scholar-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    padding: 9px 11px !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .scholar-portrait-svg {
+    width: 72px !important;
+    height: 79px !important;
+  }
 }
 
 /* =========================================================
@@ -3161,5 +3198,366 @@ select:focus, input[type="search"]:focus {
   padding: 3px 9px;
   border-radius: 6px;
   white-space: nowrap;
+}
+
+/* =========================================================
+   HALL OF SCHOLARS (教育名人堂 66 位人物圖鑑)
+   ========================================================= */
+.scholars-control-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.scholars-hero-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.scholars-hero-row h2 {
+  font-family: "Noto Serif TC", serif;
+  font-size: 21px;
+  margin: 0 0 4px;
+  color: var(--ink);
+}
+
+.scholars-hero-sub {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.scholars-top-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.scholars-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+}
+
+.scholars-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+}
+
+.scholars-search-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 320px;
+}
+
+.scholars-search-input {
+  flex: 1 1 220px;
+  max-width: 340px;
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 13.5px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.scholars-search-input:focus {
+  outline: none;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+}
+
+.scholars-print-header {
+  display: none;
+}
+
+.scholars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 16px;
+}
+
+.scholars-grid.expanded-view {
+  grid-template-columns: repeat(auto-fill, minmax(460px, 1fr));
+}
+
+.scholar-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px 16px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.scholar-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  border-color: #99f6e4;
+}
+
+.scholar-card-top {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.scholar-portrait-wrap {
+  flex-shrink: 0;
+  filter: drop-shadow(0 3px 6px rgba(15, 23, 42, 0.09));
+}
+
+.scholar-portrait-svg {
+  display: block;
+  width: 92px;
+  height: 101px;
+}
+
+.scholar-head-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.scholar-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
+.tag-eng-alert {
+  background: #fee2e2;
+  color: #991b1b;
+  font-weight: 700;
+}
+
+.scholar-name-zh {
+  font-family: "Noto Serif TC", serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.scholar-name-en {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--teal-dark);
+  margin-top: 2px;
+}
+
+.scholar-life {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.scholar-oneliner {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #334155;
+  margin: 0;
+}
+
+.scholar-expanded-body {
+  border-top: 1px dashed var(--border);
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.scholar-quote-mini {
+  background: #fefce8;
+  border-left: 3px solid var(--amber);
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-style: italic;
+  color: #78350f;
+}
+
+.scholar-bullets {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--ink);
+}
+
+.scholar-bullets li {
+  margin-bottom: 3px;
+}
+
+.scholar-story-mini {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  color: #334155;
+}
+
+.scholar-card-actions {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.scholar-q-count {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+/* Scholar Detail Modal */
+.scholar-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(15, 23, 42, 0.56);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.scholar-modal {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+  width: 100%;
+  max-width: 760px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.scholar-modal-head {
+  padding: 18px 22px;
+  background: linear-gradient(135deg, #f8fafc 0%, #f0fdfa 100%);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  position: relative;
+}
+
+.scholar-modal-head .scholar-portrait-svg {
+  width: 112px;
+  height: 123px;
+}
+
+.scholar-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--ink);
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scholar-modal-close:hover {
+  background: #fee2e2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.scholar-modal-body {
+  padding: 20px 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.scholar-modal-section h4 {
+  font-family: "Noto Serif TC", serif;
+  font-size: 15.5px;
+  color: var(--teal-dark);
+  margin: 0 0 7px;
+}
+
+.scholar-modal-quote {
+  background: #fefce8;
+  border: 1px solid #fde68a;
+  border-left: 4px solid var(--amber);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #78350f;
+  line-height: 1.6;
+}
+
+.scholar-story-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 15px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #1e293b;
+}
+
+.scholar-q-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.scholar-modal-foot {
+  padding: 12px 22px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 600px) {
+  .scholar-modal-head {
+    flex-direction: column;
+    text-align: center;
+  }
+  .scholar-badges {
+    justify-content: center;
+  }
 }
 
