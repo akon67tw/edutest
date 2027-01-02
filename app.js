@@ -118,7 +118,7 @@
       : "—";
     $("#quick-stats").innerHTML = `
       <div class="stat-chip"><strong>${QUESTIONS.length}</strong><span>國小教程總題數</span></div>
-      <div class="stat-chip"><strong>5 年</strong><span>111–115 學年度</span></div>
+      <div class="stat-chip"><strong>10 年</strong><span>106–115 學年度</span></div>
       <div class="stat-chip"><strong>${historyList.length}</strong><span>已完成測驗</span></div>
       <div class="stat-chip"><strong>${avgPct === "—" ? "—" : avgPct + "%"}</strong><span>平均正確率</span></div>
     `;
@@ -386,11 +386,11 @@
         <header class="print-handout-header">
           <div class="print-handout-badges">
             <span class="tag tag-teal">完整學習講義（可 A4 列印）</span>
-            <span class="tag tag-muted">國立臺南大學 國小教程甄選 · 111–115 歷屆 250 題全收錄</span>
+            <span class="tag tag-muted">國立臺南大學 國小教程甄選 · 106–115 歷屆 ${QUESTIONS.length} 題全收錄</span>
           </div>
           <h2>國立臺南大學國小教育學程甄選 — 系統化完整學習講義</h2>
           <p class="print-handout-sub">
-            全書共 ${LESSONS.length} 大步驟、涵蓋教育理念與實務（100 題）、國語文（75 題）、數學（75 題）與 ${totalFlashcards} 張主動回憶翻卡（已展開完整解答，直接按瀏覽器列印或上方「列印全部講義」即可輸出 A4 紙本／PDF）。
+            全書共 ${LESSONS.length} 大步驟、涵蓋教育理念與實務（200 題）、國語文（150 題）、數學（150 題）與 ${totalFlashcards} 張主動回憶翻卡（已展開完整解答，直接按瀏覽器列印或上方「列印全部講義」即可輸出 A4 紙本／PDF）。
           </p>
           <div class="print-toc">${tocHtml}</div>
         </header>
@@ -610,6 +610,116 @@
       fileName: "111_2.pdf",
     },
     {
+      id: "110_1",
+      year: "110 學年度",
+      category: "歷屆試題",
+      officialName: "110學年度(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160359.pdf",
+      localPath: "assets/pdfs/110_1.pdf",
+      fileName: "110_1.pdf",
+    },
+    {
+      id: "110_2",
+      year: "110 學年度",
+      category: "歷屆試題",
+      officialName: "110學年度(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160422.pdf",
+      localPath: "assets/pdfs/110_2.pdf",
+      fileName: "110_2.pdf",
+    },
+    {
+      id: "109_1",
+      year: "109 學年度",
+      category: "歷屆試題",
+      officialName: "109學年(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160445.pdf",
+      localPath: "assets/pdfs/109_1.pdf",
+      fileName: "109_1.pdf",
+    },
+    {
+      id: "109_2",
+      year: "109 學年度",
+      category: "歷屆試題",
+      officialName: "109學年(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160501.pdf",
+      localPath: "assets/pdfs/109_2.pdf",
+      fileName: "109_2.pdf",
+    },
+    {
+      id: "108_1",
+      year: "108 學年度",
+      category: "歷屆試題",
+      officialName: "108學年(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160520.pdf",
+      localPath: "assets/pdfs/108_1.pdf",
+      fileName: "108_1.pdf",
+    },
+    {
+      id: "108_2",
+      year: "108 學年度",
+      category: "歷屆試題",
+      officialName: "108學年(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160556.pdf",
+      localPath: "assets/pdfs/108_2.pdf",
+      fileName: "108_2.pdf",
+    },
+    {
+      id: "107_1",
+      year: "107 學年度",
+      category: "歷屆試題",
+      officialName: "107學年(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160614.pdf",
+      localPath: "assets/pdfs/107_1.pdf",
+      fileName: "107_1.pdf",
+    },
+    {
+      id: "107_2",
+      year: "107 學年度",
+      category: "歷屆試題",
+      officialName: "107學年(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160633.pdf",
+      localPath: "assets/pdfs/107_2.pdf",
+      fileName: "107_2.pdf",
+    },
+    {
+      id: "106_1",
+      year: "106 學年度",
+      category: "歷屆試題",
+      officialName: "106學年(第1卷)",
+      desc: "教育理念與實務（1–20題）＋ 國語文（21–35題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160650.pdf",
+      localPath: "assets/pdfs/106_1.pdf",
+      fileName: "106_1.pdf",
+    },
+    {
+      id: "106_2",
+      year: "106 學年度",
+      category: "歷屆試題",
+      officialName: "106學年(第2卷)",
+      desc: "國小教程數學（1–15題）",
+      sourcePage: "https://phpweb4.nutn.edu.tw/cte/teaching13.html",
+      sourceUrl: "https://phpweb4.nutn.edu.tw/cte/download/teachingFile_20211027160709.pdf",
+      localPath: "assets/pdfs/106_2.pdf",
+      fileName: "106_2.pdf",
+    },
+    {
       id: "books_115",
       year: "115 學年度",
       category: "官方參考書目",
@@ -663,7 +773,7 @@
       <div class="review-header-card">
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:12px;">
           <div>
-            <h2>國小教程原始 PDF 試卷與抓取來源一覽（111–115 學年度）</h2>
+            <h2>國小教程原始 PDF 試卷與抓取來源一覽（106–115 學年度）</h2>
             <p style="margin-bottom:6px;">所有試卷與書單皆已備份於本網站 <code>assets/pdfs/</code>，可直接於下方預覽原卷，或點擊「原始抓取網址」開啟國立臺南大學官網原檔。</p>
             <p style="margin-bottom:0; font-size:13.5px; color:var(--ink-muted);">
               來源頁面一：<a href="https://phpweb4.nutn.edu.tw/cte/teaching13.html" target="_blank" rel="noopener">國立臺南大學師資培育中心－學程甄試試題（teaching13.html）</a> ｜ 
@@ -816,7 +926,7 @@
         kind: "cover",
         badge: `Day ${dayObj.day} · 對應系統教材 ${dayObj.sectionRef}`,
         title: dayObj.title,
-        subtitle: `本單元完整收錄系統教材 ${dayObj.sectionRef} 未精簡內容（對應南大 111–115 歷屆 ${dayObj.allIds.length} 題），共拆成 ${totalTeachingSlides} 張投影片，一頁專心看懂一個圖解、表格或考點！`,
+        subtitle: `本單元完整收錄系統教材 ${dayObj.sectionRef} 未精簡內容（對應南大 106–115 歷屆 ${dayObj.allIds.length} 題），共拆成 ${totalTeachingSlides} 張投影片，一頁專心看懂一個圖解、表格或考點！`,
         toc: [
           ...contentSlides.map((c, i) => `${i + 1}. ${c.title}`),
           ...(hasRecap ? [`${contentSlides.length + 1}. 速記口訣與隨堂翻卡`] : []),
@@ -1261,10 +1371,11 @@
       `;
     }
 
+    const totalFcAll = LESSONS.reduce((s, st) => s + (st.flashcards ? st.flashcards.length : 0), 0);
     const learnBtnLabel =
       current.type === "lesson"
         ? `📖 在完整系統講義開啟 ${current.sectionRef} →`
-        : "📖 查看完整系統教材與 52 張翻卡 →";
+        : `📖 查看完整系統教材與 ${totalFcAll} 張翻卡 →`;
 
     const totalDoneAll = MICRO_TRACKS.reduce((sum, t) => sum + getTrackDoneSet(t.id).size, 0);
 
@@ -1273,7 +1384,7 @@
         <div class="micro-top-card">
           <div class="micro-top-head">
             <div>
-              <h2>三科獨立 30 天微嚼學習（每天每科只要 2–5 題）</h2>
+              <h2>三科獨立 30 天微嚼學習（106–115 十年 ${QUESTIONS.length} 題全覆蓋）</h2>
               <p class="micro-top-sub">教育、國文、數學各自獨立 30 天打卡！每日講義直接切分「2. 系統教材」完整段落（含完整表格、SVG 圖解與翻卡），完全不精簡。</p>
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
@@ -1921,11 +2032,13 @@
       listEl.innerHTML = `
         <div class="study-section table-scroll">
           <div class="study-section-head">
-            <h3>國小教程官方試題疑義與更正紀錄表（111–115 學年度第 1、2 卷）</h3>
+            <h3>國小教程官方試題疑義與更正紀錄表（106–115 學年度第 1、2 卷）</h3>
           </div>
           <table class="study-table">
             <thead><tr><th>學年度</th><th>卷別與題號</th><th>官方釋疑公告結果</th><th>系統計分方式</th></tr></thead>
             <tbody>
+              <tr><td>108 學年度</td><td>第 1 卷第 6 題</td><td>皮亞傑同化概念題幹語意爭議，本題「送分」</td><td>送分（選任一選項均計分）</td></tr>
+              <tr><td>109 學年度</td><td>第 1 卷第 11、12 題</td><td>維果斯基 ZPD／鷹架理論題組選項爭議，兩題「送分」</td><td>送分（選任一選項均計分）</td></tr>
               <tr><td>111 學年度</td><td>第 1 卷第 7 題</td><td>答案更改為「C」</td><td>正解為 C</td></tr>
               <tr><td>111 學年度</td><td>第 2 卷第 5 題</td><td>題目算式有誤，本題「送分」</td><td>送分（選任一選項均計分）</td></tr>
               <tr><td>112 學年度</td><td>第 1 卷第 10 題</td><td>答案更改為「B、C」皆可</td><td>選 B 或 C 皆計為答對</td></tr>
