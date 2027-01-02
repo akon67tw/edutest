@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='36' font-family='sans-serif' font-weight='700'%3E%E5%8D%97%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <header class="site-header">
@@ -181,6 +181,7 @@
             </div>
 
             <button type="button" class="btn btn-secondary btn-full" id="btn-start-custom">開始主題練習</button>
+            <button type="button" class="btn btn-ghost btn-full" id="btn-quiz-to-mathbook" style="margin-top:8px;">📐 依同概念題型集中練習數學（150 題分類題本）→</button>
           </div>
         </div>
       </div>
@@ -239,7 +240,7 @@
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
           <div>
             <h2>國小教程歷屆題庫與錯題本（500 題）</h2>
-            <p style="margin-bottom:0;">可搜尋 106–115 學年度第 1 卷與第 2 卷考古題，或集中複習做錯與收藏的題目。</p>
+            <p style="margin-bottom:0;">可搜尋 106–115 學年度第 1 卷與第 2 卷考古題，切換「數學題型題本」依概念集中刷題，或複習錯題與收藏題。</p>
           </div>
           <div class="review-actions">
             <button type="button" class="btn btn-primary btn-sm" id="btn-quiz-wrong">錯題集中重練</button>
@@ -249,6 +250,7 @@
         </div>
         <div class="review-tabs" style="margin-top:14px; margin-bottom:0;">
           <button type="button" class="pill-btn active" data-bview="all">全部題庫 (500)</button>
+          <button type="button" class="pill-btn" data-bview="mathbook">📐 數學題型題本 (150)</button>
           <button type="button" class="pill-btn" data-bview="wrong">錯題本 (<span id="wrong-count-pill">0</span>)</button>
           <button type="button" class="pill-btn" data-bview="bookmarks">已收藏 (<span id="bookmark-count-pill">0</span>)</button>
           <button type="button" class="pill-btn" data-bview="history">測驗紀錄 (<span id="history-count-pill">0</span>)</button>
@@ -306,9 +308,10 @@
     </div>
   </footer>
 
-  <script src="data/questions.js?v=10"></script>
-  <script src="lessons.js?v=10"></script>
-  <script src="micro-lessons.js?v=10"></script>
-  <script src="app.js?v=10"></script>
+  <script src="data/questions.js?v=11"></script>
+  <script src="lessons.js?v=11"></script>
+  <script src="micro-lessons.js?v=11"></script>
+  <script src="math-workbook.js?v=11"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>

@@ -239,12 +239,12 @@ window.NUTN_MICRO_TRACKS = [
               [
                 "<strong>學習領域數量與名稱</strong>",
                 "<strong>七大學習領域</strong>（語文、數學、社會、自然與生活科技、藝術與人文、健康與體育、綜合活動）— <strong>不含「科技／資訊科技領域」</strong>（107-1-01、109-1-06）。",
-                "<strong>八大領域</strong>（語文、數學、社會、自然科學、藝術、綜合活動、科技、健康與體育；⚠️ 無「<strong>人文領域</strong>」110-1-20！國小不列科技，國中起列部定）。小一至高中領域名稱<strong>連貫一致</strong>（107-1-16、109-1-10）。"
+                "<strong>八大領域</strong>（語文、數學、社會、自然科學、藝術、綜合活動、科技、健康與體育；⚠️ 無「<strong>人文領域</strong>」110-1-20、無「自然與生活科技」111-1-06！<strong>國小階段不單列科技領域</strong>，國中第 4 階段起才列部定 111-1-05）。小一至高中領域名稱連貫一致（107-1-16、109-1-10）。"
               ],
               [
                 "<strong>法定融入議題</strong>",
                 "<strong>七大議題</strong>：性別平等、環境、資訊、家政、人權、生涯發展、海洋（⚠️ <strong>不含「國際教育」</strong>，107-1-06）。",
-                "<strong>19 項法定議題</strong>：加入國際、原住民族、科技、能源、安全、防災、閱讀、戶外等（不含「食農教育」，114-1-01）。"
+                "<strong>19 項法定議題</strong>：加入國際、原住民族、多元文化、科技、能源、安全、防災、閱讀、戶外等（⚠️ 不含「食農教育」114-1-01，亦無「<strong>多元民族教育</strong>」113-1-07！）。"
               ],
               [
                 "<strong>節數與彈性學習</strong>",
@@ -316,7 +316,7 @@ window.NUTN_MICRO_TRACKS = [
               [
                 "<strong>法定融入議題</strong>",
                 "<strong>七大議題</strong>：性別平等、環境、資訊、家政、人權、生涯發展、海洋（⚠️ <strong>不含「國際教育」</strong>，107-1-06）。",
-                "<strong>19 項法定議題</strong>：加入國際、原住民族、科技、能源、安全、防災、閱讀、戶外等（不含「食農教育」，114-1-01）。"
+                "<strong>19 項法定議題</strong>：加入國際、原住民族、多元文化、科技、能源、安全、防災、閱讀、戶外等（⚠️ 不含「食農教育」114-1-01，亦無「<strong>多元民族教育</strong>」113-1-07！）。"
               ],
               [
                 "<strong>節數與彈性學習</strong>",
@@ -826,7 +826,7 @@ window.NUTN_MICRO_TRACKS = [
               },
               {
                 "title": "經師 vs. 人師、教師特質、Spranger ＆ 教育目的說",
-                "body": "• <strong>經師 vs. 人師 ＆ Pullias/Young 教師角色（106-1-14/15/16）</strong>：「經師」傳授知識；「人師」能對學生產生「<strong>人格感化</strong>」。Pullias & Young 指出教師以身作則分享人生理念，實踐的是「<strong>表率</strong>」角色；福祿貝爾（Froebel）亦言：「<strong>教育之道無他，惟愛與榜樣而已</strong>」（106-1-10）。<br>• <strong>Spranger 文化價值六型</strong>：理論(真)、經濟(利)、審美(美)、<strong>社會型(善／教育愛，最適合當教師！112-1-07)</strong>、政治(權)、宗教(聖)。<br>• <strong>教育目的說</strong>：Spencer <strong>生活預備說</strong> vs. Dewey <strong>教育無目的說</strong>（111-1-14）。"
+                "body": "• <strong>經師 vs. 人師 ＆ Pullias/Young 教師角色（106-1-14/15/16）</strong>：「經師」傳授知識；「人師」能對學生產生「<strong>人格感化</strong>」。Pullias &amp; Young 指出教師以身作則分享人生理念，實踐的是「<strong>表率</strong>」角色；優良教師須具真理熱愛、教育愛與專業良心（非只重個人權益）；福祿貝爾（Froebel）亦言：「<strong>教育之道無他，惟愛與榜樣而已</strong>」（106-1-10）。<br>• <strong>Spranger 文化價值六型</strong>：理論(真)、經濟(利)、審美(美)、<strong>社會型(善／教育愛，最適合當教師！112-1-07)</strong>、政治(權)、宗教(聖)。<br>• <strong>教育目的說</strong>：Spencer <strong>生活預備說</strong> vs. Dewey <strong>教育無目的說</strong>（111-1-14）；師生互動本質為雙方在情感與觀念彼此影響調整的「<strong>態度轉化歷程</strong>」（106-1-13）。"
               }
             ]
           },
@@ -915,7 +915,7 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "經師 vs. 人師、教師特質、Spranger ＆ 教育目的說",
-                "body": "• <strong>經師 vs. 人師 ＆ Pullias/Young 教師角色（106-1-14/15/16）</strong>：「經師」傳授知識；「人師」能對學生產生「<strong>人格感化</strong>」。Pullias & Young 指出教師以身作則分享人生理念，實踐的是「<strong>表率</strong>」角色；福祿貝爾（Froebel）亦言：「<strong>教育之道無他，惟愛與榜樣而已</strong>」（106-1-10）。<br>• <strong>Spranger 文化價值六型</strong>：理論(真)、經濟(利)、審美(美)、<strong>社會型(善／教育愛，最適合當教師！112-1-07)</strong>、政治(權)、宗教(聖)。<br>• <strong>教育目的說</strong>：Spencer <strong>生活預備說</strong> vs. Dewey <strong>教育無目的說</strong>（111-1-14）。"
+                "body": "• <strong>經師 vs. 人師 ＆ Pullias/Young 教師角色（106-1-14/15/16）</strong>：「經師」傳授知識；「人師」能對學生產生「<strong>人格感化</strong>」。Pullias &amp; Young 指出教師以身作則分享人生理念，實踐的是「<strong>表率</strong>」角色；優良教師須具真理熱愛、教育愛與專業良心（非只重個人權益）；福祿貝爾（Froebel）亦言：「<strong>教育之道無他，惟愛與榜樣而已</strong>」（106-1-10）。<br>• <strong>Spranger 文化價值六型</strong>：理論(真)、經濟(利)、審美(美)、<strong>社會型(善／教育愛，最適合當教師！112-1-07)</strong>、政治(權)、宗教(聖)。<br>• <strong>教育目的說</strong>：Spencer <strong>生活預備說</strong> vs. Dewey <strong>教育無目的說</strong>（111-1-14）；師生互動本質為雙方在情感與觀念彼此影響調整的「<strong>態度轉化歷程</strong>」（106-1-13）。"
               }
             ]
           },
@@ -1027,7 +1027,7 @@ window.NUTN_MICRO_TRACKS = [
               [
                 "<strong>形式運思期</strong>",
                 "11 歲以上",
-                "具備抽象思考、假設演繹推理、組合推理能力。"
+                "具備抽象思考、假設演繹推理、組合推理能力。（⚠️「同化」是適應歷程，非階段名 107-1-15、110-1-01、114-1-15！）"
               ]
             ]
           }
@@ -1118,11 +1118,11 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "Ausubel 意義學習 ＆ Pavlov 古典制約 ＆ 桑代克",
-                "body": "• <strong>Ausubel 意義接受學習論</strong>：關鍵在於連結學生腦中的「<strong>先備知識／舊經驗</strong>」，教學前宜用「<strong>前導組織</strong>」（107-1-03、108-1-03、111-1-01）。<br>• <strong>Pavlov 古典制約四要件（107-1-12）</strong>：<strong>非制約刺激 (UCS)</strong>、<strong>非制約反應 (UCR)</strong>、<strong>制約刺激 (CS)</strong>、<strong>制約反應 (CR)</strong>（不含「刺激反應」這個泛稱）。<br>• <strong>桑代克 (Thorndike)</strong>：屬聯結／行為派（準備律、練習律、效果律），不是人本主義（107-1-11）；<strong>人本心理學</strong>代表才是 Maslow 與 Rogers（106-1-11、109-1-03）。"
+                "body": "• <strong>Ausubel 意義接受學習論</strong>：關鍵在於連結學生腦中的「<strong>先備知識／舊經驗</strong>」，教學前宜用「<strong>前導組織</strong>」（107-1-03、108-1-03、109-1-05、110-1-18、111-1-01）。<br>• <strong>Pavlov 古典制約四要件（107-1-12）</strong>：<strong>非制約刺激 (UCS)</strong>、<strong>非制約反應 (UCR)</strong>、<strong>制約刺激 (CS)</strong>、<strong>制約反應 (CR)</strong>（不含「刺激反應」這個泛稱）。<br>• <strong>桑代克 (Thorndike)</strong>：屬聯結／行為派（準備律、練習律、效果律），不是人本主義（107-1-11）；<strong>人本心理學</strong>代表才是 Maslow 與 Rogers（106-1-11、109-1-03）。"
               },
               {
                 "title": "Bandura 觀察學習・自我效能 ＆ 維高斯基社會文化論",
-                "body": "• <strong>Bandura 社會學習論（108-1-04、110-1-11）</strong>：看到媒體報導或教師示範而「有樣學樣」屬觀察學習（注意 → 保持 → 再生 → 動機）；提升學生自信／自我效能最有效策略為「<strong>肯定過去的成功經驗</strong>」（110-1-05）。<br>• <strong>維高斯基 (Vygotsky)</strong>：強調「<strong>社會文化互動</strong>」與語言促發認知（106-1-12），學習應引導發展、透過鷹架協助 ZPD（107-1-04、109-1-11/12）；幼兒私語有助自我調節（111-1-13）。"
+                "body": "• <strong>Bandura 社會學習論（108-1-04、110-1-11、111-1-12、113-1-05）</strong>：以旁觀者身分觀看楷模言行或媒體報導而「有樣學樣」屬觀察學習（注意 → 保持 → 再生 → 動機）；提升學生自信／自我效能最有效策略為「<strong>肯定過去的成功經驗</strong>」（110-1-05）。<br>• <strong>維高斯基 (Vygotsky)</strong>：強調「<strong>社會文化互動</strong>」與語言促發認知（106-1-12），主張「學習引導發展」（皮亞傑主張發展先於學習）、透過鷹架協助 ZPD（107-1-04、109-1-11/12）；幼兒私語有助自我調節（111-1-13）。"
               }
             ]
           }
@@ -1185,11 +1185,11 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "Bandura 觀察學習・自我效能 ＆ 維高斯基社會文化論",
-                "body": "• <strong>Bandura 社會學習論（108-1-04、110-1-11）</strong>：看到媒體報導或教師示範而「有樣學樣」屬觀察學習（注意 → 保持 → 再生 → 動機）；提升學生自信／自我效能最有效策略為「<strong>肯定過去的成功經驗</strong>」（110-1-05）。<br>• <strong>維高斯基 (Vygotsky)</strong>：強調「<strong>社會文化互動</strong>」與語言促發認知（106-1-12），學習應引導發展、透過鷹架協助 ZPD（107-1-04、109-1-11/12）；幼兒私語有助自我調節（111-1-13）。"
+                "body": "• <strong>Bandura 社會學習論（108-1-04、110-1-11、111-1-12、113-1-05）</strong>：以旁觀者身分觀看楷模言行或媒體報導而「有樣學樣」屬觀察學習（注意 → 保持 → 再生 → 動機）；提升學生自信／自我效能最有效策略為「<strong>肯定過去的成功經驗</strong>」（110-1-05）。<br>• <strong>維高斯基 (Vygotsky)</strong>：強調「<strong>社會文化互動</strong>」與語言促發認知（106-1-12），主張「學習引導發展」（皮亞傑主張發展先於學習）、透過鷹架協助 ZPD（107-1-04、109-1-11/12）；幼兒私語有助自我調節（111-1-13）。"
               },
               {
                 "title": "Gardner 多元智能 ＆ 訊息處理論三層記憶",
-                "body": "• <strong>Gardner 八大智慧（109-1-13）</strong>：語文、邏輯-數學、空間、肢體-動覺、音樂、人際、內省、自然觀察（⚠️ <strong>沒有「社會觀察的」智慧！</strong>）。<br>• <strong>訊息處理三階段（107-1-10）</strong>：<strong>感官記憶 → 短期／工作記憶（7±2 意元集組，112-1-12）→ 長期記憶</strong>（強烈情緒「閃光燈效應」，114-1-03）。"
+                "body": "• <strong>Gardner 八大智慧（109-1-13）</strong>：語文、邏輯-數學、空間、肢體-動覺、音樂、人際、內省、自然觀察（⚠️ <strong>沒有「社會觀察的」智慧！</strong>）。<br>• <strong>訊息處理三階段（107-1-10）</strong>：<strong>感官記憶 → 短期／工作記憶（7±2 意元集組，112-1-12）→ 長期記憶</strong>（突發強烈情緒觸發「<strong>閃光燈效應</strong>」，114-1-03、115-1-03）。"
               }
             ]
           }
@@ -1401,7 +1401,7 @@ window.NUTN_MICRO_TRACKS = [
           {
             "type": "svg",
             "caption": "圖 2-2：Skinner 操作制約四象限（分辨增強 vs. 懲罰的關鍵）",
-            "svg": "<svg viewBox=\"0 0 640 215\" class=\"concept-svg\" role=\"img\" aria-label=\"操作制約四象限圖\">\n              <text x=\"235\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f5c5e\">目標：讓好行為「增加」（增強）</text>\n              <text x=\"505\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b91c1c\">目標：讓壞行為「減少」（懲罰）</text>\n              <text x=\"65\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#172526\">給予刺激</text>\n              <text x=\"65\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#172526\">移除刺激</text>\n\n              <rect x=\"115\" y=\"36\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#15803d\"/>\n              <text x=\"237\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14532d\">正增強 (Positive Reinforcement)</text>\n              <text x=\"237\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#14532d\">給予「喜歡的」→ 蓋印章、發代幣（113-1-10）</text>\n              <text x=\"237\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">結果：好行為變多</text>\n\n              <rect x=\"380\" y=\"36\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#b91c1c\"/>\n              <text x=\"502\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7f1d1d\">施予式懲罰 (懲罰 I)</text>\n              <text x=\"502\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#7f1d1d\">給予「討厭的」→ 罰站、責罵、多寫作業</text>\n              <text x=\"502\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">結果：壞行為減少</text>\n\n              <rect x=\"115\" y=\"126\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#ccfbf1\" stroke=\"#0f5c5e\" stroke-width=\"2\"/>\n              <text x=\"237\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f5c5e\">負增強 (Negative Reinforcement)</text>\n              <text x=\"237\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#134e4a\">移除「討厭的」→ 免掃地/免倒垃圾（114-1-04）</text>\n              <text x=\"237\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"#134e4a\">結果：好行為變多（這不是懲罰！）</text>\n\n              <rect x=\"380\" y=\"126\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#b45309\"/>\n              <text x=\"502\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#78350f\">剝奪式懲罰 (懲罰 II / 隔離)</text>\n              <text x=\"502\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#78350f\">移除「喜歡的」→ 不准下課（111-1-09）</text>\n              <text x=\"502\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"#78350f\">結果：壞行為減少</text>\n            </svg>"
+            "svg": "<svg viewBox=\"0 0 640 215\" class=\"concept-svg\" role=\"img\" aria-label=\"操作制約四象限圖\">\n              <text x=\"235\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f5c5e\">目標：讓好行為「增加」（增強）</text>\n              <text x=\"505\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b91c1c\">目標：讓壞行為「減少」（懲罰）</text>\n              <text x=\"65\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#172526\">給予刺激</text>\n              <text x=\"65\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#172526\">移除刺激</text>\n\n              <rect x=\"115\" y=\"36\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#15803d\"/>\n              <text x=\"237\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14532d\">正增強 (Positive Reinforcement)</text>\n              <text x=\"237\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#14532d\">給予「喜歡的」→ 蓋印章、發代幣（113-1-10）</text>\n              <text x=\"237\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">結果：好行為變多</text>\n\n              <rect x=\"380\" y=\"36\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#b91c1c\"/>\n              <text x=\"502\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7f1d1d\">施予式懲罰 (懲罰 I)</text>\n              <text x=\"502\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#7f1d1d\">給予「討厭的」→ 罰站、責罵、多寫作業</text>\n              <text x=\"502\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">結果：壞行為減少</text>\n\n              <rect x=\"115\" y=\"126\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#ccfbf1\" stroke=\"#0f5c5e\" stroke-width=\"2\"/>\n              <text x=\"237\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f5c5e\">負增強 (Negative Reinforcement)</text>\n              <text x=\"237\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#134e4a\">移除「討厭的」→ 免掃地/免輪值日生（112-1-17、114-1-04）</text>\n              <text x=\"237\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"#134e4a\">結果：好行為變多（這不是懲罰！）</text>\n\n              <rect x=\"380\" y=\"126\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#b45309\"/>\n              <text x=\"502\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#78350f\">剝奪式懲罰 (懲罰 II / 隔離)</text>\n              <text x=\"502\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#78350f\">移除「喜歡的」→ 不准下課（111-1-09）</text>\n              <text x=\"502\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"#78350f\">結果：壞行為減少</text>\n            </svg>"
           },
           {
             "type": "cards",
@@ -1463,7 +1463,7 @@ window.NUTN_MICRO_TRACKS = [
           {
             "type": "svg",
             "caption": "圖 2-2：Skinner 操作制約四象限（分辨增強 vs. 懲罰的關鍵）",
-            "svg": "<svg viewBox=\"0 0 640 215\" class=\"concept-svg\" role=\"img\" aria-label=\"操作制約四象限圖\">\n              <text x=\"235\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f5c5e\">目標：讓好行為「增加」（增強）</text>\n              <text x=\"505\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b91c1c\">目標：讓壞行為「減少」（懲罰）</text>\n              <text x=\"65\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#172526\">給予刺激</text>\n              <text x=\"65\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#172526\">移除刺激</text>\n\n              <rect x=\"115\" y=\"36\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#15803d\"/>\n              <text x=\"237\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14532d\">正增強 (Positive Reinforcement)</text>\n              <text x=\"237\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#14532d\">給予「喜歡的」→ 蓋印章、發代幣（113-1-10）</text>\n              <text x=\"237\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">結果：好行為變多</text>\n\n              <rect x=\"380\" y=\"36\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#b91c1c\"/>\n              <text x=\"502\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7f1d1d\">施予式懲罰 (懲罰 I)</text>\n              <text x=\"502\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#7f1d1d\">給予「討厭的」→ 罰站、責罵、多寫作業</text>\n              <text x=\"502\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">結果：壞行為減少</text>\n\n              <rect x=\"115\" y=\"126\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#ccfbf1\" stroke=\"#0f5c5e\" stroke-width=\"2\"/>\n              <text x=\"237\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f5c5e\">負增強 (Negative Reinforcement)</text>\n              <text x=\"237\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#134e4a\">移除「討厭的」→ 免掃地/免倒垃圾（114-1-04）</text>\n              <text x=\"237\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"#134e4a\">結果：好行為變多（這不是懲罰！）</text>\n\n              <rect x=\"380\" y=\"126\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#b45309\"/>\n              <text x=\"502\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#78350f\">剝奪式懲罰 (懲罰 II / 隔離)</text>\n              <text x=\"502\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#78350f\">移除「喜歡的」→ 不准下課（111-1-09）</text>\n              <text x=\"502\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"#78350f\">結果：壞行為減少</text>\n            </svg>"
+            "svg": "<svg viewBox=\"0 0 640 215\" class=\"concept-svg\" role=\"img\" aria-label=\"操作制約四象限圖\">\n              <text x=\"235\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f5c5e\">目標：讓好行為「增加」（增強）</text>\n              <text x=\"505\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b91c1c\">目標：讓壞行為「減少」（懲罰）</text>\n              <text x=\"65\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#172526\">給予刺激</text>\n              <text x=\"65\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#172526\">移除刺激</text>\n\n              <rect x=\"115\" y=\"36\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#15803d\"/>\n              <text x=\"237\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14532d\">正增強 (Positive Reinforcement)</text>\n              <text x=\"237\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#14532d\">給予「喜歡的」→ 蓋印章、發代幣（113-1-10）</text>\n              <text x=\"237\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">結果：好行為變多</text>\n\n              <rect x=\"380\" y=\"36\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#b91c1c\"/>\n              <text x=\"502\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7f1d1d\">施予式懲罰 (懲罰 I)</text>\n              <text x=\"502\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#7f1d1d\">給予「討厭的」→ 罰站、責罵、多寫作業</text>\n              <text x=\"502\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">結果：壞行為減少</text>\n\n              <rect x=\"115\" y=\"126\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#ccfbf1\" stroke=\"#0f5c5e\" stroke-width=\"2\"/>\n              <text x=\"237\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f5c5e\">負增強 (Negative Reinforcement)</text>\n              <text x=\"237\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#134e4a\">移除「討厭的」→ 免掃地/免輪值日生（112-1-17、114-1-04）</text>\n              <text x=\"237\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"#134e4a\">結果：好行為變多（這不是懲罰！）</text>\n\n              <rect x=\"380\" y=\"126\" width=\"245\" height=\"80\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#b45309\"/>\n              <text x=\"502\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#78350f\">剝奪式懲罰 (懲罰 II / 隔離)</text>\n              <text x=\"502\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#78350f\">移除「喜歡的」→ 不准下課（111-1-09）</text>\n              <text x=\"502\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"#78350f\">結果：壞行為減少</text>\n            </svg>"
           },
           {
             "type": "cards",
@@ -1606,12 +1606,12 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>結構功能論 vs. 衝突論</strong>",
-                "• <strong>結構功能論</strong>（<strong>涂爾幹、派森斯、墨頓</strong>）：社會如有機體各司其職、靠價值共識維持和諧、漸進適應（107-1-08、111-1-08）；孔德三進程（神學→玄學→科學）。<br>• <strong>衝突論</strong>（Marx、<strong>包里斯 Bowles ＆ 金蒂斯 Gintis</strong>、Bourdieu）：批判學校複製階級與資本宰制（108-1-08、109-1-09）。",
-                "• <strong>Bourdieu 四大資本</strong>：經濟、<strong>文化資本</strong>（氣質 115-1-02、<strong>學歷技能</strong> 114-1-02）、社會、象徵。<br>• <strong>數位原生代</strong>（Prensky：資訊世界土生土長，106-1-18）；<strong>學校</strong>是防範少年犯重要防線（106-1-19）。"
+                "• <strong>結構功能論</strong>（<strong>涂爾幹、派森斯、墨頓</strong>）：社會如有機體各司其職、靠價值共識維持和諧、漸進適應（107-1-08、111-1-08、112-1-05）；孔德三進程（神學→玄學→科學，112-1-01）。<br>• <strong>衝突論</strong>（Marx、<strong>包里斯 Bowles ＆ 金蒂斯 Gintis</strong>、Bourdieu）：批判學校複製階級與資本宰制（108-1-08、109-1-09）。",
+                "• <strong>Bourdieu 四大資本</strong>：經濟、<strong>文化資本</strong>（氣質 115-1-02、<strong>學歷技能</strong> 114-1-02）、社會、象徵。<br>• <strong>同儕群體／參考團體</strong>：班上高人緣小團體帶動閱讀風氣（115-1-08）；<strong>數位原生代</strong>（106-1-18）；<strong>學校</strong>防範少年犯（106-1-19）。"
               ],
               [
                 "<strong>社會流動與階層評定</strong>",
-                "• <strong>垂直流動</strong>（向上/向下，非固定不變 112-1-02/03） vs. <strong>水平流動</strong>。<br>• 汎用三指標：收入、職業階層、教育程度（<strong>不含種族</strong>，112-1-04）。",
+                "• <strong>垂直流動</strong>（向上/向下，教師常扮演「<strong>代間向上流動</strong>」中繼站，112-1-02/03） vs. <strong>水平流動</strong>。<br>• 汎用三指標：收入、職業階層、教育程度（<strong>不含種族</strong>，112-1-04）。",
                 "符號互動論：擱置家世成見透過日常互動理解學生（112-1-08）。"
               ],
               [
@@ -1677,12 +1677,12 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>結構功能論 vs. 衝突論</strong>",
-                "• <strong>結構功能論</strong>（<strong>涂爾幹、派森斯、墨頓</strong>）：社會如有機體各司其職、靠價值共識維持和諧、漸進適應（107-1-08、111-1-08）；孔德三進程（神學→玄學→科學）。<br>• <strong>衝突論</strong>（Marx、<strong>包里斯 Bowles ＆ 金蒂斯 Gintis</strong>、Bourdieu）：批判學校複製階級與資本宰制（108-1-08、109-1-09）。",
-                "• <strong>Bourdieu 四大資本</strong>：經濟、<strong>文化資本</strong>（氣質 115-1-02、<strong>學歷技能</strong> 114-1-02）、社會、象徵。<br>• <strong>數位原生代</strong>（Prensky：資訊世界土生土長，106-1-18）；<strong>學校</strong>是防範少年犯重要防線（106-1-19）。"
+                "• <strong>結構功能論</strong>（<strong>涂爾幹、派森斯、墨頓</strong>）：社會如有機體各司其職、靠價值共識維持和諧、漸進適應（107-1-08、111-1-08、112-1-05）；孔德三進程（神學→玄學→科學，112-1-01）。<br>• <strong>衝突論</strong>（Marx、<strong>包里斯 Bowles ＆ 金蒂斯 Gintis</strong>、Bourdieu）：批判學校複製階級與資本宰制（108-1-08、109-1-09）。",
+                "• <strong>Bourdieu 四大資本</strong>：經濟、<strong>文化資本</strong>（氣質 115-1-02、<strong>學歷技能</strong> 114-1-02）、社會、象徵。<br>• <strong>同儕群體／參考團體</strong>：班上高人緣小團體帶動閱讀風氣（115-1-08）；<strong>數位原生代</strong>（106-1-18）；<strong>學校</strong>防範少年犯（106-1-19）。"
               ],
               [
                 "<strong>社會流動與階層評定</strong>",
-                "• <strong>垂直流動</strong>（向上/向下，非固定不變 112-1-02/03） vs. <strong>水平流動</strong>。<br>• 汎用三指標：收入、職業階層、教育程度（<strong>不含種族</strong>，112-1-04）。",
+                "• <strong>垂直流動</strong>（向上/向下，教師常扮演「<strong>代間向上流動</strong>」中繼站，112-1-02/03） vs. <strong>水平流動</strong>。<br>• 汎用三指標：收入、職業階層、教育程度（<strong>不含種族</strong>，112-1-04）。",
                 "符號互動論：擱置家世成見透過日常互動理解學生（112-1-08）。"
               ]
             ]
@@ -1697,7 +1697,7 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>社會流動與階層評定</strong>",
-                "• <strong>垂直流動</strong>（向上/向下，非固定不變 112-1-02/03） vs. <strong>水平流動</strong>。<br>• 汎用三指標：收入、職業階層、教育程度（<strong>不含種族</strong>，112-1-04）。",
+                "• <strong>垂直流動</strong>（向上/向下，教師常扮演「<strong>代間向上流動</strong>」中繼站，112-1-02/03） vs. <strong>水平流動</strong>。<br>• 汎用三指標：收入、職業階層、教育程度（<strong>不含種族</strong>，112-1-04）。",
                 "符號互動論：擱置家世成見透過日常互動理解學生（112-1-08）。"
               ]
             ]
@@ -1816,6 +1816,11 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
+                "<strong>古德拉 Goodlad 課程轉化五層次（112-1-16）</strong>",
+                "① <strong>理念課程</strong>（學者建議） → ② <strong>正式課程</strong>（官方課綱） → ③ <strong>知覺課程</strong>（教師解讀） → ④ <strong>運作課程</strong>（教室實際教） → ⑤ <strong>經驗課程</strong>（學生實際體悟與收穫）",
+                "學生聽完寓言後自己領悟「說謊不可超過三次」＝<strong>經驗課程</strong>！"
+              ],
+              [
                 "<strong>課程定義 ＆ 課程組織四規準</strong>",
                 "• <strong>課程定義</strong>：課程即學科、計畫、經驗、目標（⚠️ <strong>非「課程即教育」</strong>，109-1-14、110-1-08）。<br>• <strong>課程組織四大規準（107-1-20）</strong>：<strong>繼續性、順序性、統整性、銜接性</strong>（⚠️ <strong>不含「合理性」</strong>）。",
                 "• 四類課程：正式、非正式、潛在、懸缺（⚠️ <strong>沒有「空白課程」</strong>，107-1-14、108-1-12）。<br>• <strong>STEAM</strong>：科學、科技、工程、藝術、數學（不含語文，115-1-04）。"
@@ -1827,6 +1832,10 @@ window.NUTN_MICRO_TRACKS = [
           {
             "q": "課程組織的四大規準是哪四個？（哪一個不是？）有「空白課程」這個分類嗎？",
             "a": "繼續性、順序性、統整性、銜接性（不含「合理性」）；學校課程分正式、非正式、潛在、懸缺四種，沒有「空白課程」。"
+          },
+          {
+            "q": "Goodlad 古德拉課程轉化五層次是什麼？運動會與學藝競賽屬哪一類課程？「學校應教卻未教」呢？",
+            "a": "理念 → 正式 → 知覺 → 運作 → 經驗課程（學生內化心得）；運動會／學藝競賽屬「非正式課程」；應教卻未教屬 Eisner「空無（懸缺）課程」。"
           }
         ],
         "mnemonic": "六大必背組：① Peters 三規準「<strong>價認願</strong>」；② Glaser 教學「<strong>目起活評</strong>」；③ 課程組織四規準「<strong>繼順統銜</strong>」；④ 評量時機「<strong>安形診總</strong>」；⑤ Erikson 國小「<strong>勤奮 vs 自卑</strong>」；⑥ Bourdieu 四資本「<strong>經文社象</strong>」。"
@@ -1876,7 +1885,7 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>教學評量分類（兩大維度）</strong>",
-                "• <strong>依時機（4 種）</strong>：<strong>安置（預備）性、形成性、診斷性、總結性</strong>（⚠️ 無「類別性評量」，108-1-10）。<br>• <strong>依分數參照（2 種）</strong>：<strong>常模參照</strong>（比 PR／排名） vs. <strong>標準參照</strong>（比預定精熟門檻：待關心／基礎／精熟，107-1-05、108-1-05、113-1-12）。",
+                "• <strong>依時機（4 種）</strong>：<strong>安置（預備）性、形成性</strong>（單元後隨堂測驗檢視進度與調整教學，112-1-10）、<strong>診斷性、總結性</strong>（⚠️ 無「類別性評量」，108-1-10）。<br>• <strong>依分數參照（2 種）</strong>：<strong>常模參照</strong>（比全年級名次／PR 相對位置，114-1-09） vs. <strong>標準參照</strong>（比精熟門檻：待關心／基礎／精熟，107-1-05、108-1-05、113-1-12）。",
                 "<strong>信度 vs. 效度</strong>：有效度必有信度；有信度未必有效度。"
               ]
             ]
@@ -2130,8 +2139,8 @@ window.NUTN_MICRO_TRACKS = [
             "type": "cards",
             "items": [
               {
-                "title": "南大十年高頻易錯字音與部首讀音（二）",
-                "body": "• <strong>溯／塑</strong>：追本「溯」源（ㄙㄨˋ）＝「塑」造形象（ㄙㄨˋ，111-1-32）。<br>• <strong>齜／貲／趑</strong>：皆讀 <strong>ㄗ</strong>（113-1-26）；「斗杓」（<strong>ㄅㄧㄠ</strong>）＝「鑣」局（114-1-21）；「曙／倏」皆 <strong>ㄕㄨˋ</strong>（115-1-27）。<br>• <strong>部首字音（109-1-23）</strong>：「虍」（ㄏㄨ）、「豸」（ㄓˋ）、「丶」（ㄓㄨˇ）；「<strong>舛</strong>」讀 <strong>ㄔㄨㄢˇ</strong>（命途多舛，非ㄔㄨㄞˇ！）。"
+                "title": "南大十年高頻易錯字音與部首讀音（一）",
+                "body": "• <strong>廣／獷</strong>：「廣」袤無邊＝粗「獷」（皆讀 <strong>ㄍㄨㄤˇ</strong>，106-1-22）。<br>• <strong>緘 vs. 箴</strong>：三「緘」其口（ㄐㄧㄢ）≠「箴」言（ㄓㄣ）；酩「酊」（ㄉㄧㄥˇ）≠「叮」囑（ㄉㄧㄥ）。<br>• <strong>裨／俾</strong>：「裨」補＝「俾」益（常見讀 <strong>ㄅㄧˋ</strong>，107-1-23；注意沆ㄏㄤˋ≠吭ㄏㄤˊ、嫗ㄩˋ≠傴ㄩˇ、焙ㄅㄟˋ≠培ㄆㄡˇ）。<br>• <strong>著（多音）</strong>：不「著」邊際＝「著」手成春（<strong>ㄓㄨㄛˊ</strong>）；著涼（ㄓㄠˊ）；著名（ㄓㄨˋ）；站著（˙ㄓㄜ，108-1-28）。"
               }
             ]
           }
@@ -2197,6 +2206,10 @@ window.NUTN_MICRO_TRACKS = [
           {
             "q": "「滑鼠」、「拷貝」、「芭蕾舞」分別屬於哪一類外來詞？",
             "a": "「滑鼠」＝意譯詞；「拷貝」＝純音譯詞；「芭蕾舞」＝中外混合詞（音譯「芭蕾」＋中文「舞」）。"
+          },
+          {
+            "q": "「存亡、恩仇、國家、間隔」哪一個不是偏義複詞？「指點」變成「指指點點」詞義如何變化？",
+            "a": "「間隔」是同義複詞（非偏義複詞；存亡偏亡、恩仇偏仇、國家偏國）；「指點」為正面，「指指點點」疊字擴張後轉為負面議論挑剔。"
           }
         ],
         "mnemonic": "國語文六組口訣：① 下降複元音「<strong>愛(ai)欸(ei)傲(ao)歐(ou)</strong>」，撮口呼找「<strong>ㄩ</strong>」；② 春聯「<strong>上仄下平，面門右上下左</strong>」；③ 女齡「<strong>荳蔻13、及笄15、二八破瓜16、花信24</strong>」；④ 月＝<strong>嬋娟/冰輪</strong>，日＝<strong>金烏/曦和</strong>；⑤ 《史記》<strong>紀傳通史</strong>、《通鑑》<strong>編年通史</strong>。"
@@ -2470,8 +2483,8 @@ window.NUTN_MICRO_TRACKS = [
               ],
               [
                 "<strong>雙關、以動襯靜與對偶排比</strong>",
-                "• <strong>雙關</strong>：銜「碑（悲）」、「梧子（吾子）」、深「燭（囑）」、圍「棋（違期）」（109-1-33）。<br>• <strong>頂真＋層遞</strong>：「大河源於小溪，小溪來自高山」（108-1-30）；「天時不如地利…」（115-1-33）；〈醉翁亭記〉層遞（110-1-31）。<br>• <strong>對偶</strong>：律詩頷頸聯對仗（108-1-29），王維「空山新雨後，天氣晚來秋」首聯非對偶（109-1-34）。",
-                "〈天仙子〉與李白〈春夜洛城聞笛〉以笛聲反襯夜靜（108-1-32）；對偶兩句、排比須三句以上。"
+                "• <strong>雙關</strong>：銜「碑（悲）」、「梧子（吾子）」、深「燭（囑）」、圍「棋（違期）」（109-1-33）。<br>• <strong>頂真＋層遞</strong>：「大河源於小溪，小溪來自高山」（108-1-30）；「天時不如地利…」（115-1-33）；〈醉翁亭記〉層遞（110-1-31）。<br>• <strong>對偶（兩句） vs. 排比（三句↑）</strong>：律詩頷頸聯對仗（108-1-29）；「欲窮千里目，更上一層樓」兩句屬<strong>對偶非排比</strong>（114-1-29）；章回回目對偶：《紅樓夢》「滴翠亭楊妃戲彩蝶／<strong>埋香冢飛燕泣殘紅</strong>」（113-1-21）。",
+                "〈天仙子〉與〈春夜洛城聞笛〉以笛聲反襯夜靜（108-1-32）；王維「空山新雨後…」首聯非對偶（109-1-34）。"
               ]
             ]
           }
@@ -2547,8 +2560,8 @@ window.NUTN_MICRO_TRACKS = [
               ],
               [
                 "<strong>雙關、以動襯靜與對偶排比</strong>",
-                "• <strong>雙關</strong>：銜「碑（悲）」、「梧子（吾子）」、深「燭（囑）」、圍「棋（違期）」（109-1-33）。<br>• <strong>頂真＋層遞</strong>：「大河源於小溪，小溪來自高山」（108-1-30）；「天時不如地利…」（115-1-33）；〈醉翁亭記〉層遞（110-1-31）。<br>• <strong>對偶</strong>：律詩頷頸聯對仗（108-1-29），王維「空山新雨後，天氣晚來秋」首聯非對偶（109-1-34）。",
-                "〈天仙子〉與李白〈春夜洛城聞笛〉以笛聲反襯夜靜（108-1-32）；對偶兩句、排比須三句以上。"
+                "• <strong>雙關</strong>：銜「碑（悲）」、「梧子（吾子）」、深「燭（囑）」、圍「棋（違期）」（109-1-33）。<br>• <strong>頂真＋層遞</strong>：「大河源於小溪，小溪來自高山」（108-1-30）；「天時不如地利…」（115-1-33）；〈醉翁亭記〉層遞（110-1-31）。<br>• <strong>對偶（兩句） vs. 排比（三句↑）</strong>：律詩頷頸聯對仗（108-1-29）；「欲窮千里目，更上一層樓」兩句屬<strong>對偶非排比</strong>（114-1-29）；章回回目對偶：《紅樓夢》「滴翠亭楊妃戲彩蝶／<strong>埋香冢飛燕泣殘紅</strong>」（113-1-21）。",
+                "〈天仙子〉與〈春夜洛城聞笛〉以笛聲反襯夜靜（108-1-32）；王維「空山新雨後…」首聯非對偶（109-1-34）。"
               ]
             ]
           }
@@ -2598,8 +2611,8 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>雙關、以動襯靜與對偶排比</strong>",
-                "• <strong>雙關</strong>：銜「碑（悲）」、「梧子（吾子）」、深「燭（囑）」、圍「棋（違期）」（109-1-33）。<br>• <strong>頂真＋層遞</strong>：「大河源於小溪，小溪來自高山」（108-1-30）；「天時不如地利…」（115-1-33）；〈醉翁亭記〉層遞（110-1-31）。<br>• <strong>對偶</strong>：律詩頷頸聯對仗（108-1-29），王維「空山新雨後，天氣晚來秋」首聯非對偶（109-1-34）。",
-                "〈天仙子〉與李白〈春夜洛城聞笛〉以笛聲反襯夜靜（108-1-32）；對偶兩句、排比須三句以上。"
+                "• <strong>雙關</strong>：銜「碑（悲）」、「梧子（吾子）」、深「燭（囑）」、圍「棋（違期）」（109-1-33）。<br>• <strong>頂真＋層遞</strong>：「大河源於小溪，小溪來自高山」（108-1-30）；「天時不如地利…」（115-1-33）；〈醉翁亭記〉層遞（110-1-31）。<br>• <strong>對偶（兩句） vs. 排比（三句↑）</strong>：律詩頷頸聯對仗（108-1-29）；「欲窮千里目，更上一層樓」兩句屬<strong>對偶非排比</strong>（114-1-29）；章回回目對偶：《紅樓夢》「滴翠亭楊妃戲彩蝶／<strong>埋香冢飛燕泣殘紅</strong>」（113-1-21）。",
+                "〈天仙子〉與〈春夜洛城聞笛〉以笛聲反襯夜靜（108-1-32）；王維「空山新雨後…」首聯非對偶（109-1-34）。"
               ]
             ]
           },
@@ -2929,13 +2942,13 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>文言實虛詞與一詞多義</strong>",
-                "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，111-1-25）｜• <strong>風流</strong>：才華／「雲散而風流」（消散，111-1-26）<br>• <strong>區區</strong>：忠愛誠摯（113-1-27）｜• <strong>緣</strong>：攀爬（113-1-30）｜• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）<br>• <strong>賊</strong>：動詞「殘害」2 處（110-1-33、111-1-34）｜• <strong>止</strong>：《詩經》「高山仰止」句末語氣「<strong>助詞</strong>」（110-1-25）<br>• <strong>不省所怙</strong>：「怙」＝父親，意為<strong>不識其父</strong>（109-1-29）；「戚戚＝憂慮、汲汲＝急切」（106-1-29）｜• <strong>為</strong>：介詞（109-1-31）。",
+                "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，111-1-25）｜• <strong>風流</strong>：才華／「雲散而風流」（消散，111-1-26）<br>• <strong>區區</strong>：忠愛誠摯（113-1-27）｜• <strong>緣</strong>：攀爬（113-1-30）｜• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）<br>• <strong>文</strong>：《荀子．天論》「以文之也」＝動詞「<strong>文飾政事</strong>」（112-1-26）｜• <strong>賊</strong>：殘害（110-1-33、111-1-34）｜• <strong>止</strong>：句末語氣「<strong>助詞</strong>」（110-1-25）<br>• <strong>不省所怙</strong>：「怙」＝父親，不識其父（109-1-29）；「戚戚＝憂慮、汲汲＝急切」（106-1-29）｜• <strong>為</strong>：介詞（109-1-31）。",
                 "《學記》、〈五柳先生傳〉、〈祭十二郎文〉與賈島〈尋隱者不遇〉（作者、童子、師傅、童子，107-1-26）皆考過！"
               ],
               [
                 "<strong>古文顏色、時間副詞與狀聲詞</strong>",
                 "• <strong>顏色</strong>：縞／皓＝白色（112-1-32）；朱／絳＝紅；玄／皂＝黑。<br>• <strong>時間</strong>：尋（不久）、即（立刻）、倏而（忽然）（112-1-35）。<br>• <strong>狀聲詞（108-1-33）</strong>：<strong>關關、啾啾、嚶嚶、啞啞、唧唧</strong>（形容鳥鳴，共 5 個）；嗡嗡（蚊蟲）、丁丁（伐木）。",
-                "余秋雨《千年一嘆》比喻金字塔如預測天體規律的《<strong>易經</strong>》（107-1-31）。"
+                "余秋雨《千年一嘆》比喻金字塔如《<strong>易經</strong>》（107-1-31）；〈教育反思〉諷刺亞洲生欠缺<strong>獨立思考</strong>（107-1-35）。"
               ]
             ]
           }
@@ -2989,7 +3002,7 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>文言實虛詞與一詞多義</strong>",
-                "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，111-1-25）｜• <strong>風流</strong>：才華／「雲散而風流」（消散，111-1-26）<br>• <strong>區區</strong>：忠愛誠摯（113-1-27）｜• <strong>緣</strong>：攀爬（113-1-30）｜• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）<br>• <strong>賊</strong>：動詞「殘害」2 處（110-1-33、111-1-34）｜• <strong>止</strong>：《詩經》「高山仰止」句末語氣「<strong>助詞</strong>」（110-1-25）<br>• <strong>不省所怙</strong>：「怙」＝父親，意為<strong>不識其父</strong>（109-1-29）；「戚戚＝憂慮、汲汲＝急切」（106-1-29）｜• <strong>為</strong>：介詞（109-1-31）。",
+                "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，111-1-25）｜• <strong>風流</strong>：才華／「雲散而風流」（消散，111-1-26）<br>• <strong>區區</strong>：忠愛誠摯（113-1-27）｜• <strong>緣</strong>：攀爬（113-1-30）｜• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）<br>• <strong>文</strong>：《荀子．天論》「以文之也」＝動詞「<strong>文飾政事</strong>」（112-1-26）｜• <strong>賊</strong>：殘害（110-1-33、111-1-34）｜• <strong>止</strong>：句末語氣「<strong>助詞</strong>」（110-1-25）<br>• <strong>不省所怙</strong>：「怙」＝父親，不識其父（109-1-29）；「戚戚＝憂慮、汲汲＝急切」（106-1-29）｜• <strong>為</strong>：介詞（109-1-31）。",
                 "《學記》、〈五柳先生傳〉、〈祭十二郎文〉與賈島〈尋隱者不遇〉（作者、童子、師傅、童子，107-1-26）皆考過！"
               ]
             ]
@@ -2998,8 +3011,8 @@ window.NUTN_MICRO_TRACKS = [
             "type": "cards",
             "items": [
               {
-                "title": "現代詩賞析與臺灣閩南語俗諺（109、110、114）",
-                "body": "• <strong>現代詩</strong>：余光中「蟬聲沉落、蛙聲升起」＝夏天黃昏（111-1-31）；向明＝家（111-1-27）；席慕蓉＝良辰易逝（114-1-30）。<br>• <strong>臺灣俗諺與詞彙</strong>：<strong>「李鹹」＝蜜餞</strong>（109-1-27）；「六月芥菜（假有心）」＝虛情假意（114-1-33）；「芥菜不割不成欉」＝玉不琢不成器、「千金買厝，萬金買厝邊」＝里仁為美、「講一個影，生一個子」＝穿鑿附會；<strong>「日頭赤炎炎，隨人顧生命」</strong>指各自顧命，非「生死有命」（110-1-27）。"
+                "title": "現代詩賞析與臺灣閩南語俗諺（109、110、114、115）",
+                "body": "• <strong>現代詩</strong>：余光中「蟬聲沉落、蛙聲升起」＝夏天黃昏（111-1-31）；余光中〈迴旋曲〉「在水中央」化用<strong>《詩經．蒹葭》</strong>（114-1-27）；向明＝家（111-1-27）；席慕蓉＝良辰易逝（114-1-30）；蔣勳〈捨得、捨不得〉藉景抒情生命感悟（115-1-26）。<br>• <strong>臺灣俗諺與詞彙</strong>：<strong>「李鹹」＝蜜餞</strong>（109-1-27）；「六月芥菜（假有心）」＝虛情假意（114-1-33）；「芥菜不割不成欉」＝玉不琢不成器、「千金買厝，萬金買厝邊」＝里仁為美、「講一個影，生一個子」＝穿鑿附會；<strong>「日頭赤炎炎，隨人顧生命」</strong>指各自顧命，非「生死有命」（110-1-27）。"
               }
             ]
           }
@@ -3057,7 +3070,7 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>文言實虛詞與一詞多義</strong>",
-                "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，111-1-25）｜• <strong>風流</strong>：才華／「雲散而風流」（消散，111-1-26）<br>• <strong>區區</strong>：忠愛誠摯（113-1-27）｜• <strong>緣</strong>：攀爬（113-1-30）｜• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）<br>• <strong>賊</strong>：動詞「殘害」2 處（110-1-33、111-1-34）｜• <strong>止</strong>：《詩經》「高山仰止」句末語氣「<strong>助詞</strong>」（110-1-25）<br>• <strong>不省所怙</strong>：「怙」＝父親，意為<strong>不識其父</strong>（109-1-29）；「戚戚＝憂慮、汲汲＝急切」（106-1-29）｜• <strong>為</strong>：介詞（109-1-31）。",
+                "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，111-1-25）｜• <strong>風流</strong>：才華／「雲散而風流」（消散，111-1-26）<br>• <strong>區區</strong>：忠愛誠摯（113-1-27）｜• <strong>緣</strong>：攀爬（113-1-30）｜• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）<br>• <strong>文</strong>：《荀子．天論》「以文之也」＝動詞「<strong>文飾政事</strong>」（112-1-26）｜• <strong>賊</strong>：殘害（110-1-33、111-1-34）｜• <strong>止</strong>：句末語氣「<strong>助詞</strong>」（110-1-25）<br>• <strong>不省所怙</strong>：「怙」＝父親，不識其父（109-1-29）；「戚戚＝憂慮、汲汲＝急切」（106-1-29）｜• <strong>為</strong>：介詞（109-1-31）。",
                 "《學記》、〈五柳先生傳〉、〈祭十二郎文〉與賈島〈尋隱者不遇〉（作者、童子、師傅、童子，107-1-26）皆考過！"
               ]
             ]
@@ -3193,9 +3206,9 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
-                "<strong>文學體裁、小說與戲曲<br>（108-1-24/25、110-1-23/32）</strong>",
-                "• <strong>漢賦</strong>：鋪張華麗詞藻、敘事寫物並寄託諷諭（108-1-24）。<br>• <strong>晚清四大譴責小說</strong>：李伯元《官場現形記》、吳趼人《二十年目睹之怪現狀》、劉鶚《老殘遊記》、曾樸《孽海花》（108-1-25）。<br>• <strong>湯顯祖《牡丹亭》</strong>：含〈遊園驚夢〉〈離魂尋夢〉〈拾畫叫畫〉（〈紫釵〉屬《紫釵記》，110-1-23）。<br>• <strong>金聖歎六才子書 vs. 李漁四大奇書</strong>：共同收錄<strong>《水滸傳》</strong>（110-1-32）；木牛流馬出《三國演義》（110-1-26）。",
-                "《莊子》「固將自化」屬道家思想（110-1-24）；《老子》「<strong>大巧若拙，大辯若訥</strong>」（108-1-34）。"
+                "<strong>文學體裁、小說與古文要旨<br>（108-1-24/25、110-1-23/32）</strong>",
+                "• <strong>漢賦</strong>：鋪張華麗、敘事寫物並寄託諷諭（108-1-24）。<br>• <strong>晚清四大譴責小說</strong>：《官場現形記》《二十年目睹之怪現狀》《老殘遊記》《孽海花》（108-1-25）。<br>• <strong>湯顯祖《牡丹亭》</strong>：含〈遊園驚夢〉〈離魂尋夢〉〈拾畫叫畫〉（〈紫釵〉屬《紫釵記》110-1-23）；<strong>《水滸傳》</strong>同列六才子書與四大奇書（110-1-32）；木牛流馬出《三國演義》（110-1-26）。<br>• <strong>古文名篇精義</strong>：柳宗元〈答韋中立論師道書〉「<strong>廉之欲其節</strong>」＝文章精簡節制（112-1-31）；《莊子》「<strong>躊躇滿志</strong>」＝從容自得（111-1-30）、「固將自化」（110-1-24）；《老子》「<strong>大巧若拙，大辯若訥</strong>」（108-1-34）。",
+                "《聊齋．促織》「<strong>不中於款</strong>」＝不合規格標準（113-1-32）；〈滕王閣序〉「<strong>盈虛之有數</strong>」＝盛衰各有<strong>規律定則</strong>（113-1-33）；「<strong>然</strong>」＝……的樣子（蹴然/坦然，112-1-23）。"
               ]
             ]
           },
@@ -3204,7 +3217,7 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "絕句排序法 ＆ 必背文人經典",
-                "body": "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉主詞為<strong>蟋蟀</strong>（111-1-21）；〈赤壁賦〉洞簫（115-1-35）；〈岳陽樓記〉動靜交錯（115-1-30）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂、劍外春雷）、<strong>朱熹</strong>（半畝方塘）、<strong>王維</strong>／<strong>屈原</strong>（溺水大夫）／<strong>李白</strong>（捉月人）／<strong>蘇軾</strong>（髯蘇，107-1-28）。"
+                "body": "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉主詞為<strong>蟋蟀</strong>（111-1-21）；〈赤壁賦〉洞簫（115-1-35）；〈岳陽樓記〉動靜交錯（115-1-30）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂 115-1-31、劍外春雷 114-1-31）、<strong>朱熹</strong>（半畝方塘，非程子 112-1-27）、<strong>王維</strong>／<strong>屈原</strong>（溺水大夫）／<strong>李白</strong>（捉月人）／<strong>蘇軾</strong>（髯蘇，107-1-28）。"
               }
             ]
           }
@@ -3254,8 +3267,8 @@ window.NUTN_MICRO_TRACKS = [
             "type": "cards",
             "items": [
               {
-                "title": "詩詞「月亮 vs. 太陽」代稱 ＆ 詠物／胸懷名句",
-                "body": "• <strong>月亮代稱</strong>：<strong>嬋娟</strong>、<strong>玉鉤</strong>、<strong>冰輪</strong>、玉兔（113-1-25）；<strong>太陽</strong>：<strong>金烏</strong>、陽烏、曦和。<br>• <strong>詠物／胸懷</strong>：「海內存知己，天涯若比鄰」（胸懷開闊，106-1-31）；「楚王江畔無端種，餓損纖腰學不成」詠<strong>垂柳</strong>（107-1-33）；荷花（113-1-22）、海浪（113-1-23）。"
+                "title": "詩詞「月亮 vs. 太陽」代稱 ＆ 詠物／思鄉／境隨心轉",
+                "body": "• <strong>月亮代稱</strong>：<strong>嬋娟</strong>、<strong>玉鉤</strong>、<strong>冰輪</strong>、玉兔（113-1-25）；<strong>太陽</strong>：<strong>金烏</strong>、陽烏、曦和。<br>• <strong>詠物／思鄉與胸懷</strong>：「海內存知己，天涯若比鄰」（胸懷開闊，106-1-31）；「餓損纖腰」詠<strong>垂柳</strong>（107-1-33）；荷花（113-1-22）、海浪（113-1-23）；馬致遠〈天淨沙．秋思〉vs. 張繼〈楓橋夜泊〉（<strong>秋夜羈旅思鄉</strong>，112-1-24）；秋江<strong>芙蓉</strong>自比（112-1-28）；杏林子「境隨心轉」（112-1-21）。"
               }
             ]
           }
@@ -3300,7 +3313,7 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "絕句排序法 ＆ 必背文人經典",
-                "body": "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉主詞為<strong>蟋蟀</strong>（111-1-21）；〈赤壁賦〉洞簫（115-1-35）；〈岳陽樓記〉動靜交錯（115-1-30）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂、劍外春雷）、<strong>朱熹</strong>（半畝方塘）、<strong>王維</strong>／<strong>屈原</strong>（溺水大夫）／<strong>李白</strong>（捉月人）／<strong>蘇軾</strong>（髯蘇，107-1-28）。"
+                "body": "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉主詞為<strong>蟋蟀</strong>（111-1-21）；〈赤壁賦〉洞簫（115-1-35）；〈岳陽樓記〉動靜交錯（115-1-30）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂 115-1-31、劍外春雷 114-1-31）、<strong>朱熹</strong>（半畝方塘，非程子 112-1-27）、<strong>王維</strong>／<strong>屈原</strong>（溺水大夫）／<strong>李白</strong>（捉月人）／<strong>蘇軾</strong>（髯蘇，107-1-28）。"
               }
             ]
           },
@@ -3364,7 +3377,7 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "絕句排序法 ＆ 必背文人經典",
-                "body": "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉主詞為<strong>蟋蟀</strong>（111-1-21）；〈赤壁賦〉洞簫（115-1-35）；〈岳陽樓記〉動靜交錯（115-1-30）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂、劍外春雷）、<strong>朱熹</strong>（半畝方塘）、<strong>王維</strong>／<strong>屈原</strong>（溺水大夫）／<strong>李白</strong>（捉月人）／<strong>蘇軾</strong>（髯蘇，107-1-28）。"
+                "body": "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉主詞為<strong>蟋蟀</strong>（111-1-21）；〈赤壁賦〉洞簫（115-1-35）；〈岳陽樓記〉動靜交錯（115-1-30）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂 115-1-31、劍外春雷 114-1-31）、<strong>朱熹</strong>（半畝方塘，非程子 112-1-27）、<strong>王維</strong>／<strong>屈原</strong>（溺水大夫）／<strong>李白</strong>（捉月人）／<strong>蘇軾</strong>（髯蘇，107-1-28）。"
               }
             ]
           },
@@ -3379,7 +3392,7 @@ window.NUTN_MICRO_TRACKS = [
               [
                 "<strong>古文顏色、時間副詞與狀聲詞</strong>",
                 "• <strong>顏色</strong>：縞／皓＝白色（112-1-32）；朱／絳＝紅；玄／皂＝黑。<br>• <strong>時間</strong>：尋（不久）、即（立刻）、倏而（忽然）（112-1-35）。<br>• <strong>狀聲詞（108-1-33）</strong>：<strong>關關、啾啾、嚶嚶、啞啞、唧唧</strong>（形容鳥鳴，共 5 個）；嗡嗡（蚊蟲）、丁丁（伐木）。",
-                "余秋雨《千年一嘆》比喻金字塔如預測天體規律的《<strong>易經</strong>》（107-1-31）。"
+                "余秋雨《千年一嘆》比喻金字塔如《<strong>易經</strong>》（107-1-31）；〈教育反思〉諷刺亞洲生欠缺<strong>獨立思考</strong>（107-1-35）。"
               ]
             ]
           }
@@ -3427,8 +3440,8 @@ window.NUTN_MICRO_TRACKS = [
             "type": "cards",
             "items": [
               {
-                "title": "現代詩賞析與臺灣閩南語俗諺（109、110、114）",
-                "body": "• <strong>現代詩</strong>：余光中「蟬聲沉落、蛙聲升起」＝夏天黃昏（111-1-31）；向明＝家（111-1-27）；席慕蓉＝良辰易逝（114-1-30）。<br>• <strong>臺灣俗諺與詞彙</strong>：<strong>「李鹹」＝蜜餞</strong>（109-1-27）；「六月芥菜（假有心）」＝虛情假意（114-1-33）；「芥菜不割不成欉」＝玉不琢不成器、「千金買厝，萬金買厝邊」＝里仁為美、「講一個影，生一個子」＝穿鑿附會；<strong>「日頭赤炎炎，隨人顧生命」</strong>指各自顧命，非「生死有命」（110-1-27）。"
+                "title": "現代詩賞析與臺灣閩南語俗諺（109、110、114、115）",
+                "body": "• <strong>現代詩</strong>：余光中「蟬聲沉落、蛙聲升起」＝夏天黃昏（111-1-31）；余光中〈迴旋曲〉「在水中央」化用<strong>《詩經．蒹葭》</strong>（114-1-27）；向明＝家（111-1-27）；席慕蓉＝良辰易逝（114-1-30）；蔣勳〈捨得、捨不得〉藉景抒情生命感悟（115-1-26）。<br>• <strong>臺灣俗諺與詞彙</strong>：<strong>「李鹹」＝蜜餞</strong>（109-1-27）；「六月芥菜（假有心）」＝虛情假意（114-1-33）；「芥菜不割不成欉」＝玉不琢不成器、「千金買厝，萬金買厝邊」＝里仁為美、「講一個影，生一個子」＝穿鑿附會；<strong>「日頭赤炎炎，隨人顧生命」</strong>指各自顧命，非「生死有命」（110-1-27）。"
               }
             ]
           }
@@ -3481,13 +3494,13 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
-                "<strong>文學體裁、小說與戲曲<br>（108-1-24/25、110-1-23/32）</strong>",
-                "• <strong>漢賦</strong>：鋪張華麗詞藻、敘事寫物並寄託諷諭（108-1-24）。<br>• <strong>晚清四大譴責小說</strong>：李伯元《官場現形記》、吳趼人《二十年目睹之怪現狀》、劉鶚《老殘遊記》、曾樸《孽海花》（108-1-25）。<br>• <strong>湯顯祖《牡丹亭》</strong>：含〈遊園驚夢〉〈離魂尋夢〉〈拾畫叫畫〉（〈紫釵〉屬《紫釵記》，110-1-23）。<br>• <strong>金聖歎六才子書 vs. 李漁四大奇書</strong>：共同收錄<strong>《水滸傳》</strong>（110-1-32）；木牛流馬出《三國演義》（110-1-26）。",
-                "《莊子》「固將自化」屬道家思想（110-1-24）；《老子》「<strong>大巧若拙，大辯若訥</strong>」（108-1-34）。"
+                "<strong>文學體裁、小說與古文要旨<br>（108-1-24/25、110-1-23/32）</strong>",
+                "• <strong>漢賦</strong>：鋪張華麗、敘事寫物並寄託諷諭（108-1-24）。<br>• <strong>晚清四大譴責小說</strong>：《官場現形記》《二十年目睹之怪現狀》《老殘遊記》《孽海花》（108-1-25）。<br>• <strong>湯顯祖《牡丹亭》</strong>：含〈遊園驚夢〉〈離魂尋夢〉〈拾畫叫畫〉（〈紫釵〉屬《紫釵記》110-1-23）；<strong>《水滸傳》</strong>同列六才子書與四大奇書（110-1-32）；木牛流馬出《三國演義》（110-1-26）。<br>• <strong>古文名篇精義</strong>：柳宗元〈答韋中立論師道書〉「<strong>廉之欲其節</strong>」＝文章精簡節制（112-1-31）；《莊子》「<strong>躊躇滿志</strong>」＝從容自得（111-1-30）、「固將自化」（110-1-24）；《老子》「<strong>大巧若拙，大辯若訥</strong>」（108-1-34）。",
+                "《聊齋．促織》「<strong>不中於款</strong>」＝不合規格標準（113-1-32）；〈滕王閣序〉「<strong>盈虛之有數</strong>」＝盛衰各有<strong>規律定則</strong>（113-1-33）；「<strong>然</strong>」＝……的樣子（蹴然/坦然，112-1-23）。"
               ],
               [
                 "<strong>文言實虛詞與一詞多義</strong>",
-                "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，111-1-25）｜• <strong>風流</strong>：才華／「雲散而風流」（消散，111-1-26）<br>• <strong>區區</strong>：忠愛誠摯（113-1-27）｜• <strong>緣</strong>：攀爬（113-1-30）｜• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）<br>• <strong>賊</strong>：動詞「殘害」2 處（110-1-33、111-1-34）｜• <strong>止</strong>：《詩經》「高山仰止」句末語氣「<strong>助詞</strong>」（110-1-25）<br>• <strong>不省所怙</strong>：「怙」＝父親，意為<strong>不識其父</strong>（109-1-29）；「戚戚＝憂慮、汲汲＝急切」（106-1-29）｜• <strong>為</strong>：介詞（109-1-31）。",
+                "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，111-1-25）｜• <strong>風流</strong>：才華／「雲散而風流」（消散，111-1-26）<br>• <strong>區區</strong>：忠愛誠摯（113-1-27）｜• <strong>緣</strong>：攀爬（113-1-30）｜• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）<br>• <strong>文</strong>：《荀子．天論》「以文之也」＝動詞「<strong>文飾政事</strong>」（112-1-26）｜• <strong>賊</strong>：殘害（110-1-33、111-1-34）｜• <strong>止</strong>：句末語氣「<strong>助詞</strong>」（110-1-25）<br>• <strong>不省所怙</strong>：「怙」＝父親，不識其父（109-1-29）；「戚戚＝憂慮、汲汲＝急切」（106-1-29）｜• <strong>為</strong>：介詞（109-1-31）。",
                 "《學記》、〈五柳先生傳〉、〈祭十二郎文〉與賈島〈尋隱者不遇〉（作者、童子、師傅、童子，107-1-26）皆考過！"
               ]
             ]
@@ -3497,7 +3510,7 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "絕句排序法 ＆ 必背文人經典",
-                "body": "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉主詞為<strong>蟋蟀</strong>（111-1-21）；〈赤壁賦〉洞簫（115-1-35）；〈岳陽樓記〉動靜交錯（115-1-30）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂、劍外春雷）、<strong>朱熹</strong>（半畝方塘）、<strong>王維</strong>／<strong>屈原</strong>（溺水大夫）／<strong>李白</strong>（捉月人）／<strong>蘇軾</strong>（髯蘇，107-1-28）。"
+                "body": "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉主詞為<strong>蟋蟀</strong>（111-1-21）；〈赤壁賦〉洞簫（115-1-35）；〈岳陽樓記〉動靜交錯（115-1-30）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂 115-1-31、劍外春雷 114-1-31）、<strong>朱熹</strong>（半畝方塘，非程子 112-1-27）、<strong>王維</strong>／<strong>屈原</strong>（溺水大夫）／<strong>李白</strong>（捉月人）／<strong>蘇軾</strong>（髯蘇，107-1-28）。"
               }
             ]
           }
@@ -3618,9 +3631,9 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
-                "<strong>三角形全等／相似、面積比與鈍角</strong>",
-                "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）；正多邊形網格找 SSS 全等（110-2-14）。<br>• <strong>面積比</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15）。<br>• <strong>鈍角三角形</strong>：最長邊 <i>c</i> 滿足 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong> 且 <i>a</i>+<i>b</i> &gt; <i>c</i>（112-2-11）。",
-                "115-2-01（三邊比例相似）、115-2-08（外角平分線夾角 90°−∠B/2）。"
+                "<strong>三角形全等／相似、面積比與海龍極值</strong>",
+                "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）；正多邊形網格找 SSS 全等（110-2-14）；等腰直角 K 型全等（115-2-06）。<br>• <strong>面積比＆旋轉</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15、115-2-03）；正三角形繞重心旋轉不改變重疊面積（114-2-13）。<br>• <strong>鈍角＆海龍面積</strong>：鈍角 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong>（112-2-11）；海龍公式 √[<i>s</i>(<i>s</i>−<i>a</i>)(<i>s</i>−<i>b</i>)(<i>s</i>−<i>c</i>)] 搭柯西求內點垂距平方和最小值（113-2-07）。",
+                "115-2-01（三邊比例相似）、115-2-08（外角平分線夾角 90°−∠B/2）、109-2-03（無理邊長畢氏檢驗）。"
               ]
             ]
           }
@@ -3683,9 +3696,9 @@ window.NUTN_MICRO_TRACKS = [
                 "108-2-05（對頂角 AA 相似）、108-2-11（角平分線比＋共高面積比）。"
               ],
               [
-                "<strong>三角形全等／相似、面積比與鈍角</strong>",
-                "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）；正多邊形網格找 SSS 全等（110-2-14）。<br>• <strong>面積比</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15）。<br>• <strong>鈍角三角形</strong>：最長邊 <i>c</i> 滿足 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong> 且 <i>a</i>+<i>b</i> &gt; <i>c</i>（112-2-11）。",
-                "115-2-01（三邊比例相似）、115-2-08（外角平分線夾角 90°−∠B/2）。"
+                "<strong>三角形全等／相似、面積比與海龍極值</strong>",
+                "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）；正多邊形網格找 SSS 全等（110-2-14）；等腰直角 K 型全等（115-2-06）。<br>• <strong>面積比＆旋轉</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15、115-2-03）；正三角形繞重心旋轉不改變重疊面積（114-2-13）。<br>• <strong>鈍角＆海龍面積</strong>：鈍角 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong>（112-2-11）；海龍公式 √[<i>s</i>(<i>s</i>−<i>a</i>)(<i>s</i>−<i>b</i>)(<i>s</i>−<i>c</i>)] 搭柯西求內點垂距平方和最小值（113-2-07）。",
+                "115-2-01（三邊比例相似）、115-2-08（外角平分線夾角 90°−∠B/2）、109-2-03（無理邊長畢氏檢驗）。"
               ]
             ]
           }
@@ -3741,9 +3754,9 @@ window.NUTN_MICRO_TRACKS = [
                 "108-2-05（對頂角 AA 相似）、108-2-11（角平分線比＋共高面積比）。"
               ],
               [
-                "<strong>三角形全等／相似、面積比與鈍角</strong>",
-                "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）；正多邊形網格找 SSS 全等（110-2-14）。<br>• <strong>面積比</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15）。<br>• <strong>鈍角三角形</strong>：最長邊 <i>c</i> 滿足 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong> 且 <i>a</i>+<i>b</i> &gt; <i>c</i>（112-2-11）。",
-                "115-2-01（三邊比例相似）、115-2-08（外角平分線夾角 90°−∠B/2）。"
+                "<strong>三角形全等／相似、面積比與海龍極值</strong>",
+                "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）；正多邊形網格找 SSS 全等（110-2-14）；等腰直角 K 型全等（115-2-06）。<br>• <strong>面積比＆旋轉</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15、115-2-03）；正三角形繞重心旋轉不改變重疊面積（114-2-13）。<br>• <strong>鈍角＆海龍面積</strong>：鈍角 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong>（112-2-11）；海龍公式 √[<i>s</i>(<i>s</i>−<i>a</i>)(<i>s</i>−<i>b</i>)(<i>s</i>−<i>c</i>)] 搭柯西求內點垂距平方和最小值（113-2-07）。",
+                "115-2-01（三邊比例相似）、115-2-08（外角平分線夾角 90°−∠B/2）、109-2-03（無理邊長畢氏檢驗）。"
               ]
             ]
           }
@@ -3794,9 +3807,9 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
-                "<strong>三角形全等／相似、面積比與鈍角</strong>",
-                "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）；正多邊形網格找 SSS 全等（110-2-14）。<br>• <strong>面積比</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15）。<br>• <strong>鈍角三角形</strong>：最長邊 <i>c</i> 滿足 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong> 且 <i>a</i>+<i>b</i> &gt; <i>c</i>（112-2-11）。",
-                "115-2-01（三邊比例相似）、115-2-08（外角平分線夾角 90°−∠B/2）。"
+                "<strong>三角形全等／相似、面積比與海龍極值</strong>",
+                "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）；正多邊形網格找 SSS 全等（110-2-14）；等腰直角 K 型全等（115-2-06）。<br>• <strong>面積比＆旋轉</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15、115-2-03）；正三角形繞重心旋轉不改變重疊面積（114-2-13）。<br>• <strong>鈍角＆海龍面積</strong>：鈍角 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong>（112-2-11）；海龍公式 √[<i>s</i>(<i>s</i>−<i>a</i>)(<i>s</i>−<i>b</i>)(<i>s</i>−<i>c</i>)] 搭柯西求內點垂距平方和最小值（113-2-07）。",
+                "115-2-01（三邊比例相似）、115-2-08（外角平分線夾角 90°−∠B/2）、109-2-03（無理邊長畢氏檢驗）。"
               ]
             ]
           }
@@ -3915,13 +3928,13 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>圓心角、圓周角與垂徑</strong>",
-                "① 弦心距垂直平分弦，搭半徑用畢氏定理（109-2-12、115-2-09）。<br>② 同弧所對<strong>圓周角＝圓心角的一半</strong>；<strong>直徑對圓周角＝90°</strong>（108-2-14）。<br>③ 凸 <i>n</i> 邊形<strong>外角和恆為 360°</strong>（106-2-06）。",
+                "① 弦心距垂直平分弦，搭半徑用畢氏定理（109-2-12、115-2-09）。<br>② 同弧所對<strong>圓周角＝圓心角的一半</strong>；<strong>直徑對圓周角＝90°</strong>（108-2-14）；圓周角轉弧度（111-2-09）。<br>③ 凸 <i>n</i> 邊形<strong>外角和恆為 360°</strong>（106-2-06）。",
                 "113-2-09（弧長加弦長）、108-2-14（雙直徑算圓周角）、106-2-06（正五邊形外角和＝360°）。"
               ],
               [
                 "<strong>空間平行垂直 ＆ 四邊形對角線</strong>",
                 "• <strong>空間基本定理</strong>：過「已知平面外一點」，<strong>恰有唯一一個平面</strong>與原平面平行（其餘對直線平行、對平面垂直皆有無窮多，106-2-05）。<br>• <strong>梯形</strong>：兩腰中點連線＝(上底+下底)/2；對角線中點連線＝|下底−上底|/2（115-2-15）。",
-                "108-2-01（坐標直角梯形面積＝30）、113-2-12（四邊形判別）。"
+                "108-2-01（坐標直角梯形面積＝30）、113-2-11/12（坐標四邊形與對角線判別）。"
               ]
             ]
           }
@@ -3999,7 +4012,7 @@ window.NUTN_MICRO_TRACKS = [
               [
                 "<strong>立體：角柱、角錐與圓錐表面積</strong>",
                 "• <strong><i>n</i> 角柱</strong>：頂點 <strong>2<i>n</i>（必偶數）</strong>、邊 <strong>3<i>n</i></strong>、面 <i>n</i>+2；堆疊後只算露出表面積（110-2-10）。<br>• <strong>圓錐表面積</strong>＝側扇形 <strong>π<i>R</i>²×(<i>θ</i>/360°)</strong> ＋ 底圓 <strong>π<i>r</i>²</strong>（且底圓周長 2π<i>r</i>＝扇形弧長，108-2-12）。",
-                "114-2-08（角柱頂點必偶數）、109-2-15（已知一面面積與表面積求長方體積木數＝72）。"
+                "114-2-08（角柱頂點必偶數）、112-2-03（房屋展開圖）、109-2-15（表面積反推積木數＝72）。"
               ]
             ]
           },
@@ -4008,7 +4021,7 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "坐標平移、象限判別與幾何規律計數",
-                "body": "• <strong>坐標平移</strong>：向右 +x、向左 −x、向上 +y、向下 −y（106-2-12、112-2-12、113-2-11）；先標出第一象限兩點相對大小再判符號（110-2-03）。<br>• <strong>規律與拼圖重疊</strong>：重疊拼圖（110-2-15）每加 1 片只增固定淨長；步道地磚規律（110-2-09）先數「每格固定多幾個」再加「首尾兩端固定數」。<br>• <strong>線對稱與直線對稱點</strong>：正 <i>n</i> 邊形有 <i>n</i> 條對稱軸（114-2-03）；原點對 <i>ax</i>+<i>by</i>=<i>d</i> 對稱點為 <strong>(2<i>ad</i>/(<i>a</i>²+<i>b</i>²), 2<i>bd</i>/(<i>a</i>²+<i>b</i>²))</strong>（114-2-02）。"
+                "body": "• <strong>坐標平移</strong>：向右 +x、向左 −x、向上 +y、向下 −y（106-2-12、111-2-03/06、112-2-12、113-2-11）；先標出第一象限兩點相對大小再判符號（110-2-03）。<br>• <strong>規律與拼圖重疊</strong>：重疊拼圖（110-2-15）每加 1 片只增固定淨長；步道地磚規律（110-2-09）先數「每格固定多幾個」再加「首尾兩端固定數」。<br>• <strong>線對稱與直線對稱點</strong>：正 <i>n</i> 邊形有 <i>n</i> 條對稱軸（114-2-03）；原點對 <i>ax</i>+<i>by</i>=<i>d</i> 對稱點為 <strong>(2<i>ad</i>/(<i>a</i>²+<i>b</i>²), 2<i>bd</i>/(<i>a</i>²+<i>b</i>²))</strong>（114-2-02）。"
               }
             ]
           }
@@ -4061,12 +4074,12 @@ window.NUTN_MICRO_TRACKS = [
               [
                 "<strong>立體：角柱、角錐與圓錐表面積</strong>",
                 "• <strong><i>n</i> 角柱</strong>：頂點 <strong>2<i>n</i>（必偶數）</strong>、邊 <strong>3<i>n</i></strong>、面 <i>n</i>+2；堆疊後只算露出表面積（110-2-10）。<br>• <strong>圓錐表面積</strong>＝側扇形 <strong>π<i>R</i>²×(<i>θ</i>/360°)</strong> ＋ 底圓 <strong>π<i>r</i>²</strong>（且底圓周長 2π<i>r</i>＝扇形弧長，108-2-12）。",
-                "114-2-08（角柱頂點必偶數）、109-2-15（已知一面面積與表面積求長方體積木數＝72）。"
+                "114-2-08（角柱頂點必偶數）、112-2-03（房屋展開圖）、109-2-15（表面積反推積木數＝72）。"
               ],
               [
                 "<strong>空間平行垂直 ＆ 四邊形對角線</strong>",
                 "• <strong>空間基本定理</strong>：過「已知平面外一點」，<strong>恰有唯一一個平面</strong>與原平面平行（其餘對直線平行、對平面垂直皆有無窮多，106-2-05）。<br>• <strong>梯形</strong>：兩腰中點連線＝(上底+下底)/2；對角線中點連線＝|下底−上底|/2（115-2-15）。",
-                "108-2-01（坐標直角梯形面積＝30）、113-2-12（四邊形判別）。"
+                "108-2-01（坐標直角梯形面積＝30）、113-2-11/12（坐標四邊形與對角線判別）。"
               ]
             ]
           },
@@ -4075,7 +4088,7 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "坐標平移、象限判別與幾何規律計數",
-                "body": "• <strong>坐標平移</strong>：向右 +x、向左 −x、向上 +y、向下 −y（106-2-12、112-2-12、113-2-11）；先標出第一象限兩點相對大小再判符號（110-2-03）。<br>• <strong>規律與拼圖重疊</strong>：重疊拼圖（110-2-15）每加 1 片只增固定淨長；步道地磚規律（110-2-09）先數「每格固定多幾個」再加「首尾兩端固定數」。<br>• <strong>線對稱與直線對稱點</strong>：正 <i>n</i> 邊形有 <i>n</i> 條對稱軸（114-2-03）；原點對 <i>ax</i>+<i>by</i>=<i>d</i> 對稱點為 <strong>(2<i>ad</i>/(<i>a</i>²+<i>b</i>²), 2<i>bd</i>/(<i>a</i>²+<i>b</i>²))</strong>（114-2-02）。"
+                "body": "• <strong>坐標平移</strong>：向右 +x、向左 −x、向上 +y、向下 −y（106-2-12、111-2-03/06、112-2-12、113-2-11）；先標出第一象限兩點相對大小再判符號（110-2-03）。<br>• <strong>規律與拼圖重疊</strong>：重疊拼圖（110-2-15）每加 1 片只增固定淨長；步道地磚規律（110-2-09）先數「每格固定多幾個」再加「首尾兩端固定數」。<br>• <strong>線對稱與直線對稱點</strong>：正 <i>n</i> 邊形有 <i>n</i> 條對稱軸（114-2-03）；原點對 <i>ax</i>+<i>by</i>=<i>d</i> 對稱點為 <strong>(2<i>ad</i>/(<i>a</i>²+<i>b</i>²), 2<i>bd</i>/(<i>a</i>²+<i>b</i>²))</strong>（114-2-02）。"
               }
             ]
           }
@@ -4135,7 +4148,7 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>圓心角、圓周角與垂徑</strong>",
-                "① 弦心距垂直平分弦，搭半徑用畢氏定理（109-2-12、115-2-09）。<br>② 同弧所對<strong>圓周角＝圓心角的一半</strong>；<strong>直徑對圓周角＝90°</strong>（108-2-14）。<br>③ 凸 <i>n</i> 邊形<strong>外角和恆為 360°</strong>（106-2-06）。",
+                "① 弦心距垂直平分弦，搭半徑用畢氏定理（109-2-12、115-2-09）。<br>② 同弧所對<strong>圓周角＝圓心角的一半</strong>；<strong>直徑對圓周角＝90°</strong>（108-2-14）；圓周角轉弧度（111-2-09）。<br>③ 凸 <i>n</i> 邊形<strong>外角和恆為 360°</strong>（106-2-06）。",
                 "113-2-09（弧長加弦長）、108-2-14（雙直徑算圓周角）、106-2-06（正五邊形外角和＝360°）。"
               ]
             ]
@@ -4191,7 +4204,7 @@ window.NUTN_MICRO_TRACKS = [
               [
                 "<strong>空間平行垂直 ＆ 四邊形對角線</strong>",
                 "• <strong>空間基本定理</strong>：過「已知平面外一點」，<strong>恰有唯一一個平面</strong>與原平面平行（其餘對直線平行、對平面垂直皆有無窮多，106-2-05）。<br>• <strong>梯形</strong>：兩腰中點連線＝(上底+下底)/2；對角線中點連線＝|下底−上底|/2（115-2-15）。",
-                "108-2-01（坐標直角梯形面積＝30）、113-2-12（四邊形判別）。"
+                "108-2-01（坐標直角梯形面積＝30）、113-2-11/12（坐標四邊形與對角線判別）。"
               ]
             ]
           },
@@ -4200,7 +4213,7 @@ window.NUTN_MICRO_TRACKS = [
             "items": [
               {
                 "title": "坐標平移、象限判別與幾何規律計數",
-                "body": "• <strong>坐標平移</strong>：向右 +x、向左 −x、向上 +y、向下 −y（106-2-12、112-2-12、113-2-11）；先標出第一象限兩點相對大小再判符號（110-2-03）。<br>• <strong>規律與拼圖重疊</strong>：重疊拼圖（110-2-15）每加 1 片只增固定淨長；步道地磚規律（110-2-09）先數「每格固定多幾個」再加「首尾兩端固定數」。<br>• <strong>線對稱與直線對稱點</strong>：正 <i>n</i> 邊形有 <i>n</i> 條對稱軸（114-2-03）；原點對 <i>ax</i>+<i>by</i>=<i>d</i> 對稱點為 <strong>(2<i>ad</i>/(<i>a</i>²+<i>b</i>²), 2<i>bd</i>/(<i>a</i>²+<i>b</i>²))</strong>（114-2-02）。"
+                "body": "• <strong>坐標平移</strong>：向右 +x、向左 −x、向上 +y、向下 −y（106-2-12、111-2-03/06、112-2-12、113-2-11）；先標出第一象限兩點相對大小再判符號（110-2-03）。<br>• <strong>規律與拼圖重疊</strong>：重疊拼圖（110-2-15）每加 1 片只增固定淨長；步道地磚規律（110-2-09）先數「每格固定多幾個」再加「首尾兩端固定數」。<br>• <strong>線對稱與直線對稱點</strong>：正 <i>n</i> 邊形有 <i>n</i> 條對稱軸（114-2-03）；原點對 <i>ax</i>+<i>by</i>=<i>d</i> 對稱點為 <strong>(2<i>ad</i>/(<i>a</i>²+<i>b</i>²), 2<i>bd</i>/(<i>a</i>²+<i>b</i>²))</strong>（114-2-02）。"
               }
             ]
           }
@@ -4253,9 +4266,9 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
-                "<strong>有理數、質數與標準分解式</strong>",
-                "• <strong>有理數</strong>：能寫成整數分數 <i>p</i>/<i>q</i>（含整數、有限小數、<strong>循環小數</strong> 0.3̄=1/3）；<strong>無理數</strong>：√2、π 等不循環無限小數（106-2-03）。<br>• <strong>標準分解式</strong>：底數必全為「質數」（1 不是質數，6/8 非質數，106-2-13）；<strong>親和數</strong>＝兩數各自真因數和互為對方（106-2-01）。<br>• <strong>12 倍數</strong>：同時為 4（末兩位）且 3（數字和）倍數（114-2-09）。",
-                "109-2-06（單價必大於 10 且整除 36 ⇒ 僅 12,18,36）；113-2-06（互質與因數）。"
+                "<strong>有理數、質數互質與標準分解式</strong>",
+                "• <strong>有理數</strong>：能寫成整數分數 <i>p</i>/<i>q</i>（含整數、有限小數、<strong>循環小數</strong> 0.3̄=1/3，106-2-03；窮舉約分去重，107-2-02）；<strong>無理數</strong>：√2、π。<br>• <strong>質數與互質鐵律（112-2-15）</strong>：<strong>1 不是質數、2 是唯一偶質數</strong>；相異兩質數必互質（但互質兩數未必皆質數，如 4 與 9）；兩偶數必不互質；50 樓除 1 外須覆蓋所有<strong>質數</strong>樓層（114-2-10）。<br>• <strong>標準分解式與整除</strong>：底數必全為質數（106-2-13、111-2-04/12）；12 倍數看 4 與 3（114-2-09）；分離常數判整除（113-2-01）。",
+                "109-2-06（單價 &gt; 10 整除 36 ⇒ 僅 12,18,36）；113-2-06（互質與因數）；106-2-01（親和數）。"
               ]
             ]
           }
@@ -4308,9 +4321,9 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
-                "<strong>有理數、質數與標準分解式</strong>",
-                "• <strong>有理數</strong>：能寫成整數分數 <i>p</i>/<i>q</i>（含整數、有限小數、<strong>循環小數</strong> 0.3̄=1/3）；<strong>無理數</strong>：√2、π 等不循環無限小數（106-2-03）。<br>• <strong>標準分解式</strong>：底數必全為「質數」（1 不是質數，6/8 非質數，106-2-13）；<strong>親和數</strong>＝兩數各自真因數和互為對方（106-2-01）。<br>• <strong>12 倍數</strong>：同時為 4（末兩位）且 3（數字和）倍數（114-2-09）。",
-                "109-2-06（單價必大於 10 且整除 36 ⇒ 僅 12,18,36）；113-2-06（互質與因數）。"
+                "<strong>有理數、質數互質與標準分解式</strong>",
+                "• <strong>有理數</strong>：能寫成整數分數 <i>p</i>/<i>q</i>（含整數、有限小數、<strong>循環小數</strong> 0.3̄=1/3，106-2-03；窮舉約分去重，107-2-02）；<strong>無理數</strong>：√2、π。<br>• <strong>質數與互質鐵律（112-2-15）</strong>：<strong>1 不是質數、2 是唯一偶質數</strong>；相異兩質數必互質（但互質兩數未必皆質數，如 4 與 9）；兩偶數必不互質；50 樓除 1 外須覆蓋所有<strong>質數</strong>樓層（114-2-10）。<br>• <strong>標準分解式與整除</strong>：底數必全為質數（106-2-13、111-2-04/12）；12 倍數看 4 與 3（114-2-09）；分離常數判整除（113-2-01）。",
+                "109-2-06（單價 &gt; 10 整除 36 ⇒ 僅 12,18,36）；113-2-06（互質與因數）；106-2-01（親和數）。"
               ]
             ]
           },
@@ -4399,9 +4412,9 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
-                "<strong>最簡根式、指數律與單位換算</strong>",
-                "• <strong>最簡根式</strong>：根號內無平方因數、無分數/小數且分母無根號（√26/2 最簡，109-2-02）。<br>• <strong>指數律</strong>：<i>aᵐ</i>÷<i>aⁿ</i>＝<i>aᵐ⁻ⁿ</i>（106-2-08）；4⁻²×5⁻³＝2⁻⁴×5⁻³＝0.5×10⁻³＝5×10⁻⁴（109-2-08）；<strong>2²⁰−2¹⁹＝2¹⁹</strong>（113-2-08）。<br>• <strong>微米 vs. 奈米</strong>：1 微米＝10⁻⁶ m＝<strong>1000 奈米</strong>（108-2-04）；科學記號先對齊次方再相加（108-2-07）。",
-                "注意負號：(−4²)＝−16 ≠ (−4)²＝16（112-2-02、114-2-01）；(A+B)÷C 務必加括號（106-2-15）。"
+                "<strong>最簡根式、指數律、四則與單位換算</strong>",
+                "• <strong>最簡根式</strong>：根號內無平方因數、無分數且分母無根號（√26/2，109-2-02；111-2-01 化簡比係數）。<br>• <strong>指數律＆四則</strong>：<i>aᵐ</i>÷<i>aⁿ</i>＝<i>aᵐ⁻ⁿ</i>（106-2-08）；4⁻²×5⁻³＝5×10⁻⁴（109-2-08）；<strong>2²⁰−2¹⁹＝2¹⁹</strong>（113-2-08）；先乘除後加減與中括號（108-2-02、110-2-01）。<br>• <strong>微米 vs. 奈米</strong>：1 微米＝10⁻⁶ m＝<strong>1000 奈米</strong>（108-2-04）；科學記號對齊次方相加（108-2-07）。",
+                "注意負號：(−4²)＝−16 ≠ (−4)²＝16（112-2-02、113-2-15、114-2-01）；(A+B)÷C 務必加括號（106-2-15）。"
               ]
             ]
           }
@@ -4460,9 +4473,9 @@ window.NUTN_MICRO_TRACKS = [
             ],
             "rows": [
               [
-                "<strong>最簡根式、指數律與單位換算</strong>",
-                "• <strong>最簡根式</strong>：根號內無平方因數、無分數/小數且分母無根號（√26/2 最簡，109-2-02）。<br>• <strong>指數律</strong>：<i>aᵐ</i>÷<i>aⁿ</i>＝<i>aᵐ⁻ⁿ</i>（106-2-08）；4⁻²×5⁻³＝2⁻⁴×5⁻³＝0.5×10⁻³＝5×10⁻⁴（109-2-08）；<strong>2²⁰−2¹⁹＝2¹⁹</strong>（113-2-08）。<br>• <strong>微米 vs. 奈米</strong>：1 微米＝10⁻⁶ m＝<strong>1000 奈米</strong>（108-2-04）；科學記號先對齊次方再相加（108-2-07）。",
-                "注意負號：(−4²)＝−16 ≠ (−4)²＝16（112-2-02、114-2-01）；(A+B)÷C 務必加括號（106-2-15）。"
+                "<strong>最簡根式、指數律、四則與單位換算</strong>",
+                "• <strong>最簡根式</strong>：根號內無平方因數、無分數且分母無根號（√26/2，109-2-02；111-2-01 化簡比係數）。<br>• <strong>指數律＆四則</strong>：<i>aᵐ</i>÷<i>aⁿ</i>＝<i>aᵐ⁻ⁿ</i>（106-2-08）；4⁻²×5⁻³＝5×10⁻⁴（109-2-08）；<strong>2²⁰−2¹⁹＝2¹⁹</strong>（113-2-08）；先乘除後加減與中括號（108-2-02、110-2-01）。<br>• <strong>微米 vs. 奈米</strong>：1 微米＝10⁻⁶ m＝<strong>1000 奈米</strong>（108-2-04）；科學記號對齊次方相加（108-2-07）。",
+                "注意負號：(−4²)＝−16 ≠ (−4)²＝16（112-2-02、113-2-15、114-2-01）；(A+B)÷C 務必加括號（106-2-15）。"
               ]
             ]
           },
@@ -4584,8 +4597,8 @@ window.NUTN_MICRO_TRACKS = [
                 "body": "• 求 1/1 + 1/(1+2) + … + 1/(1+2+…+30)：第 <i>k</i> 項分母為 <i>k</i>(<i>k</i>+1)/2，取倒數為 2/[<i>k</i>(<i>k</i>+1)] = <strong>2 × (1/<i>k</i> − 1/(<i>k</i>+1))</strong>！<br>• 前後項互相抵消後，前 <i>n</i> 項和直接等於 <strong>2<i>n</i> / (<i>n</i>+1)</strong>（例 <i>n</i>=30 得 <strong>60/31</strong>）。"
               },
               {
-                "title": "倒水等總量、電量分段、月曆週數推理",
-                "body": "• <strong>倒水前後總體積不變</strong>：∑(底面積×高度) 保持不變列一元一次（108-2-03）。<br>• <strong>電量比例分段</strong>：已耗 8/36＝2/9 ⇒ 剩餘電量 7/9 × 影片總時數（108-2-06）。<br>• <strong>月曆 2×2 方框／輪胎週次</strong>：方框總和 4<i>x</i>+16（114-2-07）；一年約 52 週（108-2-08）。"
+                "title": "倒水等總量、電量分段、計算機週期與月曆方格",
+                "body": "• <strong>倒水前後總體積不變</strong>：∑(底面積×高度) 不變列式（108-2-03）；<strong>電量分段</strong>（108-2-06）。<br>• <strong>迴圈週期與推理</strong>：計算機按鍵重複「√、1/<i>x</i>、<i>x</i>²」找出 6 步循環週期（114-2-14）；3×3 方格不重複推算 <i>M</i>+<i>N</i>（112-2-07）；月曆 2×2 方框 4<i>x</i>+16（114-2-07）；一年約 52 週（108-2-08）；數線正負（112-2-04）。"
               }
             ]
           }
@@ -4635,8 +4648,8 @@ window.NUTN_MICRO_TRACKS = [
             "type": "cards",
             "items": [
               {
-                "title": "倒水等總量、電量分段、月曆週數推理",
-                "body": "• <strong>倒水前後總體積不變</strong>：∑(底面積×高度) 保持不變列一元一次（108-2-03）。<br>• <strong>電量比例分段</strong>：已耗 8/36＝2/9 ⇒ 剩餘電量 7/9 × 影片總時數（108-2-06）。<br>• <strong>月曆 2×2 方框／輪胎週次</strong>：方框總和 4<i>x</i>+16（114-2-07）；一年約 52 週（108-2-08）。"
+                "title": "倒水等總量、電量分段、計算機週期與月曆方格",
+                "body": "• <strong>倒水前後總體積不變</strong>：∑(底面積×高度) 不變列式（108-2-03）；<strong>電量分段</strong>（108-2-06）。<br>• <strong>迴圈週期與推理</strong>：計算機按鍵重複「√、1/<i>x</i>、<i>x</i>²」找出 6 步循環週期（114-2-14）；3×3 方格不重複推算 <i>M</i>+<i>N</i>（112-2-07）；月曆 2×2 方框 4<i>x</i>+16（114-2-07）；一年約 52 週（108-2-08）；數線正負（112-2-04）。"
               }
             ]
           }
@@ -4770,7 +4783,7 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>分式／一元二次方程式</strong>",
-                "• 分式方程式求解後<strong>務必代回驗根（分母≠0）</strong>（114-2-05）。<br>• <i>ax</i>²+<i>bx</i>+<i>c</i>=0 <strong>兩根互為相反數 ⇔ <i>b</i>=0</strong> 且 Δ≥0（114-2-06）。",
+                "• 分式方程式求解後<strong>務必代回驗根（分母≠0）</strong>（114-2-05）。<br>• <i>ax</i>²+<i>bx</i>+<i>c</i>=0 <strong>兩根互為相反數 ⇔ <i>b</i>=0</strong> 且 Δ≥0（114-2-06）；應用列式（106-2-14）。",
                 "112-2-13（正整數根）、106-2-09（代入解求未知數）。"
               ]
             ]
@@ -4821,7 +4834,7 @@ window.NUTN_MICRO_TRACKS = [
             "rows": [
               [
                 "<strong>分式／一元二次方程式</strong>",
-                "• 分式方程式求解後<strong>務必代回驗根（分母≠0）</strong>（114-2-05）。<br>• <i>ax</i>²+<i>bx</i>+<i>c</i>=0 <strong>兩根互為相反數 ⇔ <i>b</i>=0</strong> 且 Δ≥0（114-2-06）。",
+                "• 分式方程式求解後<strong>務必代回驗根（分母≠0）</strong>（114-2-05）。<br>• <i>ax</i>²+<i>bx</i>+<i>c</i>=0 <strong>兩根互為相反數 ⇔ <i>b</i>=0</strong> 且 Δ≥0（114-2-06）；應用列式（106-2-14）。",
                 "112-2-13（正整數根）、106-2-09（代入解求未知數）。"
               ]
             ]
@@ -4869,8 +4882,8 @@ window.NUTN_MICRO_TRACKS = [
           {
             "type": "callout",
             "tone": "tip",
-            "title": "函數、盒狀圖反推與古典機率必備工具",
-            "body": "• <strong>一次函數 <i>y</i> = <i>ax</i> + <i>b</i></strong>：<i>a</i> &gt; 0 往右上、<i>a</i> = 0 為水平常數函數（如過 (−3,4) 與 (−7,4) 即 <i>y</i>=4 過一二象限，110-2-13）；<i>b</i> 為 <i>y</i> 軸截距（106-2-11、112-2-05）。<br>• <strong>二次函數</strong>：頂點式 (<i>h</i>,<i>k</i>)（111-2-08）；兩根式對稱軸 <strong><i>x</i> = (<i>x</i><sub>1</sub>+<i>x</i><sub>2</sub>)/2</strong>（115-2-12）。<br>• <strong>盒狀圖、中位數與平均數（108-2-10/13、109-2-04/09、110-2-02/06、115-2-05）</strong>：6 筆資料可由 min、Q₁、2×Q₂（即 x₃+x₄）、Q₃、max 直接還原總和求平均（108-2-13）；加入第 8 數使中位數落在中間兩數平均（108-2-10）；分組總和反推其餘人平均（109-2-04）。<br>• <strong>古典機率樣本空間</strong>：兩人搭 5 節車廂同車廂機率＝5/25＝1/5（110-2-06）；2 名小孩一男一女＝2/4＝1/2（115-2-02）。"
+            "title": "函數、盒狀圖反推、眾數／比例表格與古典機率必備工具",
+            "body": "• <strong>一次函數 <i>y</i> = <i>ax</i> + <i>b</i></strong>：<i>a</i> &gt; 0 往右上、<i>a</i> = 0 為水平常數函數（過 (−3,4) 與 (−7,4) 即 <i>y</i>=4 過一二象限，110-2-13）；<i>b</i> 為 <i>y</i> 軸截距（106-2-11、112-2-05）。<br>• <strong>二次函數</strong>：頂點式 (<i>h</i>,<i>k</i>)（111-2-08）；兩根式對稱軸 <strong><i>x</i> = (<i>x</i><sub>1</sub>+<i>x</i><sub>2</sub>)/2</strong>（115-2-12）。<br>• <strong>盒狀圖、中位數、眾數與表格比例</strong>：6 筆資料可由 min/Q₁/2Q₂/Q₃/max 還原求平均（108-2-13）；2 組盒狀圖比較（112-2-06）；<strong>眾數</strong>看出現最多次（可並列兩數，如 70 與 71 皆 10 人，114-2-15）；Q₂＝中位數（110-2-02、114-2-04、115-2-05）；加入第 8 數（108-2-10）；分組反推平均（109-2-04）；統計表趨勢（107-2-05）與上下半年比例取公倍數合併（112-2-14）。<br>• <strong>古典機率樣本空間與混箱設數</strong>：兩箱抽球機率比對（109-2-09）；三箱倒入設每箱 12 顆公倍數（115-2-04）；同車廂機率＝5/25＝1/5（110-2-06）；2 名小孩一男一女＝2/4＝1/2（115-2-02）。"
           }
         ],
         "flashcards": [
@@ -4985,8 +4998,8 @@ window.NUTN_MICRO_TRACKS = [
           {
             "type": "callout",
             "tone": "tip",
-            "title": "函數、盒狀圖反推與古典機率必備工具",
-            "body": "• <strong>一次函數 <i>y</i> = <i>ax</i> + <i>b</i></strong>：<i>a</i> &gt; 0 往右上、<i>a</i> = 0 為水平常數函數（如過 (−3,4) 與 (−7,4) 即 <i>y</i>=4 過一二象限，110-2-13）；<i>b</i> 為 <i>y</i> 軸截距（106-2-11、112-2-05）。<br>• <strong>二次函數</strong>：頂點式 (<i>h</i>,<i>k</i>)（111-2-08）；兩根式對稱軸 <strong><i>x</i> = (<i>x</i><sub>1</sub>+<i>x</i><sub>2</sub>)/2</strong>（115-2-12）。<br>• <strong>盒狀圖、中位數與平均數（108-2-10/13、109-2-04/09、110-2-02/06、115-2-05）</strong>：6 筆資料可由 min、Q₁、2×Q₂（即 x₃+x₄）、Q₃、max 直接還原總和求平均（108-2-13）；加入第 8 數使中位數落在中間兩數平均（108-2-10）；分組總和反推其餘人平均（109-2-04）。<br>• <strong>古典機率樣本空間</strong>：兩人搭 5 節車廂同車廂機率＝5/25＝1/5（110-2-06）；2 名小孩一男一女＝2/4＝1/2（115-2-02）。"
+            "title": "函數、盒狀圖反推、眾數／比例表格與古典機率必備工具",
+            "body": "• <strong>一次函數 <i>y</i> = <i>ax</i> + <i>b</i></strong>：<i>a</i> &gt; 0 往右上、<i>a</i> = 0 為水平常數函數（過 (−3,4) 與 (−7,4) 即 <i>y</i>=4 過一二象限，110-2-13）；<i>b</i> 為 <i>y</i> 軸截距（106-2-11、112-2-05）。<br>• <strong>二次函數</strong>：頂點式 (<i>h</i>,<i>k</i>)（111-2-08）；兩根式對稱軸 <strong><i>x</i> = (<i>x</i><sub>1</sub>+<i>x</i><sub>2</sub>)/2</strong>（115-2-12）。<br>• <strong>盒狀圖、中位數、眾數與表格比例</strong>：6 筆資料可由 min/Q₁/2Q₂/Q₃/max 還原求平均（108-2-13）；2 組盒狀圖比較（112-2-06）；<strong>眾數</strong>看出現最多次（可並列兩數，如 70 與 71 皆 10 人，114-2-15）；Q₂＝中位數（110-2-02、114-2-04、115-2-05）；加入第 8 數（108-2-10）；分組反推平均（109-2-04）；統計表趨勢（107-2-05）與上下半年比例取公倍數合併（112-2-14）。<br>• <strong>古典機率樣本空間與混箱設數</strong>：兩箱抽球機率比對（109-2-09）；三箱倒入設每箱 12 顆公倍數（115-2-04）；同車廂機率＝5/25＝1/5（110-2-06）；2 名小孩一男一女＝2/4＝1/2（115-2-02）。"
           }
         ],
         "flashcards": [

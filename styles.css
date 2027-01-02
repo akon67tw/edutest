@@ -2582,4 +2582,203 @@ select:focus, input[type="search"]:focus {
     background: #fafafa !important;
     border: 1px solid #d1d5db !important;
   }
+
+  .review-header-card,
+  .wb-control-card {
+    display: none !important;
+  }
+
+  .wb-print-only-header {
+    display: block !important;
+    margin-bottom: 14px;
+  }
+
+  .wb-group-section {
+    box-shadow: none !important;
+    border-color: #d1d5db !important;
+    background: #ffffff !important;
+    margin-bottom: 14px;
+  }
+
+  .wb-group-header,
+  .wb-formula-box,
+  .bank-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
 }
+
+/* =========================================================
+   MATH CONCEPT WORKBOOK (數學 150 題同概念題本)
+   ========================================================= */
+.wb-promo-banner {
+  margin-top: 14px;
+  background: linear-gradient(135deg, #f0fdfa 0%, #fef3c7 100%);
+  border: 1.5px solid #99f6e4;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.wb-promo-banner strong {
+  display: block;
+  color: var(--primary);
+  font-size: 14.5px;
+  margin-bottom: 2px;
+}
+
+.wb-promo-banner span {
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.wb-control-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+  margin-bottom: 18px;
+}
+
+.wb-control-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.wb-top-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wb-module-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.wb-chip-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 14px;
+  padding: 12px;
+  background: #faf8f2;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.wb-chip {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.wb-chip:hover {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.wb-chip.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.wb-bottom-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+
+.wb-print-only-header {
+  display: none;
+}
+
+.wb-group-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+}
+
+.wb-group-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.wb-group-meta h3 {
+  font-family: "Noto Serif TC", serif;
+  font-size: 19px;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.wb-group-sub {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.wb-group-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wb-formula-box {
+  background: #fefce8;
+  border: 1px solid #fde68a;
+  border-left: 4px solid var(--amber);
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #78350f;
+  margin-bottom: 16px;
+}
+
+.wb-questions-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.wb-num-badge {
+  background: #b45309;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+

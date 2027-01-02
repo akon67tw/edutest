@@ -2,6 +2,7 @@
   const QUESTIONS = window.NUTN_QUESTIONS || [];
   const LESSONS = window.NUTN_LESSONS || [];
   const MICRO_TRACKS = window.NUTN_MICRO_TRACKS || [];
+  const MATH_WORKBOOK = window.NUTN_MATH_WORKBOOK || [];
   const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
   const OPT_KEYS = ["A", "B", "C", "D"];
 
@@ -46,6 +47,11 @@
   let fullHandoutMode = false;
   let blurMode = false;
   let flippedCards = new Set();
+
+  // Math Concept Workbook state
+  let mathWbModule = "ALL";
+  let mathWbGroupId = "ALL";
+  let mathWbShowAns = true;
 
   // Pomodoro state (25:00 = 1500 sec)
   let pomoSeconds = 1500;
@@ -302,6 +308,17 @@
             <h2>${esc(step.title)}</h2>
             <p class="chapter-weight">${esc(step.weightNote)}</p>
             <div class="mnemonic-box lesson-content">${step.mnemonic}</div>
+            ${
+              step.id === "step4"
+                ? `<div class="wb-promo-banner no-print">
+                     <div>
+                       <strong>📐 想直接「以題代學」？</strong>
+                       <span>我們已將 106–115 年全部 <strong>150 題數學</strong>依「16 大相同題型概念」濃縮排好（附破題公式、解答開關與 A4 列印）！</span>
+                     </div>
+                     <button type="button" class="btn btn-primary btn-sm" data-open-mathbook="ALL">開啟數學題型題本 (150 題) →</button>
+                   </div>`
+                : ""
+            }
           </div>
           ${hasImg ? `<div class="chapter-illustration"><img src="${esc(step.illustration)}" alt="${esc(step.illustrationAlt)}" /></div>` : ""}
         </div>
@@ -492,6 +509,10 @@
 
     $$("[data-run-step-quiz]").forEach((btn) => {
       btn.addEventListener("click", () => runStepQuizById(btn.dataset.runStepQuiz));
+    });
+
+    $$("[data-open-mathbook]").forEach((btn) => {
+      btn.addEventListener("click", () => openMathWorkbook(btn.dataset.openMathbook || "ALL", "ALL"));
     });
   }
 
@@ -1389,6 +1410,11 @@
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
               <span class="tag tag-teal">三科累計 ${totalDoneAll} / 90 天</span>
+              ${
+                track.id === "math"
+                  ? `<button type="button" class="tool-pill" id="btn-micro-mathbook">📐 數學 16 題型分類題本 (150 題)</button>`
+                  : ""
+              }
               <button type="button" class="tool-pill ${blurMode ? "active" : ""}" id="btn-micro-blur">
                 主動回憶遮罩：<strong>${blurMode ? "開啟" : "關閉"}</strong>
               </button>
@@ -1489,6 +1515,11 @@
     };
 
     $("#btn-micro-blur").addEventListener("click", toggleBlurShared);
+
+    const microMathBookBtn = $("#btn-micro-mathbook");
+    if (microMathBookBtn) {
+      microMathBookBtn.addEventListener("click", () => openMathWorkbook("ALL", "ALL"));
+    }
 
     if (blurMode) {
       $$("#micro-studio-container .lesson-content strong, #micro-studio-container .blur-active strong").forEach((el) => {
@@ -1992,13 +2023,189 @@
   }
 
   // =========================================================
-  // TAB 3: QUESTION BANK, WRONG BOOK, BOOKMARKS, HISTORY, ERRATA
+  // TAB 3: QUESTION BANK, MATH WORKBOOK, WRONG BOOK, BOOKMARKS, HISTORY, ERRATA
   // =========================================================
+  function openMathWorkbook(moduleId = "ALL", groupId = "ALL") {
+    activeBankView = "mathbook";
+    mathWbModule = moduleId;
+    mathWbGroupId = groupId;
+    switchTab("bank");
+  }
+
   function renderBankSection() {
     $$("[data-bview]").forEach((b) => b.classList.toggle("active", b.dataset.bview === activeBankView));
     $("#bank-filters-bar").classList.toggle("hidden", activeBankView !== "all");
 
     const listEl = $("#bank-list");
+
+    if (activeBankView === "mathbook") {
+      const modules = [
+        { id: "ALL", label: "全部 4 篇 (150 題)" },
+        { id: "A", label: "A. 數與量與應用 (48)" },
+        { id: "B", label: "B. 代數與函數 (33)" },
+        { id: "C", label: "C. 幾何與圖形 (47)" },
+        { id: "D", label: "D. 統計與機率 (22)" },
+      ];
+
+      const groupsInModule = mathWbModule === "ALL"
+        ? MATH_WORKBOOK
+        : MATH_WORKBOOK.filter((g) => g.moduleId === mathWbModule);
+
+      if (mathWbGroupId !== "ALL" && !groupsInModule.some((g) => g.id === mathWbGroupId)) {
+        mathWbGroupId = "ALL";
+      }
+
+      const visibleGroups = mathWbGroupId === "ALL"
+        ? groupsInModule
+        : groupsInModule.filter((g) => g.id === mathWbGroupId);
+
+      const visibleQuestionIds = visibleGroups.flatMap((g) => g.questionIds);
+      const visibleCount = visibleQuestionIds.length;
+
+      const modPillsHtml = modules
+        .map(
+          (m) => `<button type="button" class="pill-btn ${mathWbModule === m.id ? "active" : ""}" data-wb-mod="${m.id}">${esc(m.label)}</button>`
+        )
+        .join("");
+
+      const groupChipsHtml = [
+        `<button type="button" class="wb-chip ${mathWbGroupId === "ALL" ? "active" : ""}" data-wb-group="ALL">顯示本篇全部（${groupsInModule.length} 題型 · ${groupsInModule.reduce((s, g) => s + g.questionIds.length, 0)} 題）</button>`,
+        ...groupsInModule.map(
+          (g) => `<button type="button" class="wb-chip ${mathWbGroupId === g.id ? "active" : ""}" data-wb-group="${g.id}">${esc(g.code)}·${esc(g.title.split("、")[0])} (${g.questionIds.length})</button>`
+        ),
+      ].join("");
+
+      const groupsHtml = visibleGroups
+        .map((g) => {
+          const qs = getQuestionsByIds(g.questionIds);
+          const cardsHtml = qs
+            .map((q, idx) =>
+              renderQuestionCardReadonly(
+                q,
+                mathWbShowAns,
+                null,
+                `<span class="wb-num-badge">${esc(g.code)} · 第 ${idx + 1} 題</span>`
+              )
+            )
+            .join("");
+          return `
+            <section class="wb-group-section" id="wb-group-${esc(g.id)}">
+              <div class="wb-group-header">
+                <div class="wb-group-meta">
+                  <div class="q-tags" style="margin-bottom:6px;">
+                    <span class="q-id-badge">${esc(g.code)}</span>
+                    <span class="tag tag-teal">${esc(g.moduleName)}</span>
+                    <span class="tag tag-amber">集中練習 ${qs.length} 題</span>
+                  </div>
+                  <h3>${esc(g.title)}</h3>
+                  <p class="wb-group-sub">${esc(g.subtitle)}</p>
+                </div>
+                <div class="wb-group-actions no-print">
+                  <button type="button" class="btn btn-primary btn-sm" data-wb-quiz-group="${esc(g.id)}">🎯 線上練習這 ${qs.length} 題</button>
+                  <button type="button" class="btn btn-ghost btn-sm" data-wb-print-group="${esc(g.id)}">🖨️ 單獨列印本題型</button>
+                </div>
+              </div>
+              <div class="wb-formula-box">
+                <strong>🔑 破題關鍵公式與陷阱：</strong>${g.keyFormula}
+              </div>
+              <div class="wb-questions-stack">
+                ${cardsHtml}
+              </div>
+            </section>
+          `;
+        })
+        .join(`<hr class="handout-divider" />`);
+
+      listEl.innerHTML = `
+        <div class="wb-control-card no-print">
+          <div class="wb-control-top">
+            <div>
+              <h3 style="font-size:18px; margin-bottom:4px;">📐 數學 150 題「同概念題型分類題本」（106–115 學年度）</h3>
+              <p style="font-size:13.5px; color:var(--ink-muted); margin:0;">依相同解題套路與數學概念濃縮成 16 大題型，建議挑一個弱項單元一次連續做完，直接從題目累積手感！</p>
+            </div>
+            <div class="wb-top-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-wb-quiz-filtered">🎯 線上刷目前篩選（${visibleCount} 題）</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-wb-print">🖨️ 列印目前數學題本</button>
+            </div>
+          </div>
+
+          <div class="wb-module-row">${modPillsHtml}</div>
+          <div class="wb-chip-grid">${groupChipsHtml}</div>
+
+          <div class="wb-bottom-bar">
+            <label class="checkbox-label">
+              <input type="checkbox" id="wb-show-answers" ${mathWbShowAns ? "checked" : ""} />
+              顯示答案與破題詳解（取消勾選＝空白自我測驗題本）
+            </label>
+            <span class="bank-summary">目前顯示：<strong>${visibleGroups.length}</strong> 個題型、共 <strong>${visibleCount} / 150</strong> 題（含原卷幾何圖形與白話步驟解析）</span>
+          </div>
+        </div>
+
+        <header class="print-handout-header wb-print-only-header">
+          <div class="print-handout-badges">
+            <span class="tag tag-teal">國小教程數學題型分類題本（A4 列印）</span>
+            <span class="tag tag-muted">106–115 學年度 · 共 ${visibleGroups.length} 題型 · ${visibleCount} 題</span>
+          </div>
+          <h2>國立臺南大學國小教程數學 — 歷屆同概念集中學習題本</h2>
+          <p class="print-handout-sub">將相同數學概念與考法集中編排，每題型附「破題關鍵公式」與歷屆真題；可切換顯示／隱藏解答作為自測卷或詳解本。</p>
+        </header>
+
+        ${groupsHtml}
+      `;
+
+      $$("[data-wb-mod]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          mathWbModule = btn.dataset.wbMod;
+          mathWbGroupId = "ALL";
+          renderBankSection();
+        });
+      });
+
+      $$("[data-wb-group]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          mathWbGroupId = btn.dataset.wbGroup;
+          renderBankSection();
+        });
+      });
+
+      $("#wb-show-answers").addEventListener("change", (e) => {
+        mathWbShowAns = e.target.checked;
+        renderBankSection();
+      });
+
+      $("#btn-wb-quiz-filtered").addEventListener("click", () => {
+        const qs = getQuestionsByIds(visibleQuestionIds);
+        const modLabel = modules.find((m) => m.id === mathWbModule)?.label || "數學題本";
+        const grpLabel = mathWbGroupId !== "ALL"
+          ? visibleGroups[0]?.title || mathWbGroupId
+          : modLabel;
+        startQuiz({ title: `數學題型題本：${grpLabel}`, mode: "custom", questions: qs, instant: true });
+      });
+
+      $("#btn-wb-print").addEventListener("click", () => window.print());
+
+      $$("[data-wb-quiz-group]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const g = MATH_WORKBOOK.find((x) => x.id === btn.dataset.wbQuizGroup);
+          if (!g) return;
+          startQuiz({ title: `數學${g.code}：${g.title}`, mode: "custom", questions: getQuestionsByIds(g.questionIds), instant: true });
+        });
+      });
+
+      $$("[data-wb-print-group]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const g = MATH_WORKBOOK.find((x) => x.id === btn.dataset.wbPrintGroup);
+          if (!g) return;
+          mathWbModule = g.moduleId;
+          mathWbGroupId = g.id;
+          renderBankSection();
+          setTimeout(() => window.print(), 80);
+        });
+      });
+
+      bindStarButtons("#bank-list");
+      return;
+    }
 
     if (activeBankView === "history") {
       if (!historyList.length) {
@@ -2105,7 +2312,7 @@
     bindStarButtons("#bank-list");
   }
 
-  function renderQuestionCardReadonly(q, showAns = true, extraAction = null) {
+  function renderQuestionCardReadonly(q, showAns = true, extraAction = null, prefixBadgeHtml = "") {
     const isStarred = bookmarkIds.has(q.id);
     const errataBadge = q.errata
       ? `<span class="tag tag-errata">${esc(q.errata)}</span>`
@@ -2119,13 +2326,14 @@
       <div class="bank-item" data-qid="${q.id}">
         <div class="q-meta-row">
           <div class="q-tags">
+            ${prefixBadgeHtml}
             <span class="q-id-badge">${q.year} 年 · 第 ${q.volume} 卷 · 第 ${q.num} 題</span>
             <span class="tag tag-teal">${esc(q.subject)}</span>
             <span class="tag tag-muted">${esc(q.topic)}</span>
             ${errataBadge}
             ${showAns ? `<span class="tag tag-teal">答案：${esc(q.ans)}</span>` : ""}
           </div>
-          <div style="display:flex; gap:6px; align-items:center;">
+          <div class="no-print" style="display:flex; gap:6px; align-items:center;">
             ${extraAction ? extraAction(q) : ""}
             <button type="button" class="star-btn ${isStarred ? "starred" : ""}" data-star-id="${q.id}">
               ${isStarred ? "★ 已收藏" : "☆ 收藏"}
@@ -2247,6 +2455,11 @@
       const label = topic !== "ALL" ? `${subj} · ${topic}` : subj === "ALL" ? "綜合練習" : subj;
       startQuiz({ title: `主題練習：${label}`, mode: "custom", questions: qs, instant });
     });
+
+    const quizMathBookBtn = $("#btn-quiz-to-mathbook");
+    if (quizMathBookBtn) {
+      quizMathBookBtn.addEventListener("click", () => openMathWorkbook("ALL", "ALL"));
+    }
 
     $("#btn-prev-q").addEventListener("click", () => {
       if (!quizState || quizState.currentIndex === 0) return;
