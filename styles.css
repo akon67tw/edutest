@@ -2847,36 +2847,111 @@ select:focus, input[type="search"]:focus {
     display: none !important;
   }
 
+  #tab-scholars.active {
+    page: scholars-landscape;
+  }
+
   .scholars-print-header {
     display: block !important;
-    margin-bottom: 10px;
-    padding-bottom: 6px;
+    margin-bottom: 8px;
+    padding-bottom: 5px;
     border-bottom: 1.5px solid #0f766e;
   }
 
-  .scholars-grid {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 10px !important;
+  .scholars-print-header h2 {
+    font-size: 13pt !important;
+    margin: 2px 0 !important;
   }
 
+  .scholars-print-header .print-handout-sub {
+    font-size: 8.5pt !important;
+    margin: 0 !important;
+  }
+
+  .scholars-grid,
   .scholars-grid.expanded-view {
-    grid-template-columns: 1fr !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px 11px !important;
+    align-items: stretch !important;
   }
 
   .scholar-card {
     box-shadow: none !important;
     border: 1px solid #cbd5e1 !important;
     background: #ffffff !important;
-    padding: 9px 11px !important;
+    padding: 8px 10px !important;
+    gap: 6px !important;
     break-inside: avoid;
     page-break-inside: avoid;
   }
 
-  .scholar-portrait-svg {
-    width: 72px !important;
-    height: 79px !important;
+  .scholar-card-top {
+    gap: 10px !important;
   }
+
+  .scholar-portrait-svg {
+    width: 68px !important;
+    height: 75px !important;
+  }
+
+  .scholar-badges {
+    gap: 3px !important;
+    margin-bottom: 3px !important;
+  }
+
+  .scholar-badges .tag {
+    font-size: 7.2pt !important;
+    padding: 1px 5px !important;
+  }
+
+  .scholar-name-zh {
+    font-size: 11.5pt !important;
+  }
+
+  .scholar-name-en {
+    font-size: 8.5pt !important;
+  }
+
+  .scholar-life {
+    font-size: 7.8pt !important;
+  }
+
+  .scholar-oneliner {
+    font-size: 8.6pt !important;
+    line-height: 1.4 !important;
+  }
+
+  .scholar-expanded-body {
+    padding-top: 5px !important;
+    gap: 5px !important;
+    font-size: 8.1pt !important;
+    line-height: 1.4 !important;
+  }
+
+  .scholar-quote-mini {
+    padding: 4px 7px !important;
+    font-size: 8pt !important;
+  }
+
+  .scholar-bullets {
+    padding-left: 15px !important;
+  }
+
+  .scholar-bullets li {
+    margin-bottom: 2px !important;
+  }
+
+  .scholar-story-mini {
+    padding: 5px 8px !important;
+    font-size: 8pt !important;
+    line-height: 1.42 !important;
+  }
+}
+
+@page scholars-landscape {
+  size: A4 landscape;
+  margin: 10mm 11mm;
 }
 
 /* =========================================================

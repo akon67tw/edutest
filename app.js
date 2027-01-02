@@ -1711,9 +1711,24 @@
   // =========================================================
   // NAVIGATION
   // =========================================================
+  function syncPrintOrientation(tabName) {
+    let dynStyle = $("#dynamic-print-page");
+    if (tabName === "scholars") {
+      if (!dynStyle) {
+        dynStyle = document.createElement("style");
+        dynStyle.id = "dynamic-print-page";
+        document.head.appendChild(dynStyle);
+      }
+      dynStyle.textContent = "@media print { @page { size: A4 landscape; margin: 10mm 11mm; } }";
+    } else if (dynStyle) {
+      dynStyle.textContent = "";
+    }
+  }
+
   function switchTab(tabName) {
     $$(".nav-tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === tabName));
     $$(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `tab-${tabName}`));
+    syncPrintOrientation(tabName);
     if (tabName === "micro") renderMicroStudio();
     if (tabName === "learn") renderStudyStudio();
     if (tabName === "bank") renderBankSection();
@@ -2466,6 +2481,13 @@
     renderMicroStudio();
     renderStudyStudio();
 
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("expand") === "1") scholarExpandAll = true;
+    const initTab = params.get("tab") || (window.location.hash ? window.location.hash.replace("#", "") : "");
+    if (["micro", "learn", "quiz", "bank", "pdfs", "scholars"].includes(initTab)) {
+      switchTab(initTab);
+    }
+
     $$(".nav-tab").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
 
     $("#btn-toggle-blur").addEventListener("click", () => {
@@ -2948,7 +2970,7 @@
             <button type="button" class="btn btn-secondary btn-sm" id="btn-scholars-expand">
               ${scholarExpandAll ? "🗂️ 收合為精簡畫像牆" : "📖 全部展開事蹟與故事"}
             </button>
-            <button type="button" class="btn btn-primary btn-sm" id="btn-scholars-print">🖨️ 列印教育名人圖鑑</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-scholars-print">🖨️ 橫式 A4 雙欄列印圖鑑</button>
           </div>
         </div>
 
@@ -3011,6 +3033,7 @@
     });
 
     $("#btn-scholars-print").addEventListener("click", () => {
+      syncPrintOrientation("scholars");
       if (!scholarExpandAll) {
         scholarExpandAll = true;
         renderScholarsHall();
