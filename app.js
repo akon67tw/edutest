@@ -1719,7 +1719,7 @@
         dynStyle.id = "dynamic-print-page";
         document.head.appendChild(dynStyle);
       }
-      dynStyle.textContent = "@media print { @page { size: A4 landscape; margin: 10mm 11mm; } }";
+      dynStyle.textContent = "@media print { @page { size: A4 landscape; margin: 11mm 12mm; } }";
     } else if (dynStyle) {
       dynStyle.textContent = "";
     }

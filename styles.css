@@ -2852,106 +2852,120 @@ select:focus, input[type="search"]:focus {
   }
 
   .scholars-print-header {
-    display: block !important;
-    margin-bottom: 8px;
-    padding-bottom: 5px;
-    border-bottom: 1.5px solid #0f766e;
+    display: flex !important;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 6mm !important;
+    padding: 5px 10px !important;
+    border: none !important;
+    border-bottom: 2px solid #0f766e !important;
+    border-radius: 0 !important;
+  }
+
+  .scholars-print-header .print-handout-badges,
+  .scholars-print-header .print-handout-sub {
+    display: none !important;
   }
 
   .scholars-print-header h2 {
-    font-size: 13pt !important;
-    margin: 2px 0 !important;
+    font-size: 13.5pt !important;
+    margin: 0 !important;
   }
 
-  .scholars-print-header .print-handout-sub {
-    font-size: 8.5pt !important;
-    margin: 0 !important;
+  .scholars-print-header::after {
+    content: "系統教材 54 位 ＋ 歷屆試題延伸 12 位（共 66 位 · 左 1 右 1 雙欄圖鑑）";
+    font-size: 9.5pt;
+    color: #475569;
   }
 
   .scholars-grid,
   .scholars-grid.expanded-view {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 8px 11px !important;
+    gap: 10mm 8mm !important;
     align-items: stretch !important;
   }
 
   .scholar-card {
     box-shadow: none !important;
-    border: 1px solid #cbd5e1 !important;
+    border: 1.5px solid #cbd5e1 !important;
+    border-radius: 12px !important;
     background: #ffffff !important;
-    padding: 8px 10px !important;
-    gap: 6px !important;
+    padding: 13px 15px !important;
+    gap: 9px !important;
+    min-height: 152mm !important;
     break-inside: avoid;
     page-break-inside: avoid;
   }
 
   .scholar-card-top {
-    gap: 10px !important;
+    gap: 13px !important;
   }
 
   .scholar-portrait-svg {
-    width: 68px !important;
-    height: 75px !important;
+    width: 102px !important;
+    height: 112px !important;
   }
 
   .scholar-badges {
-    gap: 3px !important;
-    margin-bottom: 3px !important;
+    gap: 5px !important;
+    margin-bottom: 5px !important;
   }
 
   .scholar-badges .tag {
-    font-size: 7.2pt !important;
-    padding: 1px 5px !important;
+    font-size: 8.5pt !important;
+    padding: 2px 7px !important;
   }
 
   .scholar-name-zh {
-    font-size: 11.5pt !important;
+    font-size: 17pt !important;
   }
 
   .scholar-name-en {
-    font-size: 8.5pt !important;
+    font-size: 10.5pt !important;
   }
 
   .scholar-life {
-    font-size: 7.8pt !important;
+    font-size: 9.5pt !important;
   }
 
   .scholar-oneliner {
-    font-size: 8.6pt !important;
-    line-height: 1.4 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.55 !important;
   }
 
   .scholar-expanded-body {
-    padding-top: 5px !important;
-    gap: 5px !important;
-    font-size: 8.1pt !important;
-    line-height: 1.4 !important;
+    padding-top: 8px !important;
+    gap: 8px !important;
+    font-size: 10pt !important;
+    line-height: 1.55 !important;
   }
 
   .scholar-quote-mini {
-    padding: 4px 7px !important;
-    font-size: 8pt !important;
+    padding: 7px 11px !important;
+    font-size: 10pt !important;
+    line-height: 1.5 !important;
   }
 
   .scholar-bullets {
-    padding-left: 15px !important;
+    padding-left: 18px !important;
   }
 
   .scholar-bullets li {
-    margin-bottom: 2px !important;
+    margin-bottom: 4px !important;
   }
 
   .scholar-story-mini {
-    padding: 5px 8px !important;
-    font-size: 8pt !important;
-    line-height: 1.42 !important;
+    padding: 9px 12px !important;
+    font-size: 9.8pt !important;
+    line-height: 1.6 !important;
   }
 }
 
 @page scholars-landscape {
   size: A4 landscape;
-  margin: 10mm 11mm;
+  margin: 11mm 12mm;
 }
 
 /* =========================================================
