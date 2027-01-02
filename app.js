@@ -43,6 +43,7 @@
   let microViewMode = loadJson(STORAGE_KEYS.microViewMode, "list");
   let microSlideIndex = 0;
   let microSlideFullscreen = false;
+  let fullHandoutMode = false;
   let blurMode = false;
   let flippedCards = new Set();
 
@@ -162,6 +163,172 @@
   // =========================================================
   // STUDY STUDIO RENDERER
   // =========================================================
+  function renderLessonBlocksHtml(blocks) {
+    return (blocks || [])
+      .map((blk) => {
+        if (blk.type === "cards") {
+          return `
+            <div class="lesson-grid">
+              ${blk.items
+                .map(
+                  (it) => `
+                <div class="lesson-card">
+                  <h4>${it.title}</h4>
+                  <p>${it.body}</p>
+                </div>
+              `
+                )
+                .join("")}
+            </div>
+          `;
+        }
+        if (blk.type === "table") {
+          return `
+            <div class="table-scroll" style="margin-bottom:14px;">
+              <table class="study-table">
+                <thead><tr>${blk.headers.map((h) => `<th>${h}</th>`).join("")}</tr></thead>
+                <tbody>
+                  ${blk.rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}
+                </tbody>
+              </table>
+            </div>
+          `;
+        }
+        if (blk.type === "svg") {
+          return `
+            <div class="svg-figure-card">
+              ${blk.svg}
+              <div class="svg-caption">${esc(blk.caption)}</div>
+            </div>
+          `;
+        }
+        if (blk.type === "callout") {
+          return `
+            <div class="callout-box ${blk.tone || "tip"}">
+              <div class="callout-title">${blk.title}</div>
+              <div>${blk.body}</div>
+            </div>
+          `;
+        }
+        return "";
+      })
+      .join("");
+  }
+
+  function renderSingleStepHtml(step, { fullHandout, stepIdx, totalSteps }) {
+    const isDone = doneSteps.has(step.id);
+    const hasImg = Boolean(step.illustration);
+    const prevStep = stepIdx > 0 ? LESSONS[stepIdx - 1] : null;
+    const nextStep = stepIdx + 1 < totalSteps ? LESSONS[stepIdx + 1] : null;
+
+    const sectionsHtml = step.sections
+      .map(
+        (sec) => `
+        <section class="chapter-section lesson-content">
+          <h3>${esc(sec.heading)}</h3>
+          <p class="section-lead">${sec.lead}</p>
+          ${renderLessonBlocksHtml(sec.blocks)}
+        </section>
+      `
+      )
+      .join("");
+
+    const flashcardsHtml = step.flashcards
+      .map((fc, idx) => {
+        const fcId = `${step.id}-fc-${idx}`;
+        const isFlipped = flippedCards.has(fcId);
+        return `
+          <button type="button" class="flashcard ${isFlipped ? "flipped" : ""}" data-fc-id="${fcId}">
+            <div class="fc-q">Q${idx + 1}. ${esc(fc.q)}</div>
+            ${isFlipped ? `<div class="fc-a">答：${esc(fc.a)}</div>` : `<div class="fc-hint">點擊翻開答案（主動回憶測驗）</div>`}
+            <div class="fc-a-print">答：${esc(fc.a)}</div>
+          </button>
+        `;
+      })
+      .join("");
+
+    const refsHtml = (step.references || [])
+      .map(
+        (r) => `
+        <div class="ref-item">
+          <div>
+            <strong>${esc(r.name)}</strong>
+            <span>${esc(r.desc)}</span>
+          </div>
+          ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm no-print">前往官方資源 ↗</a>` : `<span class="tag tag-muted">指定參考書目</span>`}
+        </div>
+      `
+      )
+      .join("");
+
+    const footerHtml = fullHandout
+      ? `
+        <div class="chapter-footer no-print">
+          <div class="chapter-footer-actions">
+            <button type="button" class="done-toggle ${isDone ? "checked" : ""}" data-mark-step="${step.id}">
+              ${isDone ? "✓ 已學完步驟 " + step.num + "（點擊取消）" : "☐ 標記步驟 " + step.num + " 已讀懂"}
+            </button>
+          </div>
+          <div class="chapter-footer-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-run-step-quiz="${step.id}">${esc(step.quizLabel)} →</button>
+          </div>
+        </div>
+      `
+      : `
+        <div class="chapter-footer no-print">
+          <div class="chapter-footer-actions">
+            ${prevStep ? `<button type="button" class="btn btn-ghost" data-jump-step="${prevStep.id}">← 上一步：${esc(prevStep.shortTitle)}</button>` : ""}
+            <button type="button" class="done-toggle ${isDone ? "checked" : ""}" id="btn-mark-step-done">
+              ${isDone ? "✓ 已學完這一步（點擊取消）" : "☐ 我已讀懂這一步，打勾紀錄"}
+            </button>
+          </div>
+          <div class="chapter-footer-actions">
+            <button type="button" class="btn btn-primary" id="btn-run-step-quiz">${esc(step.quizLabel)} →</button>
+            ${nextStep ? `<button type="button" class="btn btn-secondary" data-jump-step="${nextStep.id}">下一步：${esc(nextStep.shortTitle)} →</button>` : ""}
+          </div>
+        </div>
+      `;
+
+    return `
+      <div class="handout-step-block" id="handout-${step.id}" data-step-id="${step.id}">
+        <div class="chapter-hero ${hasImg ? "" : "no-img"}">
+          <div>
+            <div class="chapter-badges">
+              <span class="tag tag-teal">步驟 ${step.num} / ${totalSteps}</span>
+              <span class="tag tag-muted">閱讀時間 ${esc(step.readTime)}</span>
+              ${isDone ? `<span class="tag tag-teal no-print">✓ 已讀完</span>` : `<span class="tag tag-amber no-print">進行中</span>`}
+              ${!fullHandout ? `<button type="button" class="btn btn-ghost btn-xs no-print" id="btn-print-single-step">🖨️ 列印本步驟講義</button>` : ""}
+            </div>
+            <h2>${esc(step.title)}</h2>
+            <p class="chapter-weight">${esc(step.weightNote)}</p>
+            <div class="mnemonic-box lesson-content">${step.mnemonic}</div>
+          </div>
+          ${hasImg ? `<div class="chapter-illustration"><img src="${esc(step.illustration)}" alt="${esc(step.illustrationAlt)}" /></div>` : ""}
+        </div>
+
+        ${sectionsHtml}
+
+        <section class="practice-lab">
+          <div class="study-section-head" style="margin-bottom:8px; padding-bottom:10px;">
+            <h3>主動回憶翻卡 ＆ 費曼學習自檢</h3>
+            <span class="tag tag-teal no-print">${fullHandout ? "完整講義模式：直接顯示所有翻卡解答" : "先自己想一遍再點擊翻答案"}</span>
+          </div>
+          <div class="flashcards-grid">${flashcardsHtml}</div>
+          <div class="feynman-box">
+            <strong>🗣️ 費曼學習法檢核：</strong>${esc(step.feynmanPrompt)}
+          </div>
+        </section>
+
+        <section class="chapter-section">
+          <h3>延伸參考資料與官方資源</h3>
+          <div class="ref-list">${refsHtml}</div>
+        </section>
+
+        ${footerHtml}
+      </div>
+    `;
+  }
+
   function renderStudyStudio() {
     if (!LESSONS.length) return;
     let currentIdx = LESSONS.findIndex((s) => s.id === activeStepId);
@@ -174,6 +341,13 @@
 
     $("#learn-progress-label").textContent = `${completedCount} / ${LESSONS.length} 步`;
     $("#learn-progress-bar").style.width = `${Math.round((completedCount / LESSONS.length) * 100)}%`;
+
+    const fullHandoutBtn = $("#btn-toggle-full-handout");
+    if (fullHandoutBtn) {
+      fullHandoutBtn.classList.toggle("active", fullHandoutMode);
+      const label = $("#handout-state-label");
+      if (label) label.textContent = fullHandoutMode ? "全部展開（完整講義）" : "單步閱讀";
+    }
 
     $("#stepper-nav").innerHTML = LESSONS.map((st) => {
       const isActive = st.id === step.id;
@@ -189,155 +363,67 @@
       `;
     }).join("");
 
-    const isDone = doneSteps.has(step.id);
-    const hasImg = Boolean(step.illustration);
-
-    const sectionsHtml = step.sections
-      .map((sec) => {
-        const blocksHtml = sec.blocks
-          .map((blk) => {
-            if (blk.type === "cards") {
-              return `
-                <div class="lesson-grid">
-                  ${blk.items
-                    .map(
-                      (it) => `
-                    <div class="lesson-card">
-                      <h4>${it.title}</h4>
-                      <p>${it.body}</p>
-                    </div>
-                  `
-                    )
-                    .join("")}
-                </div>
-              `;
-            }
-            if (blk.type === "table") {
-              return `
-                <div class="table-scroll" style="margin-bottom:14px;">
-                  <table class="study-table">
-                    <thead><tr>${blk.headers.map((h) => `<th>${h}</th>`).join("")}</tr></thead>
-                    <tbody>
-                      ${blk.rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}
-                    </tbody>
-                  </table>
-                </div>
-              `;
-            }
-            if (blk.type === "svg") {
-              return `
-                <div class="svg-figure-card">
-                  ${blk.svg}
-                  <div class="svg-caption">${esc(blk.caption)}</div>
-                </div>
-              `;
-            }
-            if (blk.type === "callout") {
-              return `
-                <div class="callout-box ${blk.tone || "tip"}">
-                  <div class="callout-title">${blk.title}</div>
-                  <div>${blk.body}</div>
-                </div>
-              `;
-            }
-            return "";
-          })
-          .join("");
-
-        return `
-          <section class="chapter-section lesson-content">
-            <h3>${esc(sec.heading)}</h3>
-            <p class="section-lead">${sec.lead}</p>
-            ${blocksHtml}
-          </section>
-        `;
-      })
-      .join("");
-
-    const flashcardsHtml = step.flashcards
-      .map((fc, idx) => {
-        const fcId = `${step.id}-fc-${idx}`;
-        const isFlipped = flippedCards.has(fcId);
-        return `
-          <button type="button" class="flashcard ${isFlipped ? "flipped" : ""}" data-fc-id="${fcId}">
-            <div class="fc-q">Q${idx + 1}. ${esc(fc.q)}</div>
-            ${isFlipped ? `<div class="fc-a">答：${esc(fc.a)}</div>` : `<div class="fc-hint">點擊翻開答案（主動回憶測驗）</div>`}
-          </button>
-        `;
-      })
-      .join("");
-
-    const refsHtml = (step.references || [])
-      .map(
-        (r) => `
-        <div class="ref-item">
-          <div>
-            <strong>${esc(r.name)}</strong>
-            <span>${esc(r.desc)}</span>
-          </div>
-          ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">前往官方資源 ↗</a>` : `<span class="tag tag-muted">指定參考書目</span>`}
-        </div>
-      `
-      )
-      .join("");
-
-    const prevStep = currentIdx > 0 ? LESSONS[currentIdx - 1] : null;
-    const nextStep = currentIdx + 1 < LESSONS.length ? LESSONS[currentIdx + 1] : null;
-
     const container = $("#active-lesson-container");
     container.classList.toggle("blur-mode", blurMode);
+    container.classList.toggle("full-handout", fullHandoutMode);
 
-    container.innerHTML = `
-      <div class="chapter-hero ${hasImg ? "" : "no-img"}">
-        <div>
-          <div class="chapter-badges">
-            <span class="tag tag-teal">步驟 ${step.num} / ${LESSONS.length}</span>
-            <span class="tag tag-muted">閱讀時間 ${esc(step.readTime)}</span>
-            ${isDone ? `<span class="tag tag-teal">✓ 已讀完</span>` : `<span class="tag tag-amber">進行中</span>`}
+    if (fullHandoutMode) {
+      const totalFlashcards = LESSONS.reduce((sum, st) => sum + (st.flashcards ? st.flashcards.length : 0), 0);
+      const tocHtml = LESSONS.map(
+        (st) => `
+          <a href="#handout-${st.id}" class="print-toc-link" data-toc-step="${st.id}">
+            <strong>步驟 ${st.num}：${esc(st.title)}</strong>
+            <span>${st.sections.length} 大主題 · ${(st.flashcards || []).length} 張翻卡</span>
+          </a>
+        `
+      ).join("");
+
+      const allStepsHtml = LESSONS.map((st, idx) =>
+        renderSingleStepHtml(st, { fullHandout: true, stepIdx: idx, totalSteps: LESSONS.length })
+      ).join(`<hr class="handout-divider" />`);
+
+      container.innerHTML = `
+        <header class="print-handout-header">
+          <div class="print-handout-badges">
+            <span class="tag tag-teal">完整學習講義（可 A4 列印）</span>
+            <span class="tag tag-muted">國立臺南大學 國小教程甄選 · 111–115 歷屆 250 題全收錄</span>
           </div>
-          <h2>${esc(step.title)}</h2>
-          <p class="chapter-weight">${esc(step.weightNote)}</p>
-          <div class="mnemonic-box lesson-content">${step.mnemonic}</div>
-        </div>
-        ${hasImg ? `<div class="chapter-illustration"><img src="${esc(step.illustration)}" alt="${esc(step.illustrationAlt)}" /></div>` : ""}
-      </div>
-
-      ${sectionsHtml}
-
-      <section class="practice-lab">
-        <div class="study-section-head" style="margin-bottom:8px; padding-bottom:10px;">
-          <h3>主動回憶翻卡 ＆ 費曼學習自檢</h3>
-          <span class="tag tag-teal">先自己想一遍再點擊翻答案</span>
-        </div>
-        <div class="flashcards-grid">${flashcardsHtml}</div>
-        <div class="feynman-box">
-          <strong>🗣️ 費曼學習法檢核：</strong>${esc(step.feynmanPrompt)}
-        </div>
-      </section>
-
-      <section class="chapter-section">
-        <h3>延伸參考資料與官方資源</h3>
-        <div class="ref-list">${refsHtml}</div>
-      </section>
-
-      <div class="chapter-footer">
-        <div class="chapter-footer-actions">
-          ${prevStep ? `<button type="button" class="btn btn-ghost" data-jump-step="${prevStep.id}">← 上一步：${esc(prevStep.shortTitle)}</button>` : ""}
-          <button type="button" class="done-toggle ${isDone ? "checked" : ""}" id="btn-mark-step-done">
-            ${isDone ? "✓ 已學完這一步（點擊取消）" : "☐ 我已讀懂這一步，打勾紀錄"}
-          </button>
-        </div>
-        <div class="chapter-footer-actions">
-          <button type="button" class="btn btn-primary" id="btn-run-step-quiz">${esc(step.quizLabel)} →</button>
-          ${nextStep ? `<button type="button" class="btn btn-secondary" data-jump-step="${nextStep.id}">下一步：${esc(nextStep.shortTitle)} →</button>` : ""}
-        </div>
-      </div>
-    `;
+          <h2>國立臺南大學國小教育學程甄選 — 系統化完整學習講義</h2>
+          <p class="print-handout-sub">
+            全書共 ${LESSONS.length} 大步驟、涵蓋教育理念與實務（100 題）、國語文（75 題）、數學（75 題）與 ${totalFlashcards} 張主動回憶翻卡（已展開完整解答，直接按瀏覽器列印或上方「列印全部講義」即可輸出 A4 紙本／PDF）。
+          </p>
+          <div class="print-toc">${tocHtml}</div>
+        </header>
+        ${allStepsHtml}
+      `;
+    } else {
+      container.innerHTML = renderSingleStepHtml(step, {
+        fullHandout: false,
+        stepIdx: currentIdx,
+        totalSteps: LESSONS.length,
+      });
+    }
 
     // Event bindings inside Study Studio
-    $$("[data-select-step], [data-jump-step]").forEach((btn) => {
+    $$("[data-select-step]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        activeStepId = btn.dataset.selectStep || btn.dataset.jumpStep;
+        const targetId = btn.dataset.selectStep;
+        activeStepId = targetId;
+        saveJson(STORAGE_KEYS.activeStep, activeStepId);
+        if (fullHandoutMode) {
+          $$("[data-select-step]").forEach((b) => b.classList.toggle("active", b.dataset.selectStep === targetId));
+          const targetEl = $(`#handout-${targetId}`);
+          if (targetEl) targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        } else {
+          renderStudyStudio();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      });
+    });
+
+    $$("[data-jump-step]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeStepId = btn.dataset.jumpStep;
         saveJson(STORAGE_KEYS.activeStep, activeStepId);
         renderStudyStudio();
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -359,25 +445,53 @@
       });
     }
 
-    $("#btn-mark-step-done").addEventListener("click", () => {
-      if (doneSteps.has(step.id)) doneSteps.delete(step.id);
-      else doneSteps.add(step.id);
-      saveJson(STORAGE_KEYS.doneSteps, Array.from(doneSteps));
-      renderStudyStudio();
-    });
-
-    $("#btn-run-step-quiz").addEventListener("click", () => {
-      if (!step.quizFilter) {
+    const runStepQuizById = (stId) => {
+      const targetStep = LESSONS.find((s) => s.id === stId) || step;
+      if (!targetStep.quizFilter) {
         const qs = QUESTIONS.filter((q) => q.year === 115).sort((a, b) => a.volume - b.volume || a.num - b.num);
         startQuiz({ title: "115 學年度 國小教程全套（第 1＋2 卷）", mode: "mock", questions: qs, instant: false });
         return;
       }
-      const { subject, topic } = step.quizFilter;
+      const { subject, topic } = targetStep.quizFilter;
       const pool = QUESTIONS.filter((q) => q.subject === subject && (topic === "ALL" || q.topic === topic));
       const recent = shuffle(pool.filter((q) => q.year >= 114));
       const older = shuffle(pool.filter((q) => q.year < 114));
       const picked = recent.concat(older).slice(0, 5);
-      startQuiz({ title: `步驟 ${step.num} 驗收（5 題）`, mode: "custom", questions: picked, instant: true });
+      startQuiz({ title: `步驟 ${targetStep.num} 驗收（5 題）`, mode: "custom", questions: picked, instant: true });
+    };
+
+    const singleDoneBtn = $("#btn-mark-step-done");
+    if (singleDoneBtn) {
+      singleDoneBtn.addEventListener("click", () => {
+        if (doneSteps.has(step.id)) doneSteps.delete(step.id);
+        else doneSteps.add(step.id);
+        saveJson(STORAGE_KEYS.doneSteps, Array.from(doneSteps));
+        renderStudyStudio();
+      });
+    }
+
+    const singleQuizBtn = $("#btn-run-step-quiz");
+    if (singleQuizBtn) {
+      singleQuizBtn.addEventListener("click", () => runStepQuizById(step.id));
+    }
+
+    const printSingleBtn = $("#btn-print-single-step");
+    if (printSingleBtn) {
+      printSingleBtn.addEventListener("click", () => window.print());
+    }
+
+    $$("[data-mark-step]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const stId = btn.dataset.markStep;
+        if (doneSteps.has(stId)) doneSteps.delete(stId);
+        else doneSteps.add(stId);
+        saveJson(STORAGE_KEYS.doneSteps, Array.from(doneSteps));
+        renderStudyStudio();
+      });
+    });
+
+    $$("[data-run-step-quiz]").forEach((btn) => {
+      btn.addEventListener("click", () => runStepQuizById(btn.dataset.runStepQuiz));
     });
   }
 
@@ -628,89 +742,99 @@
     return QUESTIONS.filter((q) => q.subject === subjectName && bookmarkIds.has(q.id)).length;
   }
 
-  function parseBulletToSlide(bulletHtml, idx) {
-    const qMatches = Array.from(bulletHtml.matchAll(/<code>(11\d-[12]-\d{2})<\/code>/g)).map((m) => m[1]);
-    const uniqueQids = Array.from(new Set(qMatches));
-
-    // Extract leading <strong>Title</strong>：Body if present
-    let slideTitle = `核心考點 ${idx + 1}`;
-    let body = bulletHtml;
-    const leadMatch = bulletHtml.match(/^<strong>([^<]+)<\/strong>\s*[：:]\s*([\s\S]+)$/);
-    if (leadMatch) {
-      slideTitle = leadMatch[1].trim();
-      body = leadMatch[2].trim();
-    }
-
-    // Remove inline exam code parentheticals like （<code>114-1-11</code>） for ultra-clean slide reading
-    let cleanBody = body
-      .replace(/[（(][^）()]*<code>11\d-[12]-\d{2}<\/code>[^）()]*[）)]/g, (match) => {
-        // Keep meaningful trap/note text if present besides the codes
-        const stripped = match
-          .replace(/<code>11\d-[12]-\d{2}<\/code>/g, "")
-          .replace(/[（()）、，,\s]/g, "");
-        if (stripped.length >= 4) {
-          return match.replace(/[，,、\s]*<code>11\d-[12]-\d{2}<\/code>/g, "").replace(/[，,、]\s*([）)])/g, "$1");
-        }
-        return "";
-      })
-      .replace(/<code>11\d-[12]-\d{2}<\/code>/g, "")
-      .replace(/\s{2,}/g, " ")
-      .replace(/^[，、；\s]+|[，、；\s]+$/g, "");
-
-    // Split by Chinese semicolon into crisp bite-sized teacher sub-points (without splitting inside parentheses)
-    const points = [];
-    let buf = "";
-    let depth = 0;
-    for (let i = 0; i < cleanBody.length; i++) {
-      const ch = cleanBody[i];
-      if (ch === "（" || ch === "(") depth++;
-      else if (ch === "）" || ch === ")") depth = Math.max(0, depth - 1);
-      if (ch === "；" && depth === 0) {
-        if (buf.trim()) points.push(buf.trim());
-        buf = "";
-      } else {
-        buf += ch;
-      }
-    }
-    if (buf.trim()) points.push(buf.trim());
-
-    // Extract parenthetical trap/caution notes cleanly without displacing the core definition
-    const mainPoints = [];
-    const tips = [];
-    for (const pt of points) {
-      let cleanedPt = pt.replace(/[（(]\s*(?:陷阱選項|陷阱|注意|切勿|常考陷阱)\s*[：:]?([^）()]+)[）)]/g, (_, inner) => {
-        if (inner && inner.trim()) tips.push(inner.trim());
-        return "";
-      }).trim();
-      cleanedPt = cleanedPt.replace(/^[，、；\s]+|[，、；\s]+$/g, "");
-      if (cleanedPt) mainPoints.push(cleanedPt);
-    }
-    if (!mainPoints.length && tips.length) {
-      mainPoints.push(tips.shift());
-    }
-
-    return {
-      kind: "concept",
-      indexLabel: `考點 ${idx + 1}`,
-      title: slideTitle,
-      points: mainPoints,
-      tip: tips.join("；"),
-      qids: uniqueQids,
-    };
+  function stripHtmlText(html) {
+    return String(html || "")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
   }
 
   function buildMicroSlides(dayObj) {
     const slides = [];
     if (dayObj.type === "lesson") {
-      const conceptSlides = (dayObj.bullets || []).map((b, i) => parseBulletToSlide(b, i));
+      const contentSlides = [];
+      let blockCounter = 0;
+
+      (dayObj.blocks || []).forEach((blk) => {
+        if (blk.type === "svg") {
+          blockCounter += 1;
+          const plainCap = stripHtmlText(blk.caption) || "視覺概念圖解";
+          contentSlides.push({
+            kind: "svg",
+            indexLabel: `視覺圖解`,
+            title: plainCap,
+            svg: blk.svg,
+            caption: blk.caption || "",
+          });
+        } else if (blk.type === "table") {
+          const rows = blk.rows || [];
+          const CHUNK = 3;
+          const totalChunks = Math.max(1, Math.ceil(rows.length / CHUNK));
+          const tableTitle = stripHtmlText(blk.title) || `${dayObj.title} · 完整對照表`;
+          for (let c = 0; c < totalChunks; c++) {
+            blockCounter += 1;
+            const slice = rows.slice(c * CHUNK, (c + 1) * CHUNK);
+            const suffix = totalChunks > 1 ? `（${c + 1}/${totalChunks}）` : "";
+            contentSlides.push({
+              kind: "table",
+              indexLabel: totalChunks > 1 ? `完整對照表 (${c + 1}/${totalChunks})` : "完整對照表",
+              title: `${tableTitle}${suffix}`,
+              headers: blk.headers || [],
+              rows: slice,
+            });
+          }
+        } else if (blk.type === "cards") {
+          (blk.items || []).forEach((item) => {
+            blockCounter += 1;
+            const plainTitle = stripHtmlText(item.title) || `核心考點 ${blockCounter}`;
+            contentSlides.push({
+              kind: "card",
+              indexLabel: `重點觀念`,
+              titleHtml: item.title,
+              title: plainTitle,
+              bodyHtml: item.body,
+            });
+          });
+        } else if (blk.type === "callout") {
+          blockCounter += 1;
+          const plainTitle = stripHtmlText(blk.title) || "考試提點／易錯區分";
+          contentSlides.push({
+            kind: "callout",
+            indexLabel: "老師提點／考試陷阱",
+            titleHtml: blk.title,
+            title: plainTitle,
+            tone: blk.tone || "tip",
+            bodyHtml: blk.body,
+          });
+        }
+      });
+
+      const hasRecap = Boolean(dayObj.mnemonic) || Boolean(dayObj.flashcards && dayObj.flashcards.length);
+      const totalTeachingSlides = contentSlides.length + (hasRecap ? 1 : 0);
+
       slides.push({
         kind: "cover",
         badge: `Day ${dayObj.day} · 對應系統教材 ${dayObj.sectionRef}`,
         title: dayObj.title,
-        subtitle: `本單元整理自南大 111–115 歷屆 ${dayObj.allIds.length} 題考古題，共拆成 ${conceptSlides.length} 張小投影片，一頁只要看懂 1 個重點！`,
-        toc: conceptSlides.map((c, i) => `${i + 1}. ${c.title}`),
+        subtitle: `本單元完整收錄系統教材 ${dayObj.sectionRef} 未精簡內容（對應南大 111–115 歷屆 ${dayObj.allIds.length} 題），共拆成 ${totalTeachingSlides} 張投影片，一頁專心看懂一個圖解、表格或考點！`,
+        toc: [
+          ...contentSlides.map((c, i) => `${i + 1}. ${c.title}`),
+          ...(hasRecap ? [`${contentSlides.length + 1}. 速記口訣與隨堂翻卡`] : []),
+        ],
       });
-      conceptSlides.forEach((c) => slides.push(c));
+
+      contentSlides.forEach((c) => slides.push(c));
+
+      if (hasRecap) {
+        slides.push({
+          kind: "recap",
+          indexLabel: "口訣記憶 ＆ 主動回憶",
+          title: "速記口訣與隨堂翻卡自檢",
+          mnemonic: dayObj.mnemonic || "",
+          flashcards: dayObj.flashcards || [],
+        });
+      }
+
       slides.push({
         kind: "feynman",
         badge: "課堂口頭檢核",
@@ -843,6 +967,86 @@
           <p class="slide-hint">提示：點擊右下方「下一頁 →」或按鍵盤方向鍵 <code>←</code> <code>→</code> 開始逐頁上課</p>
         </div>
       `;
+    } else if (slide.kind === "card") {
+      slideInner = `
+        <div class="slide-body slide-block">
+          <div class="slide-concept-head">
+            <span class="slide-kicker">${esc(slide.indexLabel)}</span>
+            ${blurMode ? `<span class="slide-blur-hint">遮罩已開：點灰塊翻開關鍵字</span>` : ""}
+          </div>
+          <div class="slide-card-panel lesson-content">
+            <h3 class="slide-title">${slide.titleHtml}</h3>
+            <div class="slide-card-prose">${slide.bodyHtml}</div>
+          </div>
+        </div>
+      `;
+    } else if (slide.kind === "table") {
+      slideInner = `
+        <div class="slide-body slide-block">
+          <div class="slide-concept-head">
+            <span class="slide-kicker">${esc(slide.indexLabel)}</span>
+            ${blurMode ? `<span class="slide-blur-hint">遮罩已開：點灰塊翻開關鍵字</span>` : ""}
+          </div>
+          <h3 class="slide-title">${esc(slide.title)}</h3>
+          <div class="table-scroll lesson-content slide-table-wrap">
+            <table class="study-table">
+              <thead><tr>${slide.headers.map((h) => `<th>${h}</th>`).join("")}</tr></thead>
+              <tbody>
+                ${slide.rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    } else if (slide.kind === "svg") {
+      slideInner = `
+        <div class="slide-body slide-block">
+          <div class="slide-concept-head">
+            <span class="slide-kicker">🖼️ ${esc(slide.indexLabel)}</span>
+          </div>
+          <div class="svg-figure-card slide-svg-card lesson-content">
+            ${slide.svg}
+            ${slide.caption ? `<div class="svg-caption">${esc(slide.caption)}</div>` : ""}
+          </div>
+        </div>
+      `;
+    } else if (slide.kind === "callout") {
+      slideInner = `
+        <div class="slide-body slide-block">
+          <div class="slide-concept-head">
+            <span class="slide-kicker amber">💡 ${esc(slide.indexLabel)}</span>
+            ${blurMode ? `<span class="slide-blur-hint">遮罩已開：點灰塊翻開關鍵字</span>` : ""}
+          </div>
+          <div class="callout-box ${esc(slide.tone || "tip")} slide-callout-box lesson-content">
+            <div class="callout-title">${slide.titleHtml}</div>
+            <div>${slide.bodyHtml}</div>
+          </div>
+        </div>
+      `;
+    } else if (slide.kind === "recap") {
+      const slideFcHtml = (slide.flashcards || [])
+        .map((fc, idx) => {
+          const fcId = `slide-${track.id}-d${current.day}-fc-${idx}`;
+          const isFlipped = flippedCards.has(fcId);
+          return `
+            <button type="button" class="flashcard ${isFlipped ? "flipped" : ""}" data-slide-fc-id="${fcId}">
+              <div class="fc-q">Q${idx + 1}. ${esc(fc.q)}</div>
+              ${isFlipped ? `<div class="fc-a">答：${esc(fc.a)}</div>` : `<div class="fc-hint">點擊翻開答案</div>`}
+            </button>
+          `;
+        })
+        .join("");
+
+      slideInner = `
+        <div class="slide-body slide-block">
+          <div class="slide-concept-head">
+            <span class="slide-kicker">🧠 ${esc(slide.indexLabel)}</span>
+          </div>
+          <h3 class="slide-title">${esc(slide.title)}</h3>
+          ${slide.mnemonic ? `<div class="mnemonic-box lesson-content" style="margin:0 0 12px;">${slide.mnemonic}</div>` : ""}
+          ${slideFcHtml ? `<div class="flashcards-grid slide-fc-grid">${slideFcHtml}</div>` : ""}
+        </div>
+      `;
     } else if (slide.kind === "concept") {
       slideInner = `
         <div class="slide-body slide-concept ${blurMode ? "blur-active" : ""}">
@@ -892,7 +1096,7 @@
       .join("");
 
     return `
-      <div class="slide-stage ${microSlideFullscreen ? "is-fullscreen" : ""}" id="micro-slide-stage">
+      <div class="slide-stage ${blurMode ? "blur-mode" : ""} ${microSlideFullscreen ? "is-fullscreen" : ""}" id="micro-slide-stage">
         <div class="slide-topbar">
           <div class="slide-topbar-left">
             <span class="slide-counter">📽️ ${esc(track.shortName)}簡報 · 第 <strong>${safeIdx + 1} / ${slides.length}</strong> 頁</span>
@@ -985,21 +1189,51 @@
     if (microViewMode === "slides") {
       bodyHtml = renderSlideDeckHtml(track, current, slides);
     } else if (current.type === "lesson") {
+      const microCardsHtml = (current.flashcards || [])
+        .map((fc, idx) => {
+          const fcId = `micro-${track.id}-d${current.day}-fc-${idx}`;
+          const isFlipped = flippedCards.has(fcId);
+          return `
+            <button type="button" class="flashcard ${isFlipped ? "flipped" : ""}" data-micro-fc-id="${fcId}">
+              <div class="fc-q">Q${idx + 1}. ${esc(fc.q)}</div>
+              ${isFlipped ? `<div class="fc-a">答：${esc(fc.a)}</div>` : `<div class="fc-hint">點擊翻開答案</div>`}
+            </button>
+          `;
+        })
+        .join("");
+
       bodyHtml = `
-        <div class="micro-section-box">
-          <h3>一、3 分鐘白話微講義（純考古題考點＋直接配對延伸）</h3>
-          <ul class="micro-bullets ${blurMode ? "blur-active" : ""}">
-            ${current.bullets.map((b) => `<li>${b}</li>`).join("")}
-          </ul>
+        ${current.mnemonic ? `<div class="mnemonic-box lesson-content" style="margin-top:0;">${current.mnemonic}</div>` : ""}
+
+        <div class="micro-section-box lesson-content">
+          <div class="micro-section-head">
+            <h3>一、今日完整系統講義（對應教材 ${esc(current.sectionRef)}，完整原版未精簡）</h3>
+            <span class="tag tag-teal">${(current.blocks || []).length} 個模組 · ${current.allIds.length} 題真題</span>
+          </div>
+          ${renderLessonBlocksHtml(current.blocks || [])}
         </div>
 
+        ${
+          microCardsHtml
+            ? `
+          <div class="micro-section-box">
+            <div class="micro-section-head">
+              <h3>二、今日主動回憶翻卡（${current.flashcards.length} 張）</h3>
+              <span class="tag tag-muted">先自己想一遍再點卡片看解答</span>
+            </div>
+            <div class="flashcards-grid">${microCardsHtml}</div>
+          </div>
+        `
+            : ""
+        }
+
         <div class="micro-feynman">
-          <strong>二、一句話費曼檢核（試著蓋住上面回答）</strong>
+          <strong>${microCardsHtml ? "三" : "二"}、一句話費曼檢核（試著蓋住上面回答）</strong>
           <div>${esc(current.feynman)}</div>
         </div>
 
         <div>
-          <h3 style="font-size:15.5px; margin:0 0 10px; color:var(--primary);">三、立刻小驗收（即時顯示答案＋白話詳解）</h3>
+          <h3 style="font-size:15.5px; margin:0 0 10px; color:var(--primary);">${microCardsHtml ? "四" : "三"}、立刻小驗收（即時顯示答案＋白話詳解）</h3>
           ${renderActionButtonsHtml(track, current)}
         </div>
       `;
@@ -1029,7 +1263,7 @@
 
     const learnBtnLabel =
       current.type === "lesson"
-        ? `📖 對照系統教材 ${current.sectionRef} 完整表格與圖解 →`
+        ? `📖 在完整系統講義開啟 ${current.sectionRef} →`
         : "📖 查看完整系統教材與 52 張翻卡 →";
 
     const totalDoneAll = MICRO_TRACKS.reduce((sum, t) => sum + getTrackDoneSet(t.id).size, 0);
@@ -1040,7 +1274,7 @@
           <div class="micro-top-head">
             <div>
               <h2>三科獨立 30 天微嚼學習（每天每科只要 2–5 題）</h2>
-              <p class="micro-top-sub">教育、國文、數學各自獨立 30 天打卡！數學從第一天就能同步每天算 3 題不崩潰，完全對齊「2. 系統教材」順序並支援教學簡報模式。</p>
+              <p class="micro-top-sub">教育、國文、數學各自獨立 30 天打卡！每日講義直接切分「2. 系統教材」完整段落（含完整表格、SVG 圖解與翻卡），完全不精簡。</p>
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
               <span class="tag tag-teal">三科累計 ${totalDoneAll} / 90 天</span>
@@ -1065,7 +1299,7 @@
           <div class="micro-day-grid">${dayButtonsHtml}</div>
         </div>
 
-        <article class="micro-card">
+        <article class="micro-card ${blurMode ? "blur-mode" : ""}">
           <div class="micro-card-head">
             <div>
               <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
@@ -1079,7 +1313,7 @@
             </div>
             <div class="micro-head-controls">
               <div class="mode-switch" role="group" aria-label="顯示模式切換">
-                <button type="button" class="mode-switch-btn ${microViewMode === "list" ? "active" : ""}" data-micro-mode="list">📄 條列總覽</button>
+                <button type="button" class="mode-switch-btn ${microViewMode === "list" ? "active" : ""}" data-micro-mode="list">📄 完整講義閱讀</button>
                 <button type="button" class="mode-switch-btn ${microViewMode === "slides" ? "active" : ""}" data-micro-mode="slides">📽️ 教學簡報（${slides.length} 頁）</button>
               </div>
               <button type="button" class="btn ${isDone ? "btn-ghost" : "btn-primary"} btn-sm" id="btn-micro-toggle-done">
@@ -1145,8 +1379,19 @@
 
     $("#btn-micro-blur").addEventListener("click", toggleBlurShared);
 
-    $$("#micro-studio-container .blur-active strong").forEach((el) => {
-      el.addEventListener("click", () => el.classList.toggle("revealed"));
+    if (blurMode) {
+      $$("#micro-studio-container .lesson-content strong, #micro-studio-container .blur-active strong").forEach((el) => {
+        el.addEventListener("click", () => el.classList.toggle("revealed"));
+      });
+    }
+
+    $$("[data-micro-fc-id], [data-slide-fc-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.microFcId || btn.dataset.slideFcId;
+        if (flippedCards.has(id)) flippedCards.delete(id);
+        else flippedCards.add(id);
+        renderMicroStudio();
+      });
     });
 
     const nextUndoneBtn = $("#btn-micro-next-undone");
@@ -1193,7 +1438,10 @@
       if (current.stepId) activeStepId = current.stepId;
       switchTab("learn");
       if (typeof current.sectionIndex === "number") {
-        const targetSec = $$("#active-lesson-container .chapter-section")[current.sectionIndex];
+        const scope = fullHandoutMode
+          ? $(`[data-step-id="${current.stepId || "step1"}"]`) || $("#active-lesson-container")
+          : $("#active-lesson-container");
+        const targetSec = scope ? scope.querySelectorAll(".chapter-section")[current.sectionIndex] : null;
         if (targetSec) {
           setTimeout(() => targetSec.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
         }
@@ -1822,6 +2070,31 @@
       $("#blur-state-label").textContent = blurMode ? "開啟（點擊遮罩看答案）" : "關閉";
       renderStudyStudio();
     });
+
+    const fullHandoutBtn = $("#btn-toggle-full-handout");
+    if (fullHandoutBtn) {
+      fullHandoutBtn.addEventListener("click", () => {
+        fullHandoutMode = !fullHandoutMode;
+        fullHandoutBtn.classList.toggle("active", fullHandoutMode);
+        const label = $("#handout-state-label");
+        if (label) label.textContent = fullHandoutMode ? "全部展開（完整講義）" : "單步閱讀";
+        renderStudyStudio();
+      });
+    }
+
+    const printHandoutBtn = $("#btn-print-handout");
+    if (printHandoutBtn) {
+      printHandoutBtn.addEventListener("click", () => {
+        if (!fullHandoutMode) {
+          fullHandoutMode = true;
+          if (fullHandoutBtn) fullHandoutBtn.classList.add("active");
+          const label = $("#handout-state-label");
+          if (label) label.textContent = "全部展開（完整講義）";
+          renderStudyStudio();
+        }
+        setTimeout(() => window.print(), 80);
+      });
+    }
 
     $("#btn-pomo-toggle").addEventListener("click", togglePomodoro);
     $("#btn-pomo-reset").addEventListener("click", resetPomodoro);

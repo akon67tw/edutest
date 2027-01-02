@@ -330,8 +330,8 @@ window.NUTN_LESSONS = [
                 body: "• <strong>普利馬克原則</strong>：先完成低頻行為（訂正作業），才能從事高頻喜歡的行為（借閱圖書，113-1-06、115-1-05）。<br>• <strong>課室管理學派比較</strong>：<strong>行為主義</strong>（獎懲、代幣、增強）；<strong>人本主義</strong>（聆聽雙方陳述、接納尊重引導達成共識，112-1-11）；<strong>認知學派</strong>（教導自我監控）。",
               },
               {
-                title: "班級效應、Bloom 目標與創造力 4 力",
-                body: "• <strong>班級經營效應</strong>：<strong>漣漪效應</strong>（Kounin：處置或放任一人影響全班，115-1-14）、<strong>比馬龍效應</strong>（教師期望成真）、<strong>暈輪效應</strong>（以偏概全）。<br>• <strong>Bloom 教學目標</strong>：<strong>認知、情意、技能</strong>三大領域（114-1-19）；<strong>創造力 4 力</strong>：流暢力（數量多）、變通力（種類跨度大）、<strong>獨創力</strong>（別出心裁，115-1-07）、精進力（細節完整）。",
+                title: "班級效應、Bloom 目標、創造力 4 力與提問／教學法",
+                body: "• <strong>班級經營效應</strong>：<strong>漣漪效應</strong>（Kounin：處置或放任一人影響全班，115-1-14）、<strong>比馬龍效應</strong>（教師期望成真）、<strong>暈輪效應</strong>（以偏概全）。<br>• <strong>Bloom 教學目標</strong>：<strong>認知、情意、技能</strong>三大領域（114-1-19）；<strong>創造力 4 力</strong>：流暢力（數量多）、變通力（種類跨度大）、<strong>獨創力</strong>（別出心裁，115-1-07）、精進力（細節完整）。<br>• <strong>教學法與提問</strong>：行為派含編序／精熟／操作制約，<strong>建構式教學法屬認知／建構派</strong>（非行為派，111-1-03）；啟發兒童思考宜用無標準答案的<strong>開放式／擴散性發問</strong>（112-1-14）。",
               },
             ],
           },
@@ -352,25 +352,25 @@ window.NUTN_LESSONS = [
           },
           {
             type: "table",
-            headers: ["社會流動與學校文化（完整對照）", "分類說明", "考題舉例"],
+            headers: ["社會流動與學校組織領導（完整對照）", "分類說明", "考題舉例"],
             rows: [
-              ["<strong>社會流動方向</strong>", "• <strong>垂直流動</strong>：階級向上（如農夫之子成為醫師/教師 112-1-03）或向下。<br>• <strong>水平流動</strong>：同階層職務轉換（如甲校教師轉至乙校任教）。<br>• 另可依時間分：<strong>代內流動</strong>（個人一生變化） vs. <strong>代間流動</strong>（兩代之間比較）。", "通用階級評定三指標：收入、職業階層（聲望）、教育程度（<strong>不含種族</strong>，112-1-04）。"],
-              ["<strong>學校組織文化四型態</strong>", "• <strong>科層體制文化</strong>：明確命令層級、角色分工與法定職權（111-1-19）。<br>• 專制文化（人治集權）、有機文化（彈性協作）、無政府文化（鬆散無序）。", "題目出現「層級、分工、法定職權」即選<strong>科層體制</strong>。"],
+              ["<strong>社會流動方向與階層</strong>", "• <strong>垂直流動</strong>：階級向上（如農夫之子成為教師 112-1-03）或向下流動；階層<strong>並非固定不變</strong>（112-1-02）。<br>• <strong>水平流動</strong>：同階層職務轉換（如甲校轉乙校）。<br>• <strong>代內流動</strong>（個人一生變化） vs. <strong>代間流動</strong>（兩代之間比較）。", "通用階級評定三指標：收入、職業階層（聲望）、教育程度（<strong>不含種族</strong>，112-1-04）。"],
+              ["<strong>學校組織文化 ＆ 權變領導</strong>", "• <strong>科層體制文化 (Weber)</strong>：明確命令層級、角色分工與法定職權（111-1-19）。<br>• <strong>權變領導 (Contingency)</strong>：沒有唯一最佳領導法，校長須依組織氛圍、班級規模、社區特性<strong>因人、因地、因時制宜</strong>（113-1-08）。", "「命令層級、法定職權」＝<strong>科層體制</strong>；「因校制宜彈性領導」＝<strong>權變領導</strong>。"],
             ],
           },
           {
             type: "table",
             headers: ["教學評量分類（完整兩大維度）", "各類定義（一網打盡）", "經典分辨題"],
             rows: [
-              ["<strong>依時機與功能分（4 種）</strong>", "① <strong>安置性</strong>（教學前分班分組）<br>② <strong>形成性</strong>（單元中/後隨堂測驗，立刻補救調整教學，112-1-10）<br>③ <strong>診斷性</strong>（針對長期學習困難找出病因）<br>④ <strong>總結性</strong>（期末考評定等第成績）", "「單元結束隨堂測驗找需加強概念」＝<strong>形成性</strong>；「期末結算分數」＝<strong>總結性</strong>。"],
-              ["<strong>依分數解釋參照分（2 種）</strong>", "• <strong>常模參照評量</strong>：把分數跟「團體中其他同學的相對位置／PR值／排名」比較（114-1-09）。<br>• <strong>標準參照評量</strong>：把分數跟「預先設定的精熟/及格標準」比較（不管別人考幾分）。", "段考公布全校 PR 或排名＝<strong>常模參照</strong>；駕照筆試/全民英檢過 80 分就及格＝<strong>標準參照</strong>！"],
+              ["<strong>依時機與功能分（4 種）</strong>", "① <strong>安置性</strong>（教學前分班分組）<br>② <strong>形成性</strong>（單元中/後隨堂測驗，立刻補救調整教學，112-1-10）<br>③ <strong>診斷性</strong>（針對長期學習困難找出病因）<br>④ <strong>總結性</strong>（期末考評定等第成績）", "「單元結束隨堂測驗找需加強概念」＝<strong>形成性</strong>（112 釋疑 B 或 C 皆可）；「期末結算分數」＝<strong>總結性</strong>。"],
+              ["<strong>依分數解釋參照分（2 種）</strong>", "• <strong>常模參照評量</strong>：把分數跟「團體中其他同學的相對位置／PR值／排名」比較（114-1-09）。<br>• <strong>標準參照評量</strong>：把分數跟「預先設定的精熟/及格標準」比較（如闖關十個門檻，113-1-12）。", "段考公布全校 PR 或排名＝<strong>常模參照</strong>；過預設門檻達標＝<strong>標準參照</strong>！<br>• <strong>信度 vs. 效度</strong>：有效度必有信度；有信度未必有效度。"],
             ],
           },
           {
             type: "callout",
             tone: "tip",
             title: "課程型態完整光譜 ＋ STEAM（不要漏看任何一種！）",
-            body: "• <strong>學校常見四類課程</strong>：① <strong>正式課程</strong>（課表科目）；② <strong>非正式課程</strong>（行事曆常態活動：運動會、校慶、體育表演會、國語文競賽，114-1-06、115-1-20）；③ <strong>潛在課程</strong>（環境氛圍與故事裡無意間學到的態度價值，112-1-16）；④ <strong>懸缺課程</strong>（應該教卻未教的內容，112-1-15）。<br>• <strong>Goodlad 課程決定五層次</strong>：理想課程 → 正式課程 → 知覺課程（教師認知）→ 運作課程（課堂實教）→ 經驗課程（學生真正學到的）。<br>• <strong>STEAM</strong>：Science（科學）、Technology（科技）、Engineering（工程）、Arts（藝術）、Mathematics（數學）— <strong>不包含語文</strong>（115-1-04）。",
+            body: "• <strong>學校常見四類課程</strong>：① <strong>正式課程</strong>（課表科目）；② <strong>非正式課程</strong>（行事曆常態活動：運動會、校慶、體育表演會、結業式、國語文競賽，114-1-06、115-1-20）；③ <strong>潛在課程</strong>（環境氛圍與故事裡無意間學到的態度價值，112-1-16）；④ <strong>懸缺課程</strong>（應該教卻未教的內容，112-1-15）。<br>• <strong>Goodlad 課程決定五層次</strong>：理想課程 → 正式課程 → 知覺課程（教師認知）→ 運作課程（課堂實教）→ 經驗課程（學生真正學到的）。<br>• <strong>STEAM</strong>：Science（科學）、Technology（科技）、Engineering（工程）、Arts（藝術）、Mathematics（數學）— <strong>不包含語文</strong>（115-1-04）。",
           },
         ],
       },
@@ -424,11 +424,24 @@ window.NUTN_LESSONS = [
               ["<strong>聲母發音部位與清濁</strong>", "• 雙唇：ㄅㄆㄇ｜唇齒：ㄈ｜舌尖中：ㄉㄊㄋㄌ<br>• 舌尖前（平舌）：ㄗㄘㄙ｜<strong>舌尖後（捲舌）：ㄓㄔㄕㄖ</strong><br>• 舌面前：ㄐㄑㄒ｜舌根：ㄍㄎㄏ", "「<strong>ㄕ</strong>」與「<strong>ㄖ</strong>」同為舌尖後擦音，最大差別在「<strong>清音(ㄕ，聲帶不震) vs. 濁音(ㄖ，聲帶震動)</strong>」（114-1-25）。"],
             ],
           },
+          {
+            type: "cards",
+            items: [
+              {
+                title: "南大歷屆高頻易錯字音總表（一）",
+                body: "• <strong>溯／塑</strong>：追本「溯」源（ㄙㄨˋ）＝「塑」造形象（ㄙㄨˋ，111-1-32）。<br>• <strong>齜／貲／趑</strong>：「齜」牙咧嘴＝所費不「貲」＝「趑」趄不前（皆讀 <strong>ㄗ</strong>，113-1-26）。<br>• <strong>竣／浚 vs. 逡</strong>：「竣」工（ㄐㄩㄣˋ）、疏「浚」（ㄐㄩㄣˋ）≠「逡」巡（<strong>ㄑㄩㄣ</strong>）。<br>• <strong>落 vs. 賂</strong>：「落」落寡歡（ㄌㄨㄛˋ）≠ 賄「賂」（<strong>ㄌㄨˋ</strong>，113-1-28）。",
+              },
+              {
+                title: "南大歷屆高頻易錯字音總表（二）",
+                body: "• <strong>斗杓／鑣局</strong>：斗「杓」（<strong>ㄅㄧㄠ</strong>，北斗星柄，非ㄕㄠˊ）＝「鑣」局（ㄅㄧㄠ，114-1-21）。<br>• <strong>曙／倏</strong>：「曙」光乍現（ㄕㄨˋ）＝「倏」陰忽明（ㄕㄨˋ，115-1-27）。<br>• <strong>同音填字</strong>：雜「<strong>蕪</strong>」不整／去「<strong>蕪</strong>」存菁皆作「蕪」（114-1-23）；注意嫵媚≠憮然、囹圄≠螟蛉、矍鑠≠攫取。",
+              },
+            ],
+          },
         ],
       },
       {
-        heading: "3.2 詞彙結構、設問／轉化修辭完整家族",
-        lead: "看到「偏義複詞」要同時認識「同義複詞／聯綿詞」；看到「反詰（激問）」要順便認清「提問」與「懸問」！",
+        heading: "3.2 詞彙結構、設問／轉化修辭完整家族與字形改錯",
+        lead: "看到「偏義複詞」要同時認識「同義複詞／聯綿詞」；看到「反詰（激問）」要順便認清「提問」與「懸問」，並把歷屆易錯字形與成語一次收齊！",
         blocks: [
           {
             type: "table",
@@ -437,14 +450,27 @@ window.NUTN_LESSONS = [
               ["<strong>複詞結構三兄弟</strong>", "• <strong>偏義複詞</strong>：兩相反詞素只取其一義（存亡、恩仇、動靜、國家）。<br>• <strong>同義複詞</strong>：兩相近詞素合起來共表一義（如「<strong>間隔</strong>」、「朋友」、「尋找」）。<br>• <strong>聯綿詞</strong>：雙聲或疊韻，兩字不可拆解單獨解釋（彷彿、徘徊、崎嶇）。", "陷阱：「間隔」兩字義近，是同義複詞，不是偏義複詞！（111-1-33、112-1-34、114-1-22）"],
               ["<strong>設問修辭三兄弟</strong>", "• <strong>提問</strong>：自問自答（如「何以解憂？唯有杜康。」）。<br>• <strong>激問（反詰）</strong>：無疑而問，答案在問題反面（111-1-24）。<br>• <strong>懸問（疑問）</strong>：心中真的有疑問而發問（114-1-32）。", "《戰國策》「乃有意欲為收責於薛<strong>乎</strong>？」真的想知道對方有沒有這個意願 → <strong>懸問（真實疑問句）</strong>。"],
               ["<strong>轉化修辭三兄弟</strong>", "• <strong>擬人</strong>：把物當人寫（星的眼永不疲憊）。<br>• <strong>擬物</strong>：把人當物寫或甲物當乙物（風這流浪漢）。<br>• <strong>形象化（擬虛為實）</strong>：把抽象概念具體化（如「知道<strong>思念從此生根</strong>」，112-1-22）。", "詩歌題最愛考「形象化轉化」，找把情緒／時間等抽象詞加上具體動作的句子。"],
-              ["<strong>經典句構修辭</strong>", "• <strong>頂真</strong>（上尾接下頭）｜• <strong>層遞</strong>（大小深淺遞增減）<br>• <strong>回文</strong>（詞序往復）｜• <strong>對偶</strong>（字數、詞性、平仄對稱）", "「天時不如地利，地利不如人和」＝<strong>頂真＋層遞</strong>（115-1-33）；「弟子不必不如師，師不必賢於弟子」＝<strong>回文</strong>（114-1-29）。"],
+              ["<strong>對偶 vs. 排比與經典句構</strong>", "• <strong>頂真</strong>（上尾接下頭）｜• <strong>層遞</strong>（大小深淺遞增減）<br>• <strong>回文</strong>（詞序往復）｜• <strong>對偶</strong>（兩句字數詞性相對）｜• <strong>排比</strong>（須三句以上！）<br>• <strong>誇飾</strong>（超過事實渲染）｜• <strong>映襯</strong>（正反對比凸顯）", "「天時不如地利，地利不如人和」＝<strong>頂真＋層遞</strong>（115-1-33）；「弟子不必不如師，師不必賢於弟子」＝<strong>回文</strong>；「欲窮千里目，更上一層樓」是<strong>對偶非排比</strong>（114-1-29）；「滴翠亭楊妃戲彩蝶／埋香冢飛燕泣殘紅」（113-1-21）。"],
+            ],
+          },
+          {
+            type: "cards",
+            items: [
+              {
+                title: "齒部五兄弟 ＆ 高頻錯別字急救",
+                body: "• <strong>齒部五兄弟</strong>：牙<strong>齦</strong>（ㄧㄣˊ）、<strong>齟</strong>齬（ㄐㄩˇ）、<strong>齧</strong>咬（ㄋㄧㄝˋ）、<strong>齜</strong>牙咧嘴（ㄗ）、齷<strong>齪</strong>（ㄔㄨㄛˋ）（111-1-29）。<br>• <strong>正確寫法</strong>：枵腹從公／分道揚鑣（111-1-35）、返樸歸真／大快朵頤（113-1-34 B或C皆可）、直言不諱（115-1-24）。<br>• <strong>常考錯字糾正</strong>：如坐針「砧」→<strong>氈</strong>；為人「垢」病→<strong>詬</strong>；德高望「眾」→<strong>重</strong>；「急急」可危→<strong>岌岌</strong>；「滋」事體大→<strong>茲</strong>。",
+              },
+              {
+                title: "成語典故、詞語褒貶與疊字轉義",
+                body: "• <strong>詠絮之才</strong>：東晉謝道韞，比喻<strong>女子有文才</strong>（114-1-28）。<br>• <strong>門無蹄轍</strong>：與「門前冷落」同義（反義：車馬盈門、戶限為穿、門庭若市，113-1-24）。<br>• <strong>植物成語</strong>：「作作有芒」指星光閃耀（非畏忌不安，112-1-29）；抱蔓摘瓜＝株連無辜；瓜瓞綿綿＝子孫繁盛。<br>• <strong>褒貶與疊字</strong>：效尤（貶義學壞）、莞爾（微笑非大笑）、漠然（冷淡，115-1-21）；指點→<strong>指指點點</strong>由正轉負（115-1-23）。",
+              },
             ],
           },
           {
             type: "callout",
             tone: "note",
             title: "雙重否定 vs. 並列否定 ｜ 數量詞實指 vs. 虛指",
-            body: "• <strong>雙重否定＝強烈肯定</strong>：「無遠弗屆」、「攻無不克」、「未嘗不」。陷阱：「無法無天」、「不學無術」是兩個否定詞並列，仍表<strong>否定</strong>（115-1-29）！<br>• <strong>數量詞實虛指</strong>：「<strong>一片風帆</strong>望已極」真的看見一艘船帆（實指，115-1-25）；「一片春愁／一片冰心／一片蛙聲」則是形容滿懷或瀰漫感（虛指）。",
+            body: "• <strong>雙重否定＝強烈肯定</strong>：「無遠弗屆」、「攻無不克」、「未嘗不」。陷阱：「無法無天」、「不學無術」、「非親非故」是兩個否定詞並列，仍表<strong>否定</strong>（115-1-29）！<br>• <strong>數量詞實虛指</strong>：「<strong>一片風帆</strong>望已極」真的看見一艘船帆（實指，115-1-25）；「一片春愁／一片冰心／一片蛙聲」則是形容滿懷或瀰漫感（虛指）。",
           },
         ],
       },
@@ -459,33 +485,38 @@ window.NUTN_LESSONS = [
               ["<strong>對聯／春聯順序<br>（111-1-23、112-1-25）</strong>", "<strong>鐵律：「上仄下平」</strong><br>• <strong>上聯</strong>末字必為<strong>仄聲</strong>（國語三、四聲，或古入聲字）。<br>• <strong>下聯</strong>末字必為<strong>平聲</strong>（國語一、二聲）。<br>• 張貼位置：面向大門時，<strong>右手邊貼上聯、左手邊貼下聯</strong>。", "若兩句末字分別為「春(一聲平)」與「福(古入聲仄)」，則「福」結尾的是上聯、「春」結尾的是下聯！"],
               ["<strong>書信「提稱語」<br>完整對照表</strong>", "• 對<strong>師長</strong>：<strong>函丈</strong>、壇席、道鑒、尊鑒<br>• 對<strong>父母／祖父母</strong>：<strong>膝下</strong>、膝前<br>• 對<strong>平輩／友人</strong>：<strong>大鑒</strong>、台鑒、惠鑒<br>• 對<strong>晚輩</strong>：如晤、青覽、知悉", "信封開頭寫「<strong>函丈</strong>」代表收信人是自己的<strong>老師</strong>（112-1-33）。"],
               ["<strong>謙辭 vs. 敬辭<br>常見誤用</strong>", "原則：<strong>抬高對方（敬）、貶低自己（謙）</strong>，絕對不能互換！", "• 「<strong>洗耳恭聽</strong>」：謙稱自己敬聽對方（對！115-1-22）。<br>• 錯用例：「請您拜讀我的書」（拜讀只能自己讀別人）、「我們笑納您的禮物」（笑納只能請對方收下）。"],
-              ["<strong>壽誕／文章／行業題辭</strong>", "• 男壽：<strong>椿庭日永</strong>（椿＝父）｜女壽：<strong>慶衍萱疇</strong>（萱＝母，114-1-34）。<br>• 誇文章：含英咀華、揚葩振藻、繡虎雕龍｜誇賢才政治：<strong>鳳振高岡</strong>（115-1-34）。<br>• 書店／出版業對聯：「大塊能相假，名山不獨藏」（115-1-32）。", "<strong>干支歲次 12 年推算法</strong>：地支不變，天干往後數 <strong>2</strong> 位（因 12÷10 餘 2）。例：今年丙午 → 下個馬年是<strong>戊午</strong>（115-1-28）。"],
+              ["<strong>壽誕／文章／行業題辭</strong>", "• 遷居：<strong>喬木鶯聲</strong>（111-1-28）。<br>• 男壽：<strong>椿庭日永</strong>（椿＝父）｜女壽：<strong>慶衍萱疇</strong>（萱＝母，114-1-34）。<br>• 誇文章：含英咀華、揚葩振藻、繡虎雕龍｜誇賢才高升：<strong>鳳振高岡</strong>（115-1-34）。<br>• 書店／出版業對聯：「大塊能相假，名山不獨藏」（115-1-32）。", "<strong>干支歲次 12 年推算法</strong>：地支不變，天干往後數 <strong>2</strong> 位（因 12÷10 餘 2）。例：今年丙午 → 下個馬年是<strong>戊午</strong>（115-1-28）。"],
             ],
           },
         ],
       },
       {
-        heading: "3.4 古文經典、詩詞意象代稱（日月與四君子）與臺語俗諺",
-        lead: "古典詩詞常不直接寫出月亮或太陽，認得這些經典代稱就不會猜錯！",
+        heading: "3.4 古文經典、一詞多義、詩詞格律意象與臺語俗諺",
+        lead: "把文言高頻一詞多義、顏色與時間副詞、絕句排序、詩詞代稱與重要文人典故一次整理完畢，閱讀與國學常識題輕鬆過關！",
         blocks: [
+          {
+            type: "table",
+            headers: ["文言高頻考點", "完整字義／用法解析", "歷屆真題舉例"],
+            rows: [
+              ["<strong>一詞多義（一）</strong>", "• <strong>比</strong>：「比鄰而坐」＝「比肩而行」（緊靠並列，ㄅㄧˋ）<br>• <strong>風流</strong>：多指才華／遺風；「雲散而風流」指<strong>隨風消散</strong><br>• <strong>然</strong>：詞尾「……的樣子」（蹴然、坦然）≠ 代詞「如此」（已而復然）<br>• <strong>文</strong>：〈天論〉「以文之也」＝讀 <strong>ㄨㄣˋ，文飾政事</strong>", "111-1-25（比）、111-1-26（風流）、112-1-23（然）、112-1-26（文）。"],
+              ["<strong>一詞多義（二）</strong>", "• <strong>區區</strong>：「一心抱區區」＝「感君區區懷」＝<strong>忠愛誠摯之情</strong>（≠渺小）<br>• <strong>緣</strong>：「緣其肚上戲」＝「緣木求魚」（<strong>攀爬</strong>，≠因為）<br>• <strong>數</strong>：「識盈虛之有數」＝<strong>規律</strong>｜• <strong>不中於款</strong>＝<strong>不合乎標準</strong><br>• <strong>嚴</strong>：尊敬（114-1-26）｜• <strong>庸</strong>：歸功感激（114-1-24）｜• <strong>賊</strong>：殘害（動詞，111-1-34）", "113-1-27（區區）、113-1-30（緣）、113-1-32（促織）、113-1-33（數）。"],
+              ["<strong>顏色詞 ＆ 時間副詞</strong>", "• <strong>古文顏色</strong>：<strong>縞／皓＝白色</strong>；朱／絳＝紅；玄／皂＝黑；緗＝淺黃。<br>• <strong>時間副詞</strong>：<strong>尋</strong>（不久）、<strong>即</strong>（立刻）、<strong>倏而</strong>（忽然）；「乃」表竟然（非時間副詞）。", "112-1-32（縞衣皓齒皆白色）、112-1-35（尋／即／倏而）。"],
+            ],
+          },
           {
             type: "cards",
             items: [
               {
-                title: "《禮記‧學記》核心字義",
-                body: "• 「凡學之道，<strong>嚴師</strong>為難」：嚴＝<strong>尊敬</strong>（114-1-26）。<br>• 「師逸而功倍，又從而<strong>庸</strong>之」：庸＝<strong>歸功</strong>（114-1-24）。<br>• 《孟子》「賊仁者謂之<strong>賊</strong>」：前「賊」作動詞（殘害），後「賊」作名詞（111-1-34）。",
+                title: "詩詞「月亮 vs. 太陽」代稱 ＆ 詠物線索",
+                body: "• <strong>月亮代稱</strong>：<strong>嬋娟</strong>（「千里共嬋娟」）、<strong>玉鉤</strong>、<strong>冰輪</strong>、玉壺、玉兔、桂魄（113-1-25）。<br>• <strong>太陽代稱</strong>：<strong>金烏</strong>、陽烏、曦和（小心考題常把「金烏」混進月亮選項！）。<br>• <strong>詠物線索</strong>：荷花（浮香繞曲岸、圓影覆華池，113-1-22）、海浪（飄著白鬣的藍馬，113-1-23）、芙蓉（秋江不向東風怨未開，112-1-28）。",
               },
               {
-                title: "詩詞「月亮 vs. 太陽」代稱完整對照",
-                body: "• <strong>月亮代稱</strong>：<strong>嬋娟</strong>（「千里共嬋娟」）、<strong>玉鉤</strong>、<strong>冰輪</strong>、<strong>玉兔</strong>、<strong>桂魄</strong>、素娥（113-1-25）。<br>• <strong>太陽代稱</strong>：<strong>金烏</strong>、<strong>陽烏</strong>、<strong>赤烏</strong>、<strong>曦和</strong>（小心考題常把「金烏」混進月亮選項裡！）。",
+                title: "絕句排序法 ＆ 必背文人經典",
+                body: "• <strong>絕句重組</strong>：一二四句末字押<strong>平聲韻</strong>，<strong>第三句不押韻且為仄聲</strong>（113-1-35）。<br>• <strong>詩教與詩經</strong>：孔子「詩教」＝<strong>溫柔敦厚</strong>（113-1-31）；〈七月〉「十月蟋蟀入我床下」主詞為<strong>蟋蟀</strong>（111-1-21）；余光中「在水中央」化用《詩經．<strong>蒹葭</strong>》（114-1-27）。<br>• <strong>文人標籤</strong>：<strong>杜甫</strong>（草堂、秋風破茅屋、劍外春雷，114-1-31、115-1-31）；<strong>朱熹</strong>（半畝方塘源頭活水，非程子，112-1-27）；<strong>莊子</strong>「躊躇滿志」＝從容自得（111-1-30）；<strong>柳宗元</strong>「廉之欲其節」＝剪裁之法（112-1-31）。",
               },
               {
-                title: "名家意象與植物象徵",
-                body: "• <strong>杜甫</strong>＝成都「草堂」（「安得廣廈千萬間」，115-1-31）；<strong>謝道韞</strong>＝「詠絮之才」（114-1-28）。<br>• 蘇軾〈赤壁賦〉摹寫<strong>洞簫</strong>哀怨（115-1-35）；范仲淹〈岳陽樓記〉「沙鷗翔集…岸芷汀蘭」呈<strong>動靜交錯</strong>（115-1-30）。<br>• 花木四君子：梅（傲雪高潔）、蘭（幽谷君子）、竹（虛心有節）、菊（隱逸傲霜）；蓮（出淤泥而不染，113-1-22）。",
-              },
-              {
-                title: "臺灣閩南語俗諺",
-                body: "• 「<strong>六月芥菜</strong>」＝假有心（諧音雙關，比喻虛情假意，114-1-33）。<br>• 「<strong>膨風水蛙刣無肉</strong>」＝虛有其表、只會吹牛。<br>• 「<strong>一枝草，一點露</strong>」＝天生我才必有用、天無絕人之路。",
+                title: "現代詩賞析、散文與閩南語俗諺",
+                body: "• <strong>現代詩</strong>：余光中「蟬聲沉落、蛙聲升起、紅蓮」＝<strong>夏天黃昏</strong>（111-1-31）；向明「溫床、母親召喚」＝<strong>家</strong>（111-1-27）；席慕蓉〈為什麼〉＝<strong>好景難留，良辰易逝</strong>（114-1-30）。<br>• <strong>散文</strong>：〈赤壁賦〉摹寫<strong>洞簫聲音</strong>（115-1-35）；〈岳陽樓記〉呈<strong>動靜交錯</strong>（115-1-30）；蔣勳〈捨得〉<strong>因景生情</strong>（115-1-26）；〈天淨沙〉羈旅孤寂呼應〈楓橋夜泊〉（112-1-24）。<br>• <strong>閩南語俗諺</strong>：「<strong>六月芥菜</strong>（假有心）」＝虛情假意（114-1-33）；「膨風水蛙刣無肉」＝虛有其表。",
               },
             ],
           },
@@ -576,15 +607,34 @@ window.NUTN_LESSONS = [
             rows: [
               ["<strong>角平分線＋平行線</strong>", "平行內錯角相等 ＋ 角平分線相等 → 必產生「<strong>等腰三角形</strong>」（兩腰相等）。", "115-2-14：DE // BC 且 CD 平分 ∠ACB → DE ＝ EC，再搭相似形比例秒解。"],
               ["<strong>圓心角、圓周角與垂徑</strong>", "① 弦心距垂直平分弦，搭半徑用畢氏定理。<br>② 同弧所對<strong>圓周角＝圓心角的一半</strong>；<strong>半圓（直徑）所對圓周角必為 90°</strong>。<br>③ 弧長＝<i>rθ</i>；圓內接四邊形對角互補（180°）。", "115-2-09：半徑與弦心距求法；113-2-09：弧長加弦長求圓心角。"],
-              ["<strong>立體：角柱 vs. 角錐</strong>", "• <strong><i>n</i> 角柱</strong>：頂點 2<i>n</i>、邊 <strong>3<i>n</i></strong>、面 <i>n</i>+2<br>• <strong><i>n</i> 角錐</strong>：頂點 <i>n</i>+1、邊 <strong>2<i>n</i></strong>、面 <i>n</i>+1", "114-2-08：角柱邊＋面＝4<i>n</i>+2（必偶數）；角錐邊＋面＝3<i>n</i>+1。"],
+              ["<strong>立體：角柱 vs. 角錐</strong>", "• <strong><i>n</i> 角柱</strong>：頂點 <strong>2<i>n</i>（必偶數）</strong>、邊 <strong>3<i>n</i></strong>、面 <i>n</i>+2<br>• <strong><i>n</i> 角錐</strong>：頂點 <i>n</i>+1、邊 <strong>2<i>n</i></strong>、面 <i>n</i>+1", "114-2-08：任意角柱頂點必偶數；112-2-03：展開圖共有稜邊檢查；115-2-03：拼圖周長。"],
+              ["<strong>三角形全等／相似、面積比與鈍角</strong>", "• <strong>全等</strong>：SSS、SAS、ASA、AAS、RHS（無 SSA、AAA）。<br>• <strong>面積比</strong>：同高看底邊比（111-2-02）；<strong>相似面積比＝邊長比²</strong>（111-2-15）。<br>• <strong>鈍角三角形</strong>：最長邊 <i>c</i> 滿足 <strong><i>c</i>² &gt; <i>a</i>² + <i>b</i>²</strong> 且 <i>a</i>+<i>b</i> &gt; <i>c</i>（112-2-11）。<br>• <strong>外角平分線交角</strong>：∠APC＝<strong>90° − ∠B/2</strong>（115-2-08）。", "115-2-01（三邊比例相似）、111-2-03（坐標全等）、113-2-07（內部點到三邊距離面積和）。"],
+              ["<strong>四邊形對角線 ＆ 梯形兩中點連線</strong>", "• 平行四邊形（互平分）、矩形（等長平分）、菱形（垂直平分）、正方形（等長垂直平分）。<br>• <strong>梯形兩腰中點連線＝(上底＋下底)/2</strong>；<strong>兩對角線中點連線＝|下底−上底|/2</strong>。", "113-2-12（四邊形判別）、115-2-15（對角線中點連線）、112-2-09（矩形減三直角三角形求面積）。"],
+            ],
+          },
+          {
+            type: "cards",
+            items: [
+              {
+                title: "坐標距離、線對稱與直線對稱點速解",
+                body: "• <strong>兩點距離與方位</strong>：東西為 <i>x</i> 軸、南北為 <i>y</i> 軸，距離＝√[(<i>x</i><sub>1</sub>−<i>x</i><sub>2</sub>)²＋(<i>y</i><sub>1</sub>−<i>y</i><sub>2</sub>)²]（112-2-12、113-2-11）。<br>• <strong>重疊圖形周長</strong>：外周長＝兩圖形原周長和 − 重疊四邊形周長（113-2-02）。<br>• <strong>線對稱軸</strong>：正 <i>n</i> 邊形有 <i>n</i> 條、長方形 2 條、圓無限多條（114-2-03）。<br>• <strong>原點對直線對稱點</strong>：滿足「中點在線上且連線垂直」，(0,0) 對 <i>ax</i>+<i>by</i>=<i>d</i> 對稱點為 <strong>(2<i>ad</i>/(<i>a</i>²+<i>b</i>²), 2<i>bd</i>/(<i>a</i>²+<i>b</i>²))</strong>（114-2-02）。",
+              },
             ],
           },
         ],
       },
       {
         heading: "4.2 數與量、因倍數、速率比例與級數（佔比 45%）",
-        lead: "數與量應用題是第 2 卷出題最大宗！記熟 gcd/lcm 性質、對消級數，以及最容易寫錯的「平均速率／邊長面積比／折扣利潤」。",
+        lead: "數與量應用題是第 2 卷出題最大宗！記熟 gcd/lcm 性質、12 倍數判別、對消級數，以及「買 a 送 b／公倍數設總價／月曆規律」。",
         blocks: [
+          {
+            type: "table",
+            headers: ["數與量核心題型", "必背公式與秒殺方法", "歷屆真題與陷阱"],
+            rows: [
+              ["<strong>質數互質、質因數與 12 倍數</strong>", "• <strong>1 不是質數</strong>、2 是唯一偶質數；互質＝gcd 為 1（如 8 與 9，112-2-15）。<br>• 因數的質因數次方必 ≤ 原數（111-2-04）。<br>• <strong>12 倍數判別</strong>：同時為 <strong>4 倍數</strong>（末兩位）且 <strong>3 倍數</strong>（數字和，114-2-09）。", "若 (<i>a</i>,4)=2 且 (<i>b</i>,4)=2 ⇒ <i>a</i>,<i>b</i> 除 4 皆餘 2 ⇒ <strong><i>a</i>+<i>b</i> 必為 4 倍數</strong>（113-2-06、111-2-12）。"],
+              ["<strong>根式化簡、指數律與數線四則</strong>", "• 根式成對提至根號外（111-2-01）。<br>• <strong>2<sup>20</sup> − 2<sup>19</sup> ＝ 2<sup>19</sup>(2−1) ＝ 2<sup>19</sup></strong>（切勿指數相減！113-2-08）。<br>• 注意負號位置：<strong>(−4²)＝−16 ≠ (−4)²＝16</strong>（112-2-02、114-2-01）。", "數線運算正負判別：依位置<strong>直接代近似數值</strong>（如 −4.7, −2.3, 3.3）驗算最快（112-2-04、113-2-15）。"],
+            ],
+          },
           {
             type: "cards",
             items: [
@@ -594,19 +644,23 @@ window.NUTN_LESSONS = [
               },
               {
                 title: "分數連加對消技巧（113-2-05、114-2-12）",
-                body: "• 求 1/1 + 1/(1+2) + … + 1/(1+2+…+30)：第 <i>k</i> 項分母為 <i>k</i>(<i>k</i>+1)/2，取倒數為 2/[<i>k</i>(<i>k</i>+1)] = <strong>2 × (1/<i>k</i> − 1/(<i>k</i>+1))</strong>！<br>• 前後項互相抵消後，只剩 2 × (1 − 1/31) = <strong>60/31</strong>。",
+                body: "• 求 1/1 + 1/(1+2) + … + 1/(1+2+…+30)：第 <i>k</i> 項分母為 <i>k</i>(<i>k</i>+1)/2，取倒數為 2/[<i>k</i>(<i>k</i>+1)] = <strong>2 × (1/<i>k</i> − 1/(<i>k</i>+1))</strong>！<br>• 前後項互相抵消後，前 <i>n</i> 項和直接等於 <strong>2<i>n</i> / (<i>n</i>+1)</strong>（例 <i>n</i>=30 得 <strong>60/31</strong>）。",
               },
               {
-                title: "速率 ＆ 濃度／比例尺高頻陷阱",
-                body: "• <strong>平均速率 ≠ 兩速率算術平均！</strong><br>例：上山時速 30、下山時速 60，設山路長 60 公里，上山 2 小時＋下山 1 小時＝總時間 3 小時，平均速率＝120 ÷ 3 ＝ <strong>40</strong>（絕不是 45！）。<br>• <strong>比例尺與尺度縮放</strong>：相似形邊長比 1 : <i>k</i> → <strong>面積比 1 : <i>k</i><sup>2</sup></strong>、<strong>體積比 1 : <i>k</i><sup>3</sup></strong>。<br>• <strong>商業折扣</strong>：售價＝定價 × 折數；利潤＝售價 − 成本。",
+                title: "速率、等價公倍數、買 a 送 b 與倒扣應用",
+                body: "• <strong>平均速率＝總距離 ÷ 總時間</strong>（上山 30、下山 60 ⇒ 設 60 公里，平均＝120÷3＝<strong>40</strong>，絕非 45！）。<br>• <strong>等價兌換設公倍數</strong>：15 蝦仁＝20 韭菜 → 設帶 <strong>60 元</strong>秒算單價（111-2-07）。<br>• <strong>買 <i>a</i> 送 <i>b</i></strong>：買 2 送 1 ＝ 3 件付 2 件錢 ＝ 原價 <strong>2/3</strong> 倍（115-2-11）。<br>• <strong>轉學／小隊／倒扣</strong>：善設比例常數 <i>r</i> 或答對 <i>x</i> 答錯 <i>y</i> 列聯立式（111-2-13、111-2-14、113-2-10、113-2-14）。",
+              },
+              {
+                title: "月曆方框與邏輯推理（112-2-07、114-2-07）",
+                body: "• <strong>月曆 2×2 方框</strong>：同一列左右差 <strong>1</strong>、同一欄上下差 <strong>7</strong>，設左上角為 <i>x</i>，四格總和＝4<i>x</i>＋16 即可反推日期（114-2-07）。<br>• <strong>方格數獨／電梯／按鍵</strong>：先填唯一可能格，再循條件逐步追蹤（112-2-07、114-2-10、114-2-14）。",
               },
             ],
           },
         ],
       },
       {
-        heading: "4.3 函數圖形、統計圖表與古典機率",
-        lead: "一次函數看斜率截距、二次函數看對稱軸、統計看四分位數與平均數受極端值影響、機率分辨放回與否。",
+        heading: "4.3 代數函數圖形、統計圖表與古典機率",
+        lead: "多項式除法、方程式驗根與兩根相反數、一次／二次函數、數列定位、盒狀圖 IQR 陷阱與機率抽球一次完全打通。",
         blocks: [
           {
             type: "svg",
@@ -630,10 +684,19 @@ window.NUTN_LESSONS = [
             </svg>`,
           },
           {
+            type: "table",
+            headers: ["代數與數列必考模組", "核心性質與解法", "歷屆真題"],
+            rows: [
+              ["<strong>多項式除法 ＆ 乘法公式</strong>", "• <strong>餘式次數必小於除式次數</strong>（11x²+8x 除以 4x² 餘 8x）。<br>• (<i>a</i>±<i>b</i>)²＝<i>a</i>²±2<i>ab</i>+<i>b</i>²，比對係數求未知數。", "112-2-01、113-2-13（114-2-11 高中餘式定理送分）。"],
+              ["<strong>分式方程式 ＆ 一元二次根</strong>", "• 分式方程式求解後<strong>務必代回驗根（分母≠0）</strong>。<br>• 一元二次 <i>ax</i>²+<i>bx</i>+<i>c</i>=0 <strong>兩根互為相反數 ⇔ 一次項 <i>b</i>=0</strong> 且 Δ≥0。<br>• 已知有正整數根可直接代 <i>x</i>=1,2,3 反推參數。", "114-2-05（分式驗根）、114-2-06（兩根相反數）、112-2-13（正整數根）、111-2-06（方位直線）。"],
+              ["<strong>遞迴數列 ＆ 分群數列</strong>", "• 遞迴數列列出相鄰幾項關係式相加消元。<br>• 分群數列 1,2,2,3,3,3… 前 <i>n</i> 群共 <strong><i>n</i>(<i>n</i>+1)/2</strong> 項，先定位第 200 項所在群組（19×20/2＝190）。", "112-2-10（遞迴）、113-2-04（分群數列）。"],
+            ],
+          },
+          {
             type: "callout",
             tone: "tip",
-            title: "函數、統計集中趨勢與機率三大必備概念",
-            body: "• <strong>一次函數 <i>y</i> = <i>ax</i> + <i>b</i></strong>：<i>a</i> &gt; 0 往右上斜、|<i>a</i>| 越大越陡；<i>b</i> 為 <i>y</i> 軸截距（112-2-05）。<br>• <strong>二次函數 <i>y</i> = <i>b</i>(<i>x</i>−<i>x</i><sub>1</sub>)(<i>x</i>−<i>x</i><sub>2</sub>)</strong>：對稱軸直接取兩根平均 <strong><i>x</i> = (<i>x</i><sub>1</sub>+<i>x</i><sub>2</sub>)/2</strong>，頂點平移看對稱軸與頂點 <i>y</i> 值變化（115-2-12）。<br>• <strong>平均數 vs. 中位數 vs. 眾數</strong>：<strong>算術平均數</strong>易受極端值（如一個 0 分或超高薪）拉偏；<strong>中位數</strong>與眾數抗極端值能力較佳。<br>• <strong>機率抽球問題</strong>：看清楚題目是「<strong>取後放回</strong>」（每次分母不變、獨立事件）還是「<strong>取後不放回</strong>」（第二次分母 −1）；遇到「至少一次發生」通常用 <strong>1 − <i>P</i>(全部都沒發生)</strong> 最快！",
+            title: "函數、盒狀圖四分位數與古典機率必備工具",
+            body: "• <strong>一次函數 <i>y</i> = <i>ax</i> + <i>b</i></strong>：<i>a</i> &gt; 0 往右上斜、|<i>a</i>| 越大越陡；<i>b</i> 為 <i>y</i> 軸截距（112-2-05）。<br>• <strong>二次函數</strong>：頂點式 <i>y</i>=<i>a</i>(<i>x</i>−<i>h</i>)²+<i>k</i> 頂點 (<i>h</i>,<i>k</i>)（111-2-08）；兩根式 <i>y</i> = <i>b</i>(<i>x</i>−<i>x</i><sub>1</sub>)(<i>x</i>−<i>x</i><sub>2</sub>) 對稱軸取平均 <strong><i>x</i> = (<i>x</i><sub>1</sub>+<i>x</i><sub>2</sub>)/2</strong>（115-2-12）。<br>• <strong>盒狀圖與四分位數（112-2-06、114-2-04、114-2-15、115-2-05）</strong>：排序共 <i>n</i> 筆，算 <i>n</i>×(<i>k</i>/4)，整數取第 <i>m</i> 與 <i>m</i>+1 筆平均、非整數無條件進位；<strong>無法從盒狀圖直接讀出平均數或單一分數確切人數</strong>；算術平均數最易受極端值影響。<br>• <strong>古典機率樣本空間</strong>：2 名小孩等機率組合有 4 種（男男、男女、女男、女女），一男一女＝<strong>2/4＝1/2</strong>（絕非 1/3！115-2-02）；多箱等球數混合抽球設每箱為分母公倍數（115-2-04、112-2-14）；區分取後放回與不放回。",
           },
         ],
       },
